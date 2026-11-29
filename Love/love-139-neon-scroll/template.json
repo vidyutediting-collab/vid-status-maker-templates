@@ -1,0 +1,23 @@
+{
+  "id": "love-139-neon-scroll",
+  "name": "Love 139 - Dil Ki Ticker",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -198,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har pal tera intezaar",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dil",
+      "type": "text"
+    }
+  ]
+}

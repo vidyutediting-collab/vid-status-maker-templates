@@ -1,0 +1,23 @@
+{
+  "id": "sad-121-fading-photo",
+  "name": "Sad 121 - Dhundhli Yaad",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -195,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yaadein dhundhli hoti jaati hain",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

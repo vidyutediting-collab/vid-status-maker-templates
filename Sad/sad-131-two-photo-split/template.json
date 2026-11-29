@@ -1,0 +1,23 @@
+{
+  "id": "sad-131-two-photo-split",
+  "name": "Sad 131 - Ek Tasveer Do Hisse",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 2,
+  "order": -185,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ek tasveer, do adhoore log",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Adhoore",
+      "type": "text"
+    }
+  ]
+}

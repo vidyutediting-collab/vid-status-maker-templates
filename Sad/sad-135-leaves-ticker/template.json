@@ -1,0 +1,23 @@
+{
+  "id": "sad-135-leaves-ticker",
+  "name": "Sad 135 - Khazaan Ki Shaam",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -181,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Khazaan aaya, tu nahi aaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Khazaan",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "love-121-heart-halo",
+  "name": "Love 121 - Dil Ka Halo",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -216,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tum hi meri duniya ho",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

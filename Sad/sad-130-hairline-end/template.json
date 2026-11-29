@@ -1,0 +1,23 @@
+{
+  "id": "sad-130-hairline-end",
+  "name": "Sad 130 - Adhoori Kahani",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -186,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Kahani adhoori hi rah gayi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Adhoora",
+      "type": "text"
+    }
+  ]
+}

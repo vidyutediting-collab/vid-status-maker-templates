@@ -1,0 +1,23 @@
+{
+  "id": "sad-128-oval-memory",
+  "name": "Sad 128 - Purani Tasveer",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -188,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Purani tasveer, nayi takleef",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaadein",
+      "type": "text"
+    }
+  ]
+}

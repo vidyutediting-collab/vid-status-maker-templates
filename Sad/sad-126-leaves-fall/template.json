@@ -1,0 +1,23 @@
+{
+  "id": "sad-126-leaves-fall",
+  "name": "Sad 126 - Patte Gir Rahe Hain",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -190,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Patte bhi kuch keh rahe hain",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Khamosh",
+      "type": "text"
+    }
+  ]
+}

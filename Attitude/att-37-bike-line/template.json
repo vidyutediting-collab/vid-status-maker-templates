@@ -1,0 +1,23 @@
+{
+  "id": "att-37-bike-line",
+  "name": "Attitude 37 - Road King",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -219,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raaste mere, rule mera",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Road King",
+      "type": "text"
+    }
+  ]
+}

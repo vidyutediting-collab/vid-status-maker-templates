@@ -1,0 +1,23 @@
+{
+  "id": "sad-120-rain-window",
+  "name": "Sad 120 - Khidki Ki Baarish",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -196,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Baarish bhi tujhe yaad karti hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Tanha",
+      "type": "text"
+    }
+  ]
+}

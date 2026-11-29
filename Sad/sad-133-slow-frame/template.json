@@ -1,0 +1,23 @@
+{
+  "id": "sad-133-slow-frame",
+  "name": "Sad 133 - Dhire Dhire Yaad",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -183,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dhire dhire sab dhundhla gaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad Mein",
+      "type": "text"
+    }
+  ]
+}

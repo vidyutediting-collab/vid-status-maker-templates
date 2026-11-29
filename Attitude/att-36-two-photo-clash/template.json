@@ -1,0 +1,23 @@
+{
+  "id": "att-36-two-photo-clash",
+  "name": "Attitude 36 - Takkar",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 2,
+  "order": -220,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Takkar hogi, par jeet apni",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Takkar",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sad-132-lantern-dim",
+  "name": "Sad 132 - Dhundli Lantern",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -184,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Lantern bhi ab bujh rahi hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dhundhla",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "att-39-royal-finale",
+  "name": "Attitude 39 - Royal Finale",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -217,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Royal andaaz, royal attitude",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Royal",
+      "type": "text"
+    }
+  ]
+}

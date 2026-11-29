@@ -1,0 +1,23 @@
+{
+  "id": "love-136-frame-romance",
+  "name": "Love 136 - Pyaar Ka Frame",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -201,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tu hai to sab kuch hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sab Kuch",
+      "type": "text"
+    }
+  ]
+}

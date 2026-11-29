@@ -1,0 +1,23 @@
+{
+  "id": "love-128-candle-romance",
+  "name": "Love 128 - Shama Ki Roshni",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -209,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Teri roshni mera raasta",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Roshni",
+      "type": "text"
+    }
+  ]
+}

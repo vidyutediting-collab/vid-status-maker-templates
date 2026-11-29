@@ -1,0 +1,23 @@
+{
+  "id": "love-126-slide-two-hearts",
+  "name": "Love 126 - Do Dil Ek Taraf",
+  "cat": [
+    "Love"
+  ],
+  "slots": 2,
+  "order": -211,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil se dil tak safar",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hum Tum",
+      "type": "text"
+    }
+  ]
+}

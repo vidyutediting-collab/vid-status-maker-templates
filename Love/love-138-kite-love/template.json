@@ -1,0 +1,23 @@
+{
+  "id": "love-138-kite-love",
+  "name": "Love 138 - Dor Pyaar Ki",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -199,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dor tumhare haath mein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Patang",
+      "type": "text"
+    }
+  ]
+}

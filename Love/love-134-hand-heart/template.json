@@ -1,0 +1,23 @@
+{
+  "id": "love-134-hand-heart",
+  "name": "Love 134 - Haath Thaama",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -203,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Haath pakda hai, chhodna nahi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Saathi",
+      "type": "text"
+    }
+  ]
+}

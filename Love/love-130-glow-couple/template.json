@@ -1,0 +1,23 @@
+{
+  "id": "love-130-glow-couple",
+  "name": "Love 130 - Gulabi Roshni",
+  "cat": [
+    "Love"
+  ],
+  "slots": 2,
+  "order": -207,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Do dil, ek hi roshni",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hum",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "love-133-swing-sunset",
+  "name": "Love 133 - Shaam Ka Jhoola",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -204,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Shaam ki roshni, tum ho",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dil Ka Raja",
+      "type": "text"
+    }
+  ]
+}

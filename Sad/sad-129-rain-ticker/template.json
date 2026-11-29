@@ -1,0 +1,23 @@
+{
+  "id": "sad-129-rain-ticker",
+  "name": "Sad 129 - Barish Ki Dastak",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -187,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Barish ki har boond mein tu",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Barish Wali",
+      "type": "text"
+    }
+  ]
+}

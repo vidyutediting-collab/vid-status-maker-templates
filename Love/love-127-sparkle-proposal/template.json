@@ -1,0 +1,23 @@
+{
+  "id": "love-127-sparkle-proposal",
+  "name": "Love 127 - Pehla Ikraar",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -210,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Haan kehne ka din aa gaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Forever Mine",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "love-131-heart-rain",
+  "name": "Love 131 - Dil Ki Barish",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -206,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Barish mein bhi tera intezaar",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Barish",
+      "type": "text"
+    }
+  ]
+}

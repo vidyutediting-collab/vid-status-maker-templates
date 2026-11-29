@@ -1,0 +1,23 @@
+{
+  "id": "att-38-hex-hold",
+  "name": "Attitude 38 - Dhire Dhire",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -218,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dhire chalo, par saaf chalo",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Steady",
+      "type": "text"
+    }
+  ]
+}

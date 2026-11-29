@@ -1,0 +1,23 @@
+{
+  "id": "love-132-letter-heart",
+  "name": "Love 132 - Khat Dil Ka",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -205,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har lafz mein tera zikr",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Tumhara",
+      "type": "text"
+    }
+  ]
+}

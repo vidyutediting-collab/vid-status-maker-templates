@@ -1,0 +1,23 @@
+{
+  "id": "love-137-stamp-love",
+  "name": "Love 137 - Mohar Pyaar",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -200,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil ne mohar laga di",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Pakka Pyaar",
+      "type": "text"
+    }
+  ]
+}

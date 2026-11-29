@@ -1,0 +1,23 @@
+{
+  "id": "love-122-rose-petals",
+  "name": "Love 122 - Gulab Ki Pankhudiyan",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -215,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har pankhuri mein tera naam",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    }
+  ]
+}

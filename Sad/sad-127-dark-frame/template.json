@@ -1,0 +1,23 @@
+{
+  "id": "sad-127-dark-frame",
+  "name": "Sad 127 - Andhera Frame",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -189,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Roshni chali gayi, yaadein rah gayi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Andhera",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sad-122-candle-alone",
+  "name": "Sad 122 - Akeli Shama",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -194,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Akele jalti shama, akela dil",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Akela",
+      "type": "text"
+    }
+  ]
+}

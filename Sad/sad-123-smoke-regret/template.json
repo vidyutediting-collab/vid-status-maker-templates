@@ -1,0 +1,23 @@
+{
+  "id": "sad-123-smoke-regret",
+  "name": "Sad 123 - Dhuaan Dhuaan",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -193,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har kash mein tera naam",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dard",
+      "type": "text"
+    }
+  ]
+}

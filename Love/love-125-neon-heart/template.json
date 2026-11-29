@@ -1,0 +1,23 @@
+{
+  "id": "love-125-neon-heart",
+  "name": "Love 125 - Neon Dil",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -212,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raat bhi roshan lagti hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Neon Love",
+      "type": "text"
+    }
+  ]
+}

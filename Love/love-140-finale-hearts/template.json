@@ -1,0 +1,23 @@
+{
+  "id": "love-140-finale-hearts",
+  "name": "Love 140 - Dil Ka Finale",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -197,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tere bina adhoora hoon",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sirf Tera",
+      "type": "text"
+    }
+  ]
+}

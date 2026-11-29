@@ -1,0 +1,23 @@
+{
+  "id": "love-124-polaroid-love",
+  "name": "Love 124 - Yaadon Ki Polaroid",
+  "cat": [
+    "Love"
+  ],
+  "slots": 2,
+  "order": -213,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har photo mein tu hi tu",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Pyaar",
+      "type": "text"
+    }
+  ]
+}

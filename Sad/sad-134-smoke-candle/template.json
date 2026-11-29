@@ -1,0 +1,23 @@
+{
+  "id": "sad-134-smoke-candle",
+  "name": "Sad 134 - Shama Aur Dhuaan",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -182,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Jalte jalte bujh gaye hum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shama",
+      "type": "text"
+    }
+  ]
+}

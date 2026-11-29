@@ -1,0 +1,23 @@
+{
+  "id": "love-129-lantern-date",
+  "name": "Love 129 - Raat Ki Lantern",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -208,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Taare bhi gawah hain",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Chandni",
+      "type": "text"
+    }
+  ]
+}

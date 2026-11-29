@@ -1,0 +1,23 @@
+{
+  "id": "love-135-golden-ring",
+  "name": "Love 135 - Sunehri Angoothi",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -202,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har janam tera saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hamesha",
+      "type": "text"
+    }
+  ]
+}
