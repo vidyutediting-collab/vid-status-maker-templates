@@ -1,0 +1,23 @@
+{
+  "id": "att-26-red-slash-two",
+  "name": "Attitude 26 - Do Taraf Slash",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 2,
+  "order": -230,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sabko pata hai, main kaun hoon",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Attitude",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fr-23-glitch-yaar",
+  "name": "Friendship 23 - Glitch Yaari",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -244,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sabse alag, sabse khaas",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Glitch Gang",
+      "type": "text"
+    }
+  ]
+}

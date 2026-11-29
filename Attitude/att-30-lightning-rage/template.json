@@ -1,0 +1,23 @@
+{
+  "id": "att-30-lightning-rage",
+  "name": "Attitude 30 - Bijli Mode",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -226,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dheere chalo, main aa raha hoon",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Thunder",
+      "type": "text"
+    }
+  ]
+}

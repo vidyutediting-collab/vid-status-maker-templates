@@ -1,0 +1,23 @@
+{
+  "id": "att-25-smoke-boss",
+  "name": "Attitude 25 - Dhuaan Boss",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -231,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dhuaan bhi mera style hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss Mode",
+      "type": "text"
+    }
+  ]
+}

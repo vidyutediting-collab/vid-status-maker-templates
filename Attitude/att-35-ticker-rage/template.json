@@ -1,0 +1,23 @@
+{
+  "id": "att-35-ticker-rage",
+  "name": "Attitude 35 - Ticker Attitude",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -221,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Attitude ka full dhamaka",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Attitude Kid",
+      "type": "text"
+    }
+  ]
+}

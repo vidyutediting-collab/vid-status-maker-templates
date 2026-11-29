@@ -1,0 +1,23 @@
+{
+  "id": "fr-21-umbrella-share",
+  "name": "Friendship 21 - Chhata Saath Mein",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -246,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Baarish ho ya dhoop, saath rahega",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Chhata Yaar",
+      "type": "text"
+    }
+  ]
+}

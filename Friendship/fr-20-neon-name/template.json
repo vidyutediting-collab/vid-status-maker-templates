@@ -1,0 +1,23 @@
+{
+  "id": "fr-20-neon-name",
+  "name": "Friendship 20 - Neon Yaari",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -247,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raat ko bhi roshan karte hain",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Neon Yaar",
+      "type": "text"
+    }
+  ]
+}

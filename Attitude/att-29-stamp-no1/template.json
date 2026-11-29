@@ -1,0 +1,23 @@
+{
+  "id": "att-29-stamp-no1",
+  "name": "Attitude 29 - No.1 Stamp",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -227,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Number one, koi second nahi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "No. 1",
+      "type": "text"
+    }
+  ]
+}

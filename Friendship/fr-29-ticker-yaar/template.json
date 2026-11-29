@@ -1,0 +1,23 @@
+{
+  "id": "fr-29-ticker-yaar",
+  "name": "Friendship 29 - Yaari Ticker",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -238,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dosti ka koi jod nahi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar Ka Naam",
+      "type": "text"
+    }
+  ]
+}

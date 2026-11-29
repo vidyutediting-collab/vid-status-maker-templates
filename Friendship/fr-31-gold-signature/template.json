@@ -1,0 +1,23 @@
+{
+  "id": "fr-31-gold-signature",
+  "name": "Friendship 31 - Sunehri Dastkhat",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -236,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dosti ka sabse khoobsurat pal",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Forever Yaar",
+      "type": "text"
+    }
+  ]
+}

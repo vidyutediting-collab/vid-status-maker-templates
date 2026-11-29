@@ -1,0 +1,23 @@
+{
+  "id": "fr-11-bff-brackets",
+  "name": "Friendship 11 - BFF Brackets",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -256,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Duniya ek taraf, tu ek taraf",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "BFF Forever",
+      "type": "text"
+    }
+  ]
+}

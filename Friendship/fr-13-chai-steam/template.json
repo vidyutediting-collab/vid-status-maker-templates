@@ -1,0 +1,23 @@
+{
+  "id": "fr-13-chai-steam",
+  "name": "Friendship 13 - Chai Pe Charcha",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -254,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Chai aur tum, bas itna kaafi hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Chai Partner",
+      "type": "text"
+    }
+  ]
+}

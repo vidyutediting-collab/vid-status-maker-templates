@@ -1,0 +1,23 @@
+{
+  "id": "fr-10-squad-strip",
+  "name": "Friendship 10 - Squad Strip",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 3,
+  "order": -257,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Squad hai toh sab hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Squad Goals",
+      "type": "text"
+    }
+  ]
+}

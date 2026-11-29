@@ -1,0 +1,23 @@
+{
+  "id": "fr-15-crown-yaar",
+  "name": "Friendship 15 - Yaar Ka Taaj",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -252,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tu hi mera asli taaj hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "King of Yaari",
+      "type": "text"
+    }
+  ]
+}

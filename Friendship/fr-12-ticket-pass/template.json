@@ -1,0 +1,23 @@
+{
+  "id": "fr-12-ticket-pass",
+  "name": "Friendship 12 - Yaari Ticket",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -255,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Entry free, yaari ke liye",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Pass: Forever",
+      "type": "text"
+    }
+  ]
+}

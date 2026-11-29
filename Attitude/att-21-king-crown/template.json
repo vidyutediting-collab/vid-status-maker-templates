@@ -1,0 +1,23 @@
+{
+  "id": "att-21-king-crown",
+  "name": "Attitude 21 - King Mode",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -235,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Rajaon wali attitude",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "King",
+      "type": "text"
+    }
+  ]
+}

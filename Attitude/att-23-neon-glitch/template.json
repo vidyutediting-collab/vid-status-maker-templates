@@ -1,0 +1,23 @@
+{
+  "id": "att-23-neon-glitch",
+  "name": "Attitude 23 - Neon Glitch",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -233,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Mera style, meri pehchaan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Swag Mode",
+      "type": "text"
+    }
+  ]
+}

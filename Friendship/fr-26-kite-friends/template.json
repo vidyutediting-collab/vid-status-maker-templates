@@ -1,0 +1,23 @@
+{
+  "id": "fr-26-kite-friends",
+  "name": "Friendship 26 - Patang Yaari",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -241,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dor hamari, udaan tumhari",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Patang Yaar",
+      "type": "text"
+    }
+  ]
+}

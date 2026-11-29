@@ -1,0 +1,23 @@
+{
+  "id": "att-31-diamond-sparks",
+  "name": "Attitude 31 - Heere Ki Chamak",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -225,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Heera hoon, chamkunga",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Diamond",
+      "type": "text"
+    }
+  ]
+}

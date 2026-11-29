@@ -1,0 +1,23 @@
+{
+  "id": "fr-30-vintage-film",
+  "name": "Friendship 30 - Purani Film",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -237,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Purani yaadein, naye din",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar Film",
+      "type": "text"
+    }
+  ]
+}

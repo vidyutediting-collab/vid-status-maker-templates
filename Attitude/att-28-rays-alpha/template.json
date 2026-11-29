@@ -1,0 +1,23 @@
+{
+  "id": "att-28-rays-alpha",
+  "name": "Attitude 28 - Alpha Kirnein",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -228,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Rosh hai, roshni hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Alpha",
+      "type": "text"
+    }
+  ]
+}

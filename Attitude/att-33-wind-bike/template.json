@@ -1,0 +1,23 @@
+{
+  "id": "att-33-wind-bike",
+  "name": "Attitude 33 - Hawa Se Tez",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -223,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raftaar meri, rasta mera",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Full Speed",
+      "type": "text"
+    }
+  ]
+}

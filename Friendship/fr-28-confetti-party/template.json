@@ -1,0 +1,23 @@
+{
+  "id": "fr-28-confetti-party",
+  "name": "Friendship 28 - Party Yaar",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -239,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Party toh yaaron ke saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Party Squad",
+      "type": "text"
+    }
+  ]
+}

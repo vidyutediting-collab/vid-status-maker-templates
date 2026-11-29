@@ -1,0 +1,23 @@
+{
+  "id": "fr-27-sunset-pair",
+  "name": "Friendship 27 - Sunset Saath",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -240,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har shaam tumhare saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sunset Friends",
+      "type": "text"
+    }
+  ]
+}

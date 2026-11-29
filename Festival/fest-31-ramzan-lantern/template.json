@@ -1,0 +1,23 @@
+{
+  "id": "fest-31-ramzan-lantern",
+  "name": "Festival 31 - Ramzan Fanoos",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -259,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ramzan Mubarak, duaon mein yaad rakhna",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Eid Mubarak",
+      "type": "text"
+    }
+  ]
+}

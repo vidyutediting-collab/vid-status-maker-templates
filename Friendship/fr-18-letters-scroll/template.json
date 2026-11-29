@@ -1,0 +1,23 @@
+{
+  "id": "fr-18-letters-scroll",
+  "name": "Friendship 18 - Yaar Ki Chitthi",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -249,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dosti ka koi mol nahi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Tera Yaar",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fr-17-retro-stripes",
+  "name": "Friendship 17 - Retro Masti",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -250,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Masti ki full speed",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar Gang",
+      "type": "text"
+    }
+  ]
+}

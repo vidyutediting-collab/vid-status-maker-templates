@@ -1,0 +1,23 @@
+{
+  "id": "att-32-hard-frame",
+  "name": "Attitude 32 - Lohe Ka Frame",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -224,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Jo bolta nahi, woh karta hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Lone Wolf",
+      "type": "text"
+    }
+  ]
+}

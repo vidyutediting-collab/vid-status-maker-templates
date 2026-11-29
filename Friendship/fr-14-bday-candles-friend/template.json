@@ -1,0 +1,23 @@
+{
+  "id": "fr-14-bday-candles-friend",
+  "name": "Friendship 14 - Yaar Ka Birthday",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -253,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tera din, teri khushiyan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Birthday Yaar",
+      "type": "text"
+    }
+  ]
+}

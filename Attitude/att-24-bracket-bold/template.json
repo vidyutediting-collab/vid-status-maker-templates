@@ -1,0 +1,23 @@
+{
+  "id": "att-24-bracket-bold",
+  "name": "Attitude 24 - Bold Bracket",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -232,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Jo dikhta hai, woh bikta hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

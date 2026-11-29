@@ -1,0 +1,23 @@
+{
+  "id": "fr-24-paper-plane",
+  "name": "Friendship 24 - Yaari Ka Jahaaz",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -243,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dur hon toh kya, dil paas hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaari Forever",
+      "type": "text"
+    }
+  ]
+}

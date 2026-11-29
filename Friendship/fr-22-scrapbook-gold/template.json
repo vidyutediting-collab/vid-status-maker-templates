@@ -1,0 +1,23 @@
+{
+  "id": "fr-22-scrapbook-gold",
+  "name": "Friendship 22 - Scrapbook Yaadein",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -245,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har yaad ek kahani",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Our Scrapbook",
+      "type": "text"
+    }
+  ]
+}

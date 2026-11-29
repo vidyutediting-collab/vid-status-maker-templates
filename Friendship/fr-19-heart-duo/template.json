@@ -1,0 +1,23 @@
+{
+  "id": "fr-19-heart-duo",
+  "name": "Friendship 19 - Dil Se Dil",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -248,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil se jude hain hum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dil Se Yaar",
+      "type": "text"
+    }
+  ]
+}

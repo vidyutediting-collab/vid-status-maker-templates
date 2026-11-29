@@ -1,0 +1,23 @@
+{
+  "id": "fr-16-slide-two",
+  "name": "Friendship 16 - Dono Taraf",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -251,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har mushkil mein saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar Dost",
+      "type": "text"
+    }
+  ]
+}

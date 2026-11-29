@@ -1,0 +1,23 @@
+{
+  "id": "att-22-slash-entry",
+  "name": "Attitude 22 - Dhamakedar Entry",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -234,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Entry hi kaafi hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Attitude On",
+      "type": "text"
+    }
+  ]
+}

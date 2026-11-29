@@ -1,0 +1,23 @@
+{
+  "id": "fest-30-rakhi-bond",
+  "name": "Festival 30 - Rakhi Bandhan",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -260,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Bhai ki rakhi, pyaar ka bandhan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Raksha Bandhan",
+      "type": "text"
+    }
+  ]
+}

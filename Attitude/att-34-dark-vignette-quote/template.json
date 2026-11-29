@@ -1,0 +1,23 @@
+{
+  "id": "att-34-dark-vignette-quote",
+  "name": "Attitude 34 - Andaaz Quote",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -222,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Andaaz hi alag hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Apna Andaaz",
+      "type": "text"
+    }
+  ]
+}

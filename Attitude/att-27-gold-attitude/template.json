@@ -1,0 +1,23 @@
+{
+  "id": "att-27-gold-attitude",
+  "name": "Attitude 27 - Sunehri Attitude",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -229,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Attitude sone jaisa",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Gold Standard",
+      "type": "text"
+    }
+  ]
+}

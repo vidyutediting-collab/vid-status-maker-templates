@@ -1,0 +1,23 @@
+{
+  "id": "fr-09-yaar-polaroid-trio",
+  "name": "Friendship 09 - Yaari Polaroid",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -258,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yaari hai sabse pyari",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Best Yaar",
+      "type": "text"
+    }
+  ]
+}
