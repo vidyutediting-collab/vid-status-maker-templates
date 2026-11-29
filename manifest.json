@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "2158bc8674f8",
+  "rev": "cf4b4839f6b1",
   "categories": [
     {
       "name": "Love",
@@ -1601,8 +1601,8 @@
         }
       ],
       "file": "Anniversary/ann-12-candle-wish/template.js",
-      "hash": "9e5f361cb8b802af384902c36a3193b47e99b866ec55fe1e93893b54a2800e47",
-      "size": 35298
+      "hash": "c285a79e1075633055f93b0a5f12a8b39896f9722396bf8727615c4789a81b4d",
+      "size": 35807
     },
     {
       "id": "dvn-02-trishul-frame",
@@ -1851,8 +1851,8 @@
         }
       ],
       "file": "Devotional/dvn-05-ganesh-arch-garland/template.js",
-      "hash": "01d6c0d56c382742a6cc89ebc3c992307190e1aa6ce0de785540bfb661294e9f",
-      "size": 26755
+      "hash": "7c507b988fb8fa1a10b19d0a6d2fefc1e37b08472d3b4eed8ef2bf17b525f6bc",
+      "size": 27264
     },
     {
       "id": "love-f05-heart-sparkle",
@@ -2082,8 +2082,8 @@
         }
       ],
       "file": "Devotional/dvn-08-jhoola-swing/template.js",
-      "hash": "e1436d548092fa76dabfa62b03c9586f69dc357a978844c1e8e8d0d0583c06f2",
-      "size": 26780
+      "hash": "9ac6a5a5cf10b68999a4fc41c01b4c4c7ed102095b61cf67a24f50d2ba258b1d",
+      "size": 27289
     },
     {
       "id": "love-f08-rising-hearts",
@@ -2307,8 +2307,8 @@
         }
       ],
       "file": "Devotional/dvn-11-guru-purnima-moon/template.js",
-      "hash": "469ee779a1d9cf8f85bb932397fde2e674559fb7606652711f596454a6711d01",
-      "size": 26888
+      "hash": "bec70321fc7367fabc1eff7fedd1ff1e7d43651a3218c4b88bba90fc975758a7",
+      "size": 27397
     },
     {
       "id": "love-f11-rose-gold",
@@ -2357,8 +2357,8 @@
         }
       ],
       "file": "Anniversary/ann-22-twinkle-night/template.js",
-      "hash": "9e7110c2f06a91f47ebd3d7e90e7ab87b7b8c91179e642846831cf9719332bee",
-      "size": 35226
+      "hash": "f706477f57ef7276d6ba0d412b2733ad4baa76101dc183af1a7398495ab51aad",
+      "size": 35735
     },
     {
       "id": "dvn-12-mata-peacock-oval",
@@ -2507,8 +2507,8 @@
         }
       ],
       "file": "Anniversary/ann-24-rose-wreath/template.js",
-      "hash": "fe84547433a5a60ceb7140eeede51c63dafcaf23add9b1f5f4b1c5f9a77e66e6",
-      "size": 35354
+      "hash": "30f42cc65ebf16dc78c4dcee09441bf15d3cb60b5716b6a826f77a3aace3c75c",
+      "size": 35863
     },
     {
       "id": "dvn-14-sunrise-rays",
@@ -2957,8 +2957,8 @@
         }
       ],
       "file": "Anniversary/ann-30-diary-page/template.js",
-      "hash": "266f580af005d648a0abbc734ca3631e8216cde90f7037bd6bdf43b1bbee3c11",
-      "size": 35571
+      "hash": "92f546ea6c5308833adca6edcae355b1b20c55c8fb5be501d17e50eeaf2f7a28",
+      "size": 36080
     },
     {
       "id": "bday-f05-balloons",
@@ -3082,8 +3082,8 @@
         }
       ],
       "file": "Devotional/dvn-21-tilak-forehead/template.js",
-      "hash": "cc55c58821eed15ab5afc9a1b1debceb07be260920bfd3d78738a173e2486565",
-      "size": 26859
+      "hash": "fdb24720fcb3a414f277a89a6ce1bfecd825746661f5d368eae9c0f695f4fef8",
+      "size": 27368
     },
     {
       "id": "bday-f07-cake-ring",
@@ -3307,8 +3307,8 @@
         }
       ],
       "file": "Festival/fest-13-eid-crescent/template.js",
-      "hash": "27e89f540211c1bdc95a2d492b924ead0103fdb16b16131ca7e685297ae4b82b",
-      "size": 35484
+      "hash": "0ba13f3ae591b07a1f201696240a21ecafb5981c7b5d4f1c07e28613864c2a64",
+      "size": 35993
     },
     {
       "id": "bday-f10-gold-stars",
@@ -3382,8 +3382,8 @@
         }
       ],
       "file": "Festival/fest-14-christmas-bulbs/template.js",
-      "hash": "da6dafbc37dc6484daee7f55e051f817eba9edcbebfd8c79fe36917e1c937358",
-      "size": 35323
+      "hash": "bf58a7a2098a40d6a9645f51eefe1a74d1672d3ec9b230c5853e2d98d81d201f",
+      "size": 35832
     },
     {
       "id": "dvn-26-big-om-glow",
@@ -3657,8 +3657,8 @@
         }
       ],
       "file": "Festival/fest-18-chhath-sunrise/template.js",
-      "hash": "fd7c16c11288349c057e96340f30c54c90ee5f6dd6564e16609ab10cfeecc33a",
-      "size": 35310
+      "hash": "55bb2c673b2e725c4e6f5ca4fe5bdfb9df59fa5a50bc95eaf5590e3fcac113ab",
+      "size": 35819
     },
     {
       "id": "gm-f02-dew-sparkle",
@@ -3757,8 +3757,8 @@
         }
       ],
       "file": "Festival/fest-19-ganpati-rays/template.js",
-      "hash": "541408ac6c3c468348d2b72763f9a1248246ff846077487f2cc5af1f9dd35a3d",
-      "size": 35357
+      "hash": "42986164a031117fc435f230e9f9bc4b51eda5ee3f74b55840151ded4ad66c20",
+      "size": 35866
     },
     {
       "id": "dvn-31-janmashtami-flute",
@@ -3857,8 +3857,8 @@
         }
       ],
       "file": "Festival/fest-21-sankranti-kites/template.js",
-      "hash": "02cfff59d70eed7cfa479994d60b9def9eeeddddc4dc40798f0516e02e56cd35",
-      "size": 35378
+      "hash": "4d3a93ce3c5943d2dd0709bce05daf92d8e0ef994038836b99e28082be0ff781",
+      "size": 35887
     },
     {
       "id": "dvn-33-parivar-three-arches",
@@ -4357,8 +4357,8 @@
         }
       ],
       "file": "Festival/fest-31-ramzan-lantern/template.js",
-      "hash": "0b4cba35c1c75f8ba04a45a0a92d698748c56961a0a2f6f613847b5a94035a2a",
-      "size": 35288
+      "hash": "e0aee7122a7eebc353ab5115beb1af8c939ca5f7a40778a2fce6dffce0e94b72",
+      "size": 35797
     },
     {
       "id": "fr-09-yaar-polaroid-trio",
@@ -4457,8 +4457,8 @@
         }
       ],
       "file": "Friendship/fr-12-ticket-pass/template.js",
-      "hash": "566bbaabd9d66c7d6ff7e76091d1fda90b93cf7863790f46d6ea386b24ccc245",
-      "size": 35775
+      "hash": "5d060afca718d769c59ba8510685a4642cfb62bd9548547d80f96d6c8af23bfa",
+      "size": 36284
     },
     {
       "id": "fr-13-chai-steam",
@@ -4607,8 +4607,8 @@
         }
       ],
       "file": "Friendship/fr-18-letters-scroll/template.js",
-      "hash": "a681f64032dc5f5543e4e6e53003d9e7e9c11304f5667f33f0b4d5abe1da9ccb",
-      "size": 35430
+      "hash": "1e606a376fbce30444f5ddfec9e5342429d8d9db9bd7d91f2ed63fd7454431f1",
+      "size": 35939
     },
     {
       "id": "fr-19-heart-duo",
@@ -4757,8 +4757,8 @@
         }
       ],
       "file": "Friendship/fr-24-paper-plane/template.js",
-      "hash": "e39c39f90103e188e1735473f05fd0774a7641354093535a056e4fb366841868",
-      "size": 35506
+      "hash": "ee4d080aad140062a7001ebbef32f2b58e6abe2ee3eb91c55422ab6e39f6c55c",
+      "size": 36015
     },
     {
       "id": "fr-25-stamp-bff",
@@ -4807,8 +4807,8 @@
         }
       ],
       "file": "Friendship/fr-26-kite-friends/template.js",
-      "hash": "69d6fe5257435a9fd2498ca47951d0bc9f0d9aabb7d235a3f4aba354c0bc2c81",
-      "size": 35309
+      "hash": "52147844707f15ade303e3056b0a70b15ba6637ba8fed825bcbd9f9026d0ba72",
+      "size": 35818
     },
     {
       "id": "fr-27-sunset-pair",
@@ -5432,8 +5432,8 @@
         }
       ],
       "file": "Love/love-121-heart-halo/template.js",
-      "hash": "2c509ef164b781cfe1fe514a3b51c21ccb2307a8673eb4e1909722ee20a53c5b",
-      "size": 35258
+      "hash": "a3b3ad9ac70a6ee95cfdbe3cfe4c552655ba4306e72157204822b69f3a5a6776",
+      "size": 35767
     },
     {
       "id": "love-122-rose-petals",
@@ -5482,8 +5482,8 @@
         }
       ],
       "file": "Love/love-123-arch-kiss/template.js",
-      "hash": "85c1a1a8f42ac4e4d21bbd17caacbc8ccf1af32798aea5eea4423e882b7a2f38",
-      "size": 35285
+      "hash": "cf3277bb8ea0142ffad04e22c79abf881780ab9d65a99742b408d60671447166",
+      "size": 35794
     },
     {
       "id": "love-124-polaroid-love",
@@ -5632,8 +5632,8 @@
         }
       ],
       "file": "Love/love-129-lantern-date/template.js",
-      "hash": "4c4e87f1f8ca2980e8714716eee43b6dffeecaf4414f2858713016535925c133",
-      "size": 35296
+      "hash": "b9ff4c2ac94f6f604a971f84eab87d08d808e6d774f0ebfefdfc4f3b818964eb",
+      "size": 35805
     },
     {
       "id": "love-130-glow-couple",
@@ -5707,8 +5707,8 @@
         }
       ],
       "file": "Love/love-132-letter-heart/template.js",
-      "hash": "3eecb41510028f54ea836b7edeab0e762c622162b9a259c30d089387821c0f3f",
-      "size": 35483
+      "hash": "3fd40c71771bf9df52c52267c142bdb1bdd81cc62aa5bc96ad57b3c085f78afe",
+      "size": 35992
     },
     {
       "id": "love-133-swing-sunset",
@@ -5732,8 +5732,8 @@
         }
       ],
       "file": "Love/love-133-swing-sunset/template.js",
-      "hash": "d13b4926686446b5cedc38216f1982fb91ff4110f5f32a346a814a0ed2c3577a",
-      "size": 35245
+      "hash": "ff9dbd07de158b83518dff474d468737bac3dd82b3933e8a3c89eaa9af58fa12",
+      "size": 35754
     },
     {
       "id": "love-134-hand-heart",
@@ -5857,8 +5857,8 @@
         }
       ],
       "file": "Love/love-138-kite-love/template.js",
-      "hash": "a07b8170935d029d76872188ae275d7271dba2ac749f0910f56c0acecc8c50c9",
-      "size": 35303
+      "hash": "f962f174785e07df603a3de2cb522aed09e5711bc0b653f68a54873843a008e3",
+      "size": 35812
     },
     {
       "id": "love-139-neon-scroll",
@@ -6132,8 +6132,8 @@
         }
       ],
       "file": "Sad/sad-128-oval-memory/template.js",
-      "hash": "4df60d444255f1aa108c0e3976bf35cddbec83e22e6467421a1f8f46507991fa",
-      "size": 35212
+      "hash": "cb115ae54133b1c0b3f05bbb10e1a3761db52afaca2f5ac04d373e8bf8ccb0a0",
+      "size": 35721
     },
     {
       "id": "sad-129-rain-ticker",
@@ -6232,8 +6232,8 @@
         }
       ],
       "file": "Sad/sad-132-lantern-dim/template.js",
-      "hash": "7d9048e4fa1cf47ab17d73bd410a31a61f6e3db5f9591029df6aa7e77064825d",
-      "size": 35262
+      "hash": "3ae55fe711e08a82e3d33a1f9aa0b486f2446d14bdf579f2b3b7d6b854ec636e",
+      "size": 35771
     },
     {
       "id": "sad-133-slow-frame",
@@ -6560,8 +6560,8 @@
         }
       ],
       "file": "Quotes/quote-card/template.js",
-      "hash": "b58544cb36eb5c9530d942fcc769f3c6d2df44a65fa58a2e3359e5a7a7443682",
-      "size": 2040
+      "hash": "7e4ce34cf742b7afe5740fc0ee6bee4a2612d17fe8a7802ca3b15a64a516640f",
+      "size": 2549
     },
     {
       "id": "sad-rain",
@@ -7180,8 +7180,8 @@
         }
       ],
       "file": "Birthday/bday-cake/template.js",
-      "hash": "fa7e4d8372ee6c71065e1a491b08dad85e886de4645708858c941a0c049c5b41",
-      "size": 2421
+      "hash": "2d543b58856d50b54ce47278194560475df867ecc9b2eee963675e9279cff888",
+      "size": 2930
     },
     {
       "id": "gm-chai",
@@ -7205,8 +7205,8 @@
         }
       ],
       "file": "Good Morning/gm-chai/template.js",
-      "hash": "6715b98c6ad0d0dbaed3d8a12d65e570bdc3a57582354e91117cb4fc3535affd",
-      "size": 1848
+      "hash": "66f14bc1f6a3013d85eea2ccb0960e634fc4b3bf14f73eae77d0cd469bcfcacd",
+      "size": 2357
     },
     {
       "id": "love-petals",
@@ -7255,8 +7255,8 @@
         }
       ],
       "file": "Devotional/dev-om-shanti/template.js",
-      "hash": "682d7dc393a3260ff771c261ba4c8ac216bae8ab146ae7e53ccd0cb6703c2e58",
-      "size": 1652
+      "hash": "80dcf6ba2d0c51e28e55a2ee46253329711b53eae259b99cd9153a9f93ad3ce4",
+      "size": 2161
     },
     {
       "id": "lyr-sur-lehar",
@@ -7330,8 +7330,8 @@
         }
       ],
       "file": "Quotes/quote-typewriter/template.js",
-      "hash": "8fe1454b2fdb6cde10ce0b3883a4f790a00797c6f0d76730d1911e5370fe0404",
-      "size": 1595
+      "hash": "df2bddb584d8e6722d5744ee6cd7c64a70dd2cb3b0f8a7682d4b5af229313b5b",
+      "size": 2104
     },
     {
       "id": "dev-diya-jyoti",
@@ -7455,8 +7455,8 @@
         }
       ],
       "file": "Quotes/quote-rang-block/template.js",
-      "hash": "ac681eecd8edfa626bf4b7cb28a9157e820df86d2ffeeb8dd97799b19bd0ac9d",
-      "size": 1254
+      "hash": "67b0f37a99a8938b556e6fe34742264119ef3e1924f6cb6e20153dff0014ca1d",
+      "size": 1763
     },
     {
       "id": "sad-toota-dil",
@@ -7480,8 +7480,8 @@
         }
       ],
       "file": "Sad/sad-toota-dil/template.js",
-      "hash": "180909fc54c8da03791687268d5bc72a1fdc29fe12bc9739ac79916ae830fdfd",
-      "size": 1610
+      "hash": "e28ccf17b236ad42af137e4e614376b5e5707acc0160c987d2d672acbe545200",
+      "size": 2119
     },
     {
       "id": "lyr-vinyl",
@@ -7505,8 +7505,8 @@
         }
       ],
       "file": "Lyrical/lyr-vinyl/template.js",
-      "hash": "05a4cd367f1ea0f5857a028b4cd34b3b5eb213d3bef42e9e85ac901b473a5c15",
-      "size": 1858
+      "hash": "f4351b2a336ca8a5c5d169ba527d5b6e4c0fb5ddc339f12fd38a5617b462de96",
+      "size": 2367
     },
     {
       "id": "bday-confetti-blast",
@@ -7580,8 +7580,8 @@
         }
       ],
       "file": "Love/love-ring/template.js",
-      "hash": "a3f26644aabae843b09287900a01487ec2d86a3c4e26acaff33b8bf06361c765",
-      "size": 1731
+      "hash": "e95bd5f1a3b7ebe8b6f91284e1234c215e6201f73911530f3194ce112cfb7c34",
+      "size": 2240
     },
     {
       "id": "dev-kamal",
@@ -7605,8 +7605,8 @@
         }
       ],
       "file": "Devotional/dev-kamal/template.js",
-      "hash": "d0c3a6fa324a36ee51167938830a377db1a9e9a2d4d48771b8bebff521462f18",
-      "size": 1759
+      "hash": "2ac62b5b65944aec37e56e855f30f75945f713541dabcf349ef3d9c320d13e39",
+      "size": 2268
     },
     {
       "id": "quote-photo-vichar",
@@ -7705,8 +7705,8 @@
         }
       ],
       "file": "Sad/sad-akela-chaand/template.js",
-      "hash": "7e124e5df01bea1dd3832639d6f0a76a3eae55857941bc9b7e67ad16099bc774",
-      "size": 2041
+      "hash": "cb61b52c9ba88f8534295c0482010c4c9d1bb17b10a2dd1cee9b1698fbddbc03",
+      "size": 2550
     },
     {
       "id": "quote-blackboard",
@@ -7730,8 +7730,8 @@
         }
       ],
       "file": "Quotes/quote-blackboard/template.js",
-      "hash": "00037eb5337c0b33ee4247e6ef4be8e2e60126c57a6f97665772f30e83f2bf00",
-      "size": 2216
+      "hash": "b8241f8c85055a920550aa6fc271c414bef89e4382317e09d3cfce6503a11f03",
+      "size": 2725
     },
     {
       "id": "lyr-neon-board",
@@ -7805,8 +7805,8 @@
         }
       ],
       "file": "Birthday/bday-star-night/template.js",
-      "hash": "ccb5357cb3b41ef8c897280ee89f27b2dd572f56fb1cc6954db35e4d4b2d1536",
-      "size": 1746
+      "hash": "22ac6e33da424d6aadeb7b9e88dd69e910e9acc184af6811a41eda86725f20df",
+      "size": 2255
     },
     {
       "id": "love-sunset",
@@ -7880,8 +7880,8 @@
         }
       ],
       "file": "Sad/sad-adhoori-kahani/template.js",
-      "hash": "822c5b67ec5b4358aad27a9a0a2f3208f71dfda6fc6e67b699c2e1ce0653af2c",
-      "size": 4707
+      "hash": "883ad4e65020e4a12bae5e3d8790d96b7b7c0336f435397647cc11a93d8836f3",
+      "size": 5216
     },
     {
       "id": "quote-blur-card",
@@ -7930,8 +7930,8 @@
         }
       ],
       "file": "Love/love-dil-frame/template.js",
-      "hash": "8083a5728d5d8bb3c196082b1407062879617c5a01696e42f3715a7e35e56e9a",
-      "size": 4258
+      "hash": "f075316aca36cb2e74e2ff3e757f2ef5dda6248e314b1d5f1a15b6de44e81bf7",
+      "size": 4767
     },
     {
       "id": "bday-gold-frame",
@@ -8005,8 +8005,8 @@
         }
       ],
       "file": "Devotional/dev-shubh-mandal/template.js",
-      "hash": "efe1a6f4453a7ea2f8283f0f1b1a94191360aca2e3bc0b4bd4ca9f003a3145a9",
-      "size": 4536
+      "hash": "c991a98d94a3472879d4644b397f72421c5641e5dbbab0d79fd89d47f7a8132b",
+      "size": 5045
     },
     {
       "id": "gm-sunshine-card",
@@ -8030,8 +8030,8 @@
         }
       ],
       "file": "Good Morning/gm-sunshine-card/template.js",
-      "hash": "bfcd969e5d62fca671ffcccc9ed69f60ef87cf30fff0edf1f0be0e6e3a3d4db0",
-      "size": 4432
+      "hash": "693b17bab1128999ef649773e4a20a7e32e2f033c195b570cdf3073a23c4a6d6",
+      "size": 4941
     },
     {
       "id": "love-001-rose-chamak-diagonal",
@@ -8510,8 +8510,8 @@
         }
       ],
       "file": "Devotional/bhakti-004-jamuni-fanus-card/template.js",
-      "hash": "abc5b138169d563f14946048503804fb7a9b823ec7b6fbf64214880fe37afe31",
-      "size": 9704
+      "hash": "abd63c943d93b3ce88a665964cf160b3196961405c40bd574643fe72dea93290",
+      "size": 10213
     },
     {
       "id": "lyric-004-neela-sur-zoom",
@@ -8926,8 +8926,8 @@
         }
       ],
       "file": "Sad/sad-007-purana-bokeh-card/template.js",
-      "hash": "ac9384780f195142914a7880a522897b8c5539e95003f17c6922bc9b0535eefa",
-      "size": 9999
+      "hash": "369d2e4e53ac5f61e96294aa82c274c7e6505d5a18b4d8761f74f7c6f0d9717f",
+      "size": 10508
     },
     {
       "id": "bhakti-007-sunehri-mandala-pan-left",
@@ -9949,8 +9949,8 @@
         }
       ],
       "file": "Lyrical/lyric-014-gulabi-barish-card/template.js",
-      "hash": "76d65cc9f19d2a50825312b6a004e282fa84c7c538184394ac2fb80ad50eb9f7",
-      "size": 9532
+      "hash": "dfe9fc1707decf7d40d624af4650d22dd39d13ea6fc47449e76af458342e40fc",
+      "size": 10041
     },
     {
       "id": "bday-014-rangeen-confetti-behta",
@@ -10409,8 +10409,8 @@
         }
       ],
       "file": "Birthday/bday-017-pudina-ghubbare-card/template.js",
-      "hash": "540e3eae7d56d0639e39e4ad0ce6dab83cc5422c0703195f7a047a4322278d4c",
-      "size": 10450
+      "hash": "81246f30cf25c2808f83b03b93b85afd55bad424c010e994cdcf30b012f4563e",
+      "size": 10959
     },
     {
       "id": "gm-017-sunehri-panchhi-card",
@@ -10428,8 +10428,8 @@
         }
       ],
       "file": "Good Morning/gm-017-sunehri-panchhi-card/template.js",
-      "hash": "23faf357fccdf2de2e037367bc6316cd8d6f2fa6110df56c348a08e3b061937c",
-      "size": 10684
+      "hash": "c128283a012df53db2777c1a7e6de53dd9f2c3fa31f2df5024e9ddf44b7c9902",
+      "size": 11193
     },
     {
       "id": "quote-017-neela-film-behta",
@@ -10800,8 +10800,8 @@
         }
       ],
       "file": "Devotional/bhakti-020-angaar-phool-split/template.js",
-      "hash": "0fdc8f2adf1a776f0793a87ce40e19bdaa3b1b3fb188b53d498e2b37169c5932",
-      "size": 9634
+      "hash": "abf9aaae7d7952c61a6deec5f5437bcbe8950eb71ddecae7d9582ae9a89e9e91",
+      "size": 10143
     },
     {
       "id": "lyric-020-shaam-bokeh-stack",
@@ -10869,8 +10869,8 @@
         }
       ],
       "file": "Good Morning/gm-020-sona-bokeh-card/template.js",
-      "hash": "c50c7ebd3c898a4eefb05e5c0dbfa212331eb0c65e6d1de6545d57ae8f9e3fc8",
-      "size": 10466
+      "hash": "224b3735dadc5673c91e4d2d8157e3235ea491a050655b45b569fa9c48377a82",
+      "size": 10975
     },
     {
       "id": "quote-020-noir-dhool-card",
@@ -10894,8 +10894,8 @@
         }
       ],
       "file": "Quotes/quote-020-noir-dhool-card/template.js",
-      "hash": "c2641b6e40fbf41d69db546af709248d74e1f74acd072e6a88c2483b1b96c179",
-      "size": 9612
+      "hash": "d177a7b9bc7a876f69063986ee3927c2828242db0108b186d1c767eff6835eae",
+      "size": 10121
     },
     {
       "id": "love-021-fika-jugnu-parallax",
@@ -11739,8 +11739,8 @@
         }
       ],
       "file": "Good Morning/gm-026-gulabi-panchhi-split/template.js",
-      "hash": "27ee9232919e911e5ea8f22a8bbb2271ccd7410984e01d45770e1aabb208b910",
-      "size": 10106
+      "hash": "bebd7096aa2d593275344e38f22fcfba85e6e72d75f5e4116b4d2b24cd3d8a3b",
+      "size": 10615
     },
     {
       "id": "quote-026-shaam-dhool-card",
@@ -12269,8 +12269,8 @@
         }
       ],
       "file": "Lyrical/lyric-030-fika-bokeh-split/template.js",
-      "hash": "4443e804cf1b9920d9e685aa082d14aaea7eecd25678bac70e28d3f5fb493e7a",
-      "size": 9597
+      "hash": "0fb8861b2d71ae4b678980fdb5c816042e6a8e15f729a22410aa46f3e7b3ac46",
+      "size": 10106
     },
     {
       "id": "bday-030-taaza-confetti-jhoola",
@@ -12357,8 +12357,8 @@
         }
       ],
       "file": "Love/love-031-shaam-dhool-split/template.js",
-      "hash": "964250b230899949699617b219979c30cb39ad6d39a1a73fba35344e91de2538",
-      "size": 9895
+      "hash": "243d18c4d097fe46c223ae62c4d0880f11b2f9bdb9845b62592e845cf8a7fbd4",
+      "size": 10404
     },
     {
       "id": "sad-031-dhundh-barf-parallax",
@@ -12515,8 +12515,8 @@
         }
       ],
       "file": "Sad/sad-032-fika-taare-split/template.js",
-      "hash": "26db91992f18974b55939fb056882346014509ccb3146928d594fd8efa5d16db",
-      "size": 10208
+      "hash": "18efbabbe4577ef58dd30dcc1cbbdafadb64a293f37fde8c680fad7e5cd23111",
+      "size": 10717
     },
     {
       "id": "bhakti-032-sunehri-diya-diagonal",
@@ -12862,8 +12862,8 @@
         }
       ],
       "file": "Birthday/bday-034-rangeen-banner-card/template.js",
-      "hash": "583f38d45290b44d68de4d0f53dea7a84f08764da0cc1050794dd48709e51cf1",
-      "size": 11420
+      "hash": "7e9dbc4cbc464632e5b52217e2426656751171dd5945fe241213feacccd90105",
+      "size": 11929
     },
     {
       "id": "gm-034-pudina-panchhi-pull",
@@ -13228,8 +13228,8 @@
         }
       ],
       "file": "Sad/sad-037-shaam-barish-split/template.js",
-      "hash": "4fc69f18b845d1d17db915a5943f6f8c50ccc47ce248d6c8464edca1913f3e60",
-      "size": 10754
+      "hash": "2ca43ce4cd0cb6236d5af6a5c37a4a1b13e7ed7961a0047f8c6c117070db5cdf",
+      "size": 11263
     },
     {
       "id": "bhakti-037-sunehri-jugnu-parallax",
@@ -13329,8 +13329,8 @@
         }
       ],
       "file": "Quotes/quote-037-noir-dhool-card/template.js",
-      "hash": "6faee747eab9a549110e525f3c29d0a78e406232121a7fd224cf0900ec310e1e",
-      "size": 10386
+      "hash": "5005c9b9b670b6c5a521fed6e2f916f3f2a93d57e922212387ac26829c91b93c",
+      "size": 10895
     },
     {
       "id": "love-038-purana-pankhudi-parallax",
@@ -13563,8 +13563,8 @@
         }
       ],
       "file": "Birthday/bday-039-pudina-chamak-card/template.js",
-      "hash": "1d9e2ca9978c707a39d5643655e94a626b393e286033b8e2cdc7701038a54289",
-      "size": 10774
+      "hash": "7d20aa2d120e441d14a26e6e0cb9596289dc9d037e75cc36df3a5e50199258f6",
+      "size": 11283
     },
     {
       "id": "gm-039-rose-dhool-parallax",
@@ -13664,8 +13664,8 @@
         }
       ],
       "file": "Devotional/bhakti-040-shaam-diya-card/template.js",
-      "hash": "912b0a651572e3706090ad9ed5b52a9c69ba2a3f9f16521e0f17fb3a9a8814f6",
-      "size": 10685
+      "hash": "44b7b30a42ffabd390632e809d3119103b77ae45d77b2df8f6a06d9eff42e8ae",
+      "size": 11194
     },
     {
       "id": "lyric-040-rangeen-sur-jhoola",
@@ -14193,8 +14193,8 @@
         }
       ],
       "file": "Quotes/quote-043-sunehri-dhool-split/template.js",
-      "hash": "d0f85d1b117eb36dec161a41b7933f48c360b6722b4699b66ed6e84667502393",
-      "size": 10187
+      "hash": "86da1ffb35b2a8cd5ddc8c9fc77160464a9d37535e749c2e30198ad139caa49a",
+      "size": 10696
     },
     {
       "id": "love-044-gulabi-dil-fall",
@@ -14250,8 +14250,8 @@
         }
       ],
       "file": "Devotional/bhakti-044-savera-mandala-split/template.js",
-      "hash": "0df2d98618d8380c3bc80adf441781fbc6bccf3cb4553d6b5e7790a0a3eb4bf6",
-      "size": 10170
+      "hash": "06513ad70ffcca3020f7e0efbe3471635c14f356f3d82f4cb74f644df1756e37",
+      "size": 10679
     },
     {
       "id": "lyric-044-raat-beats-fall",
@@ -14433,8 +14433,8 @@
         }
       ],
       "file": "Birthday/bday-045-cine-ghubbare-card/template.js",
-      "hash": "8ffb8b21cf312637a5ca9599d05c2d098636e37b49f35ba54a707238df44debb",
-      "size": 11135
+      "hash": "a9b5c40b821616bad8d268e50fa508930063f02298f5e17aeb3c6e1a66fe026e",
+      "size": 11644
     },
     {
       "id": "gm-045-rose-phool-split",
@@ -14509,8 +14509,8 @@
         }
       ],
       "file": "Sad/sad-046-pudina-barish-split/template.js",
-      "hash": "60074c257f8604a25272fe068acc30b565c79207c5b6ec8522ddcf8d455408d4",
-      "size": 10316
+      "hash": "5a0a7707396e75300ebae54079ed664d2f9bb3ff6abf77b028952e61df6d2299",
+      "size": 10825
     },
     {
       "id": "bhakti-046-sona-om-split",
@@ -15532,8 +15532,8 @@
         }
       ],
       "file": "Lyrical/lyric-053-fika-bokeh-split/template.js",
-      "hash": "591a788be499af9f6ccdeb37f51b28952167898fdec4ae51e411fb6307447727",
-      "size": 10367
+      "hash": "76661b922f06ad8ec64a01962796754fb7788822688c49a88012e8b481361b66",
+      "size": 10876
     },
     {
       "id": "bday-053-cine-ghubbare-parallax",
@@ -15626,8 +15626,8 @@
         }
       ],
       "file": "Love/love-054-angaar-kiran-split/template.js",
-      "hash": "77159eaac8bd6d0ddd9df53a2f88d608a9e5a7fbd4ef2ab0535e4e73fcf70708",
-      "size": 10613
+      "hash": "3cc667d85a4dee17bb30fa99b891160e849ae0340c977ff1a6ac28d7cd66f617",
+      "size": 11122
     },
     {
       "id": "sad-054-noir-dhool-fall",
@@ -15834,8 +15834,8 @@
         }
       ],
       "file": "Lyrical/lyric-055-raat-bokeh-card/template.js",
-      "hash": "90b730a7e70d08b874c0b762ccd720baf340c15d2203c99f1345a4d7988c84c2",
-      "size": 10372
+      "hash": "b6f6c79fd9a23ff7ef75ac8909947795e057dd7c1a3103efc78abc809c273a36",
+      "size": 10881
     },
     {
       "id": "bday-055-savera-banner-pull",
@@ -16067,8 +16067,8 @@
         }
       ],
       "file": "Love/love-057-sunehri-dil-split/template.js",
-      "hash": "39a3db1639a6f2cf98d448b688d2cf10024b0909aff1b44bc45f8ae5b950f7f5",
-      "size": 9814
+      "hash": "43886b755c55e1655096b6ce7870af78c814d746e6a498bb7de0d1dacd9be56c",
+      "size": 10323
     },
     {
       "id": "sad-057-raat-dhool-pull",
@@ -16401,8 +16401,8 @@
         }
       ],
       "file": "Devotional/bhakti-059-shaam-chamak-card/template.js",
-      "hash": "4088a1f05410becf18e8d2ef95febc7a21c70f28a017e3bf50f7a30348f51c65",
-      "size": 10362
+      "hash": "0b88eb78e000272efca55f50b45e87d7becb5a14d3712e1a16d158946d1ea9ea",
+      "size": 10871
     },
     {
       "id": "lyric-059-rangeen-toota-taara-rise",
@@ -16470,8 +16470,8 @@
         }
       ],
       "file": "Good Morning/gm-059-savera-pankhudi-split/template.js",
-      "hash": "18d44f9d64f65bb395ceef214dac6d0ff355889e84b2ebada9733ab940a114e0",
-      "size": 9617
+      "hash": "bb4ec8d4c206860b331bf2d63720b4973443b9f036905f216c9bf669b461faa6",
+      "size": 10126
     },
     {
       "id": "quote-059-pudina-quote-card",
@@ -16766,8 +16766,8 @@
         }
       ],
       "file": "Good Morning/gm-061-rose-chamak-split/template.js",
-      "hash": "ced472b0f44769dcf968448e62626e38a92e50aabae394cafe32915087c272da",
-      "size": 10351
+      "hash": "0bc85b87853909929e76787c2b6ea2f77c122e751cb34d38770fb35df7084ca6",
+      "size": 10860
     },
     {
       "id": "quote-061-fika-chamak-behta",
@@ -16993,8 +16993,8 @@
         }
       ],
       "file": "Devotional/bhakti-063-sona-chamak-card/template.js",
-      "hash": "09d5a152212b2b677c8ca3ac24c6b5d2b8523e07d451cef37980dd90367feb55",
-      "size": 9505
+      "hash": "f9c254e8a0f64543ab7fa1a0db90c9d1bf973d363f5894d8a0d975abd5559aea",
+      "size": 10014
     },
     {
       "id": "lyric-063-gulabi-sur-card",
@@ -17075,8 +17075,8 @@
         }
       ],
       "file": "Quotes/quote-063-dhundh-pankhudi-card/template.js",
-      "hash": "9279fd5e9d0396832861fa9a4c0459a205e58eedf835a761cb56bb9cdb52c107",
-      "size": 9656
+      "hash": "72633b03121a0ff29a1fb93addccd00ee9a3b3849d0f245a17613d7da4d6280a",
+      "size": 10165
     },
     {
       "id": "love-064-angaar-dil-card",
@@ -17195,8 +17195,8 @@
         }
       ],
       "file": "Good Morning/gm-064-sunehri-kiran-split/template.js",
-      "hash": "27639ce27e214313e641bfca9e7a8ad3f80bf7bffb6f9221ebc4225b58e2c500",
-      "size": 10397
+      "hash": "e1ec3e1b0ce35d0bd186404aee6754a75fbe34c42ae71de47738393d3e28a9dd",
+      "size": 10906
     },
     {
       "id": "quote-064-cine-kiran-saans",
@@ -17359,8 +17359,8 @@
         }
       ],
       "file": "Quotes/quote-065-pudina-quote-card/template.js",
-      "hash": "ab53a17ad5c51f5077be99da22546463ae6a64a1a1a680eb45d8cc215cbfb455",
-      "size": 10622
+      "hash": "3ba44bdfb54c6c99d773a32dfaa4f2518746eac7543a00022539dbdd3acb8330",
+      "size": 11131
     },
     {
       "id": "love-066-purana-taare-behta",
@@ -17403,8 +17403,8 @@
         }
       ],
       "file": "Sad/sad-066-shaam-barish-card/template.js",
-      "hash": "6e99a24e5e0d72b0f94ad28e01ce6fb79b21fe26e8de0352f9b3cbac2fb43350",
-      "size": 9818
+      "hash": "7a97b497551ef83ff09f6c17da587c29a12eeec3360f4813abc61effc7d186a0",
+      "size": 10327
     },
     {
       "id": "bhakti-066-sona-fanus-card",
@@ -17643,8 +17643,8 @@
         }
       ],
       "file": "Quotes/quote-067-neela-dhool-card/template.js",
-      "hash": "c219a232f4a60a9db511f85afcc92ae79c580da38b1f589634980958a76d2abe",
-      "size": 9877
+      "hash": "99d2cc8fae0c489f1d8e763da566a20666264bc1fc653e4a88761ba5f43f29e5",
+      "size": 10386
     },
     {
       "id": "love-068-fika-kiran-parallax",
@@ -17933,8 +17933,8 @@
         }
       ],
       "file": "Quotes/quote-069-fika-quote-card/template.js",
-      "hash": "aec989ecd4745f958cb6d80f1933f5b44cd5d6db2dcd52ba023fda7afb0a44c0",
-      "size": 9778
+      "hash": "909028a95865e7b1550aabf78954950a19b6eb651f7fc3b073d90d07c1a37c4f",
+      "size": 10287
     },
     {
       "id": "love-070-fika-dhadkan-fall",
@@ -18412,8 +18412,8 @@
         }
       ],
       "file": "Sad/sad-073-purana-pankhudi-card/template.js",
-      "hash": "6bba5b5dae21aab987599e71fa0394130d916b00a9cf9809d36ef137cfcd6660",
-      "size": 9755
+      "hash": "e8b46e72e18ad693903a728a458e4754ec563c4b48c1bb1712e05eb9acf54d54",
+      "size": 10264
     },
     {
       "id": "bhakti-073-purana-jugnu-zoom",
@@ -19643,8 +19643,8 @@
         }
       ],
       "file": "Quotes/quote-081-purana-dhool-card/template.js",
-      "hash": "a9a39d1e51f8e8464d571235275f6bf305803238c62097fa8a71bd54282cd5d4",
-      "size": 9575
+      "hash": "6c367a6b4a815718e7ffb39e100c90c912cef6680eaf5574455da25f8b27fd54",
+      "size": 10084
     },
     {
       "id": "love-082-shaam-dil-pan-left",
@@ -19807,8 +19807,8 @@
         }
       ],
       "file": "Love/love-083-purana-jugnu-card/template.js",
-      "hash": "31a7f1832f360792f904e4f26d3025a3c871830e170f11685cbe5edadd439e67",
-      "size": 10160
+      "hash": "7e968d12a97ed948e1d2871fabc4b68bbd209a40083e8aca7774f3e81e3939bf",
+      "size": 10669
     },
     {
       "id": "sad-083-raat-pankhudi-split",
@@ -19971,8 +19971,8 @@
         }
       ],
       "file": "Sad/sad-084-noir-pankhudi-split/template.js",
-      "hash": "acec79809426759b2be5be16a8fa2cb7b360e9c7d8746994d321f7a6eb54f8f1",
-      "size": 9647
+      "hash": "32bbca23ae7f8a0a5d737ba7a3750c8f460e0583f39b04d58406c5387800c350",
+      "size": 10156
     },
     {
       "id": "bhakti-084-sunehri-phool-fall",
@@ -20009,8 +20009,8 @@
         }
       ],
       "file": "Lyrical/lyric-084-jamuni-barish-card/template.js",
-      "hash": "e77679303194a998e3c5a94cefa147d3b049c20efd8f8812fd4fb3f0e625a294",
-      "size": 9537
+      "hash": "d320eff26581b06468f648a384d90ebc42ece00faa8a085bb9cd949a91e44c53",
+      "size": 10046
     },
     {
       "id": "bday-084-cine-confetti-beat",
@@ -20420,8 +20420,8 @@
         }
       ],
       "file": "Lyrical/lyric-087-jamuni-bokeh-card/template.js",
-      "hash": "2d105e9d33a9ff828a999ae9c5c8a55d04869e58d1d93eb2fc226a16c1e1bc1a",
-      "size": 9647
+      "hash": "6481ecdf9c65b512ef7c012ef81b50608bd7929ce4b19dea60f27531a3df6211",
+      "size": 10156
     },
     {
       "id": "bday-087-sunehri-barf-fall",
@@ -20616,8 +20616,8 @@
         }
       ],
       "file": "Quotes/quote-088-cine-taare-card/template.js",
-      "hash": "61437d2f0e5fbf20c08726647a39f0a97f1c3f709ae453dfc073277cacf2823b",
-      "size": 10297
+      "hash": "8d58200237ba7737e9b69675413771006605fe408c881e45dd0316d6366acb92",
+      "size": 10806
     },
     {
       "id": "love-089-rose-dil-jodi",
@@ -20856,8 +20856,8 @@
         }
       ],
       "file": "Quotes/quote-090-noir-quote-card/template.js",
-      "hash": "406235f29987bdb84baa61d5e78a63219fa5ad2021c5e0512f8c0a3e70e40133",
-      "size": 10279
+      "hash": "767c2957d0604de7376e5148a497e92d9c81eb9f1ac3addcc6eda19e36ed7ecd",
+      "size": 10788
     },
     {
       "id": "bhakti-091-sunehri-dhool-parallax",
