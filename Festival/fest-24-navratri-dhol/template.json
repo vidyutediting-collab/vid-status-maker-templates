@@ -1,0 +1,23 @@
+{
+  "id": "fest-24-navratri-dhol",
+  "name": "Festival 24 - Navratri Garba Mandala",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -266,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Navratri ki shubhkamnayein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Mata Di",
+      "type": "text"
+    }
+  ]
+}

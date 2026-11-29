@@ -1,0 +1,23 @@
+{
+  "id": "fest-11-holi-splash",
+  "name": "Festival 11 - Holi Rang Splash",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -279,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Bura na mano, Holi hai!",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Holi",
+      "type": "text"
+    }
+  ]
+}

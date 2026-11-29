@@ -1,0 +1,23 @@
+{
+  "id": "ann-19-spotlight-couple",
+  "name": "Anniversary 19 - Spotlight Jodi",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 2,
+  "order": -292,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tum dono ek jaise",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jodi Number One",
+      "type": "text"
+    }
+  ]
+}

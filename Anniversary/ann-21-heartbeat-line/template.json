@@ -1,0 +1,23 @@
+{
+  "id": "ann-21-heartbeat-line",
+  "name": "Anniversary 21 - Dhadkan Line",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -290,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Teri dhadkan meri dhadkan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ek dhadkan, do dil",
+      "type": "text"
+    }
+  ]
+}

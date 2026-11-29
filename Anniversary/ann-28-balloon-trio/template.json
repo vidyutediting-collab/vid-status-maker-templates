@@ -1,0 +1,23 @@
+{
+  "id": "ann-28-balloon-trio",
+  "name": "Anniversary 28 - Gubbare Party",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -283,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Celebrate karo, pyaar bhara din",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fest-14-christmas-bulbs",
+  "name": "Festival 14 - Christmas Bulbs",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -276,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Merry Christmas, khushiyon bhara din",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Merry Christmas",
+      "type": "text"
+    }
+  ]
+}

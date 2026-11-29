@@ -1,0 +1,23 @@
+{
+  "id": "ann-17-gold-confetti",
+  "name": "Anniversary 17 - Sunehri Confetti",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -294,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sunehri yaadon ka jashn",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Golden Anniversary",
+      "type": "text"
+    }
+  ]
+}

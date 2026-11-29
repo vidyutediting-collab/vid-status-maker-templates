@@ -1,0 +1,23 @@
+{
+  "id": "fest-12-akash-lantern",
+  "name": "Festival 12 - Akash Diya Lantern",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -278,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Subh Deepawali",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Roshni ka tyohar",
+      "type": "text"
+    }
+  ]
+}

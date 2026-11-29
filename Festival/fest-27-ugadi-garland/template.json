@@ -1,0 +1,23 @@
+{
+  "id": "fest-27-ugadi-garland",
+  "name": "Festival 27 - Ugadi Toran",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -263,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ugadi ki hardik shubhkamnayein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Naya varsh, nayi khushi",
+      "type": "text"
+    }
+  ]
+}

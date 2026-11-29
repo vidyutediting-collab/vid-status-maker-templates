@@ -1,0 +1,23 @@
+{
+  "id": "fest-17-pongal-sun",
+  "name": "Festival 17 - Pongal Suraj",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -273,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Pongal ki dher saari badhai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Har din khushi",
+      "type": "text"
+    }
+  ]
+}

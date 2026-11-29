@@ -1,0 +1,23 @@
+{
+  "id": "ann-25-gold-hairline",
+  "name": "Anniversary 25 - Sunehri Lakeer",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -286,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sunehri lakeer, pyaar ki",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ann-20-smoke-romance",
+  "name": "Anniversary 20 - Romance Dhuan",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -291,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil ki baat, dhuen ke saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    }
+  ]
+}

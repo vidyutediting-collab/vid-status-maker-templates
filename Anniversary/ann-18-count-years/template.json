@@ -1,0 +1,29 @@
+{
+  "id": "ann-18-count-years",
+  "name": "Anniversary 18 - Saal Ginti",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -293,
+  "fields": [
+    {
+      "k": "years",
+      "label": "Saal (number)",
+      "def": "5",
+      "type": "text"
+    },
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Saath nibhaye, pyaar badhaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

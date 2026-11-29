@@ -1,0 +1,23 @@
+{
+  "id": "ann-16-split-hearts-two",
+  "name": "Anniversary 16 - Dil Ka Milap",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 2,
+  "order": -295,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Do dil, ek kahani",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Anniversary Mubarak",
+      "type": "text"
+    }
+  ]
+}

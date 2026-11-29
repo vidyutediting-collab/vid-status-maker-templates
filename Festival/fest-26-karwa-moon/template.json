@@ -1,0 +1,23 @@
+{
+  "id": "fest-26-karwa-moon",
+  "name": "Festival 26 - Karwa Chauth Chand",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 2,
+  "order": -264,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Chand dekh ke, tumhara chehra",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Karwa Chauth Mubarak",
+      "type": "text"
+    }
+  ]
+}

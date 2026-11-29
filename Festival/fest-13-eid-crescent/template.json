@@ -1,0 +1,23 @@
+{
+  "id": "fest-13-eid-crescent",
+  "name": "Festival 13 - Eid Chand Arch",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -277,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Eid Mubarak, sab ko mubarak",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Eid Mubarak",
+      "type": "text"
+    }
+  ]
+}

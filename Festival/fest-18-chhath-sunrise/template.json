@@ -1,0 +1,23 @@
+{
+  "id": "fest-18-chhath-sunrise",
+  "name": "Festival 18 - Chhath Surya Arghya",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -272,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Chhath Puja ki shubhkamnayein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Chhathi Maiya",
+      "type": "text"
+    }
+  ]
+}

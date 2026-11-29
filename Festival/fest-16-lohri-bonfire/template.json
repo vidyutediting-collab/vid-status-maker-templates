@@ -1,0 +1,23 @@
+{
+  "id": "fest-16-lohri-bonfire",
+  "name": "Festival 16 - Lohri Aag",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -274,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Lohri ki dher saari shubhkamnayein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sundar Mundriye",
+      "type": "text"
+    }
+  ]
+}

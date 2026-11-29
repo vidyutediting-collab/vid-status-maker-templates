@@ -1,0 +1,23 @@
+{
+  "id": "fest-22-gudi-padwa-bunting",
+  "name": "Festival 22 - Gudi Padwa Bunting",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -268,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Gudi Padwa ki shubhkamnayein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Naya Varsh",
+      "type": "text"
+    }
+  ]
+}

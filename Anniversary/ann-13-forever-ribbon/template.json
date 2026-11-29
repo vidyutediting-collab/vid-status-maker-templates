@@ -1,0 +1,23 @@
+{
+  "id": "ann-13-forever-ribbon",
+  "name": "Anniversary 13 - Forever Ribbon",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -298,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tum mere saath hamesha",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Forever Yours",
+      "type": "text"
+    }
+  ]
+}

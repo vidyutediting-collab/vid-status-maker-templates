@@ -1,0 +1,23 @@
+{
+  "id": "fest-19-ganpati-rays",
+  "name": "Festival 19 - Ganpati Kirnein",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -271,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ganpati Bappa Morya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Mangal Murti",
+      "type": "text"
+    }
+  ]
+}

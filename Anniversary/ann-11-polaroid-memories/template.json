@@ -1,0 +1,23 @@
+{
+  "id": "ann-11-polaroid-memories",
+  "name": "Anniversary 11 - Polaroid Yaadein",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 2,
+  "order": -300,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Hamesha saath, har saal",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ann-15-orbit-hearts",
+  "name": "Anniversary 15 - Dil Ka Chakkar",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -296,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har dhadkan tumhare naam",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hamesha ke liye",
+      "type": "text"
+    }
+  ]
+}

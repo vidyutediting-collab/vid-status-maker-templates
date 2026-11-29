@@ -1,0 +1,23 @@
+{
+  "id": "ann-22-twinkle-night",
+  "name": "Anniversary 22 - Taaron Bhari Raat",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -289,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Taaron bhari raat, tum mere saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Our Night",
+      "type": "text"
+    }
+  ]
+}

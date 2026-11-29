@@ -1,0 +1,23 @@
+{
+  "id": "ann-26-heart-cut",
+  "name": "Anniversary 26 - Dil Ki Khidki",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 2,
+  "order": -285,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Khidki se dikhta tumhara chehra",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Tum meri duniya",
+      "type": "text"
+    }
+  ]
+}

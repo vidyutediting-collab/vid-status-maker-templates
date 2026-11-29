@@ -1,0 +1,23 @@
+{
+  "id": "ann-14-love-letter-wipe",
+  "name": "Anniversary 14 - Prem Patra Wipe",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -297,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tum meri roshni ho",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sirf tumhare liye",
+      "type": "text"
+    }
+  ]
+}

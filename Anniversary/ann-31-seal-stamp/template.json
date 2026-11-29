@@ -1,0 +1,23 @@
+{
+  "id": "ann-31-seal-stamp",
+  "name": "Anniversary 31 - Mohar Wali Yaad",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -280,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Pakka wada, hamesha ke liye",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

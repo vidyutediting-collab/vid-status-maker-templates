@@ -1,0 +1,23 @@
+{
+  "id": "fest-15-newyear-fireworks",
+  "name": "Festival 15 - Naya Saal Fireworks",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -275,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Naya saal, nayi shuruaat",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy New Year",
+      "type": "text"
+    }
+  ]
+}

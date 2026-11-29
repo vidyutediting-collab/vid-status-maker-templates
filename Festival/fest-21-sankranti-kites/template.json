@@ -1,0 +1,23 @@
+{
+  "id": "fest-21-sankranti-kites",
+  "name": "Festival 21 - Sankranti Patang",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -269,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Uncha uda, patang ki tarah",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Makar Sankranti",
+      "type": "text"
+    }
+  ]
+}

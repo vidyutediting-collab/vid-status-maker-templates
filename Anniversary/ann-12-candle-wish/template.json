@@ -1,0 +1,23 @@
+{
+  "id": "ann-12-candle-wish",
+  "name": "Anniversary 12 - Candle Wish",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -299,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ek aur saal, ek aur wish",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

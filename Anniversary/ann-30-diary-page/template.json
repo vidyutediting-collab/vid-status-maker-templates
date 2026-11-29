@@ -1,0 +1,23 @@
+{
+  "id": "ann-30-diary-page",
+  "name": "Anniversary 30 - Diary Ka Panna",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -281,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ye panna hamari kahani",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Our Diary",
+      "type": "text"
+    }
+  ]
+}

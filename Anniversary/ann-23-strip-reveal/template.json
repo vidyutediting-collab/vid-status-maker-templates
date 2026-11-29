@@ -1,0 +1,23 @@
+{
+  "id": "ann-23-strip-reveal",
+  "name": "Anniversary 23 - Pattiyon Ka Khel",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -288,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har pal ek yaad",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Anniversary Special",
+      "type": "text"
+    }
+  ]
+}

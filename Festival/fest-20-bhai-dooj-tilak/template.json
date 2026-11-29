@@ -1,0 +1,23 @@
+{
+  "id": "fest-20-bhai-dooj-tilak",
+  "name": "Festival 20 - Bhai Dooj Tilak",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 2,
+  "order": -270,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Bhai Dooj ki dher saari khushiyan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bhai Behen ka pyaar",
+      "type": "text"
+    }
+  ]
+}

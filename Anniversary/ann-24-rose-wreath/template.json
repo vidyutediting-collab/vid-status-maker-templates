@@ -1,0 +1,23 @@
+{
+  "id": "ann-24-rose-wreath",
+  "name": "Anniversary 24 - Gulab Ka Haar",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -287,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Gulab jaise khoobsurat saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

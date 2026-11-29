@@ -1,0 +1,23 @@
+{
+  "id": "ann-29-glitter-years",
+  "name": "Anniversary 29 - Chamkeeli Yaadein",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -282,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yaadon ki chamak, saal dar saal",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Glitter Love",
+      "type": "text"
+    }
+  ]
+}

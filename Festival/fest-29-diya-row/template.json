@@ -1,0 +1,23 @@
+{
+  "id": "fest-29-diya-row",
+  "name": "Festival 29 - Diye Ki Kataar",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -261,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har aangan mein diya jale",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shubh Deepawali",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fest-25-tricolor-chakra",
+  "name": "Festival 25 - Tiranga Chakra",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -265,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Jai Hind, Vande Mataram",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Azadi ki shubhkamnayein",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fest-23-dussehra-bow",
+  "name": "Festival 23 - Dussehra Teer",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -267,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Burai par achhai ki jeet",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Shri Ram",
+      "type": "text"
+    }
+  ]
+}

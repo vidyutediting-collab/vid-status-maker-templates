@@ -1,0 +1,23 @@
+{
+  "id": "ann-27-gold-frame-zoom",
+  "name": "Anniversary 27 - Sunehri Frame",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -284,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har saal aur bhi khoobsurat",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Anniversary",
+      "type": "text"
+    }
+  ]
+}

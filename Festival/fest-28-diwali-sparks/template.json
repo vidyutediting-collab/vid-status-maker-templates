@@ -1,0 +1,23 @@
+{
+  "id": "fest-28-diwali-sparks",
+  "name": "Festival 28 - Diwali Chingari",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -262,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Roshni ka tyohar, sab ko mubarak",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Diwali",
+      "type": "text"
+    }
+  ]
+}
