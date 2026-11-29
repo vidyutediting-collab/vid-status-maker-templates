@@ -1,0 +1,23 @@
+{
+  "id": "devo-04-rath-yatra",
+  "name": "Devotional 4 - Rath Yatra",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -469,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय जगन्नाथ",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Rath Yatra",
+      "type": "text"
+    }
+  ]
+}

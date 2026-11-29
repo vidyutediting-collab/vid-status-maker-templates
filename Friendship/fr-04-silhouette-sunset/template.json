@@ -1,0 +1,23 @@
+{
+  "id": "fr-04-silhouette-sunset",
+  "name": "Friendship 4 - Silhouette Sunset",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -487,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dosti Forever",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

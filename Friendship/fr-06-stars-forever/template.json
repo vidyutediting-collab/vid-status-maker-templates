@@ -1,0 +1,23 @@
+{
+  "id": "fr-06-stars-forever",
+  "name": "Friendship 6 - Stars Forever",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -485,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Forever Friends",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

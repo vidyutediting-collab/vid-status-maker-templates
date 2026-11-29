@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "c50d69ea2ae4",
+  "rev": "87357231cf49",
   "categories": [
     {
       "name": "Love",
@@ -29,9 +29,1481 @@
     {
       "name": "Quotes",
       "emoji": "💬"
+    },
+    {
+      "name": "Anniversary",
+      "emoji": "💍"
+    },
+    {
+      "name": "Friendship",
+      "emoji": "🤝"
+    },
+    {
+      "name": "Festival",
+      "emoji": "🪔"
+    },
+    {
+      "name": "Attitude",
+      "emoji": "😎"
     }
   ],
   "templates": [
+    {
+      "id": "ann-01-pink-hearts",
+      "name": "Anniversary 1 - Pink Hearts",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Hum Tum",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-01-pink-hearts/template.js",
+      "hash": "b7ebe8f779c1b67b14d63d2fb501206c7334c1089950ffb04299fc3d01164256",
+      "size": 17172
+    },
+    {
+      "id": "ann-02-rose-golden-frame",
+      "name": "Anniversary 2 - Rose Golden Frame",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Saat Janam Ka Saath",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Mere Pyaar",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-02-rose-golden-frame/template.js",
+      "hash": "9eb2941f2b503bccdc7c7eb09245c62d2553d3043cade22a44dd35eedf10136d",
+      "size": 17154
+    },
+    {
+      "id": "ann-03-couple-split",
+      "name": "Anniversary 3 - Couple Split",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Hum Tum",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-03-couple-split/template.js",
+      "hash": "c704ac0046541e93b8ddb6d070306c61960854a4929deee57e5e40c1393050e9",
+      "size": 17468
+    },
+    {
+      "id": "ann-04-golden-shine",
+      "name": "Anniversary 4 - Golden Shine",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Our Forever",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-04-golden-shine/template.js",
+      "hash": "6bac4158466166689f15df7c7a56580427544289b838e5d5fd88c4fa5aea9daa",
+      "size": 17134
+    },
+    {
+      "id": "ann-05-heart-pulse",
+      "name": "Anniversary 5 - Heart Pulse",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-05-heart-pulse/template.js",
+      "hash": "a50499ed9346c1344868f7463aa3b91def9725e4b6bc62da78390ab37188104c",
+      "size": 17209
+    },
+    {
+      "id": "ann-06-rose-petals",
+      "name": "Anniversary 6 - Rose Petals",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-06-rose-petals/template.js",
+      "hash": "e8a1dd9d68871bf484cf869c4947b3767ec2e06106e7de02b5e5a71b5f0935fe",
+      "size": 17083
+    },
+    {
+      "id": "ann-07-years-together",
+      "name": "Anniversary 7 - Years Together",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Hum Tum",
+          "type": "text"
+        },
+        {
+          "k": "years",
+          "label": "Saal",
+          "def": "5",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-07-years-together/template.js",
+      "hash": "cbef1923f2fb5183a657e98ddbc16f4a18bc8e7dab2b081c2f13d33dfa846cde",
+      "size": 17537
+    },
+    {
+      "id": "ann-08-champagne-sparkle",
+      "name": "Anniversary 8 - Champagne Sparkle",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Cheers To Us",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-08-champagne-sparkle/template.js",
+      "hash": "a9461f0fd3a885445cc34e93d9c88d7f65a3a293fab3f9776f0df1ed7399c2f0",
+      "size": 17207
+    },
+    {
+      "id": "ann-09-mandala-heart",
+      "name": "Anniversary 9 - Mandala Heart",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-09-mandala-heart/template.js",
+      "hash": "9fba2e3a84c546300ea5ef3653ee7f4694f9c10ba13bf39b565d7173dc28cfe9",
+      "size": 17121
+    },
+    {
+      "id": "ann-10-pink-balloons",
+      "name": "Anniversary 10 - Pink Balloons",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Anniversary",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Anniversary/ann-10-pink-balloons/template.js",
+      "hash": "e2d3e6da4ec5cb815fbb52fc29f71ca2f7ed382e4e7b762838ef43c5d0fbf059",
+      "size": 17157
+    },
+    {
+      "id": "fr-01-best-friends",
+      "name": "Friendship 1 - Best Friends",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Best Friends",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-01-best-friends/template.js",
+      "hash": "c25a4dac505b8cdbd390bfa8ee5771bcc78d02fcedca402fa5a0070a4c96ca41",
+      "size": 17376
+    },
+    {
+      "id": "fr-02-dosti-sunset",
+      "name": "Friendship 2 - Dosti Sunset",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "दोस्ती",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-02-dosti-sunset/template.js",
+      "hash": "9c99108944b102991c5a7c34bcb596df59204a57e80cbd7645987c2d70e291d5",
+      "size": 17061
+    },
+    {
+      "id": "fr-03-yeh-dosti",
+      "name": "Friendship 3 - Yeh Dosti",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Yeh Dosti",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Hum Nahi Todenge",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-03-yeh-dosti/template.js",
+      "hash": "63ee4cc8e6f23f14f04c1865db1d8f112d3c6b720998d600b867d6c03414b348",
+      "size": 17422
+    },
+    {
+      "id": "fr-04-silhouette-sunset",
+      "name": "Friendship 4 - Silhouette Sunset",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Dosti Forever",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-04-silhouette-sunset/template.js",
+      "hash": "4a3a7d9be409242b9d9e8547ffee665d14ee73caa817b480214e9e6c71d7841b",
+      "size": 17091
+    },
+    {
+      "id": "fr-05-neon-dosti",
+      "name": "Friendship 5 - Neon Dosti",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Dosti Forever",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-05-neon-dosti/template.js",
+      "hash": "74f9389b4ad36de43095b167288234e310504f8ede9f7cbbfca912c7b4458d20",
+      "size": 17081
+    },
+    {
+      "id": "fr-06-stars-forever",
+      "name": "Friendship 6 - Stars Forever",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Forever Friends",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-06-stars-forever/template.js",
+      "hash": "dc8cd61b7d2dcb7d5958f8711ff00080f1979694854ba909fb9c58078986c1c8",
+      "size": 17107
+    },
+    {
+      "id": "fr-07-bff-bold",
+      "name": "Friendship 7 - BFF Bold",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "BFF",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-07-bff-bold/template.js",
+      "hash": "a4b3fe85c06b48827c8c32ccad3244007fb3506b6b451baebf349ca916f2938a",
+      "size": 17013
+    },
+    {
+      "id": "fr-08-friends-rain",
+      "name": "Friendship 8 - Friends Rain",
+      "cat": [
+        "Friendship"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Yaad Rahegi Dosti",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaar",
+          "type": "text"
+        }
+      ],
+      "file": "Friendship/fr-08-friends-rain/template.js",
+      "hash": "33034ff9416334fba7a1bfc2f63eb2679b380288e15d64f9bd78e110ebb0698c",
+      "size": 17060
+    },
+    {
+      "id": "fest-01-diwali-diya",
+      "name": "Festival 1 - Diwali Diya",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शुभ दीपावली",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Happy Diwali",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-01-diwali-diya/template.js",
+      "hash": "aae98e8b815274c7d62b40d82a859495b5de8ae82ef0e7ba1f3c38e4d320382d",
+      "size": 17095
+    },
+    {
+      "id": "fest-02-lakshmi-gold",
+      "name": "Festival 2 - Lakshmi Gold",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शुभ दीपावली",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Lakshmi Ji ki kripa",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-02-lakshmi-gold/template.js",
+      "hash": "40af8dff58f4b921c1f8caf1499129e4ea2016c80cafdbf602b47b5e3999f6ed",
+      "size": 17128
+    },
+    {
+      "id": "fest-03-rakhi-thread",
+      "name": "Festival 3 - Rakhi Thread",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "हैप्पी रक्षाबंधन",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Bhai",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-03-rakhi-thread/template.js",
+      "hash": "3b0099485ffaae6fe02a5e28a3bb1a71361d32db693b1856ddeadd69c1d53cef",
+      "size": 17081
+    },
+    {
+      "id": "fest-04-ganesh-marigold",
+      "name": "Festival 4 - Ganesh Marigold",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "गणपति बप्पा मोरया",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ganpati Bappa",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-04-ganesh-marigold/template.js",
+      "hash": "57b31f8e94d0ef417b648a33694b0103c40a77c9991b4713ccc00ce71e2498a6",
+      "size": 17036
+    },
+    {
+      "id": "fest-05-krishna-peacock",
+      "name": "Festival 5 - Krishna Peacock",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जन्माष्टमी की शुभकामनाएं",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Nand Lala",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-05-krishna-peacock/template.js",
+      "hash": "98606bcb405641d062d9774a191b30b2cf1a8c37b6d8d2d380ecb1f77c324ca8",
+      "size": 17330
+    },
+    {
+      "id": "fest-06-navratri-durga",
+      "name": "Festival 6 - Navratri Durga",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माता दी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Navratri ki Shubhkamnayein",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-06-navratri-durga/template.js",
+      "hash": "c4cfdb7b557bfc4763dba79c590f2f756715128718c9f34b1a82ed0e3f582545",
+      "size": 17127
+    },
+    {
+      "id": "fest-07-rangoli-border",
+      "name": "Festival 7 - Rangoli Border",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Diwali",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shubh Deepavali",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-07-rangoli-border/template.js",
+      "hash": "b3cb12fa842d5c25ba9692ee6fcb88a94e96bac79405179199944e61570534df",
+      "size": 17166
+    },
+    {
+      "id": "fest-08-fireworks",
+      "name": "Festival 8 - Diwali Fireworks",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Diwali",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Khushiyon ki Diwali",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-08-fireworks/template.js",
+      "hash": "2e8a394dfc5dadca6851789d57e40363afe2515612573057b9bc610ecb04954d",
+      "size": 17195
+    },
+    {
+      "id": "fest-09-marigold-garland",
+      "name": "Festival 9 - Marigold Garland",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शुभ नवरात्रि",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Mata Di",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-09-marigold-garland/template.js",
+      "hash": "00585dc0e78ee72db856863867261e3a6dec0d3d127664eca42b73220a374d66",
+      "size": 17066
+    },
+    {
+      "id": "fest-10-lotus-glow",
+      "name": "Festival 10 - Lotus Glow",
+      "cat": [
+        "Festival"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Shubh Deepawali",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Roshni ka Tyohar",
+          "type": "text"
+        }
+      ],
+      "file": "Festival/fest-10-lotus-glow/template.js",
+      "hash": "4b9b7c5c8fefae162115367b25f5d153bad958abb53bf5da35be968cc0a58b3d",
+      "size": 17124
+    },
+    {
+      "id": "devo-01-lakshmi-gold-diya",
+      "name": "Devotional 1 - Lakshmi Gold Diya",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माँ लक्ष्मी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shubh Labh",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-01-lakshmi-gold-diya/template.js",
+      "hash": "941ffac1ca86a5b986ae4637b02d9757d5d48dbbe7677472f9cdf4d8b81dd51a",
+      "size": 17077
+    },
+    {
+      "id": "devo-02-om-namah-shivaya",
+      "name": "Devotional 2 - Om Namah Shivaya",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ नमः शिवाय",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Har Har Mahadev",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-02-om-namah-shivaya/template.js",
+      "hash": "bc81a9673a5866260b8fab7890bea907c9e7e50e01d546ea65b223878ff4bebd",
+      "size": 17075
+    },
+    {
+      "id": "devo-03-ganesh-gold",
+      "name": "Devotional 3 - Ganesh Gold",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्री गणेशाय नमः",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Ganesh",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-03-ganesh-gold/template.js",
+      "hash": "8c75f198bb155e6f6b75f670ee7af858bd079cb8293d8975351bc7ca41dbfa36",
+      "size": 17096
+    },
+    {
+      "id": "devo-04-rath-yatra",
+      "name": "Devotional 4 - Rath Yatra",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय जगन्नाथ",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Rath Yatra",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-04-rath-yatra/template.js",
+      "hash": "f4525ea7f076d4a53cd6235bc80ac762b7e3669561145f7dbba6d7744960b931",
+      "size": 17083
+    },
+    {
+      "id": "devo-05-krishna-gold",
+      "name": "Devotional 5 - Krishna Gold",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय श्री कृष्ण",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Radhe Radhe",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-05-krishna-gold/template.js",
+      "hash": "46b55c9964f8376f2c4de03c0569274e56d20870faf0a074efe54b4bea8c106b",
+      "size": 17096
+    },
+    {
+      "id": "devo-06-hanuman-bold",
+      "name": "Devotional 6 - Hanuman Bold",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय बजरंग बली",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Hanuman",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-06-hanuman-bold/template.js",
+      "hash": "5b86eb7250a63049ac24946ee5ea03dbec2e5deed630db6b179cd45ddf7b3da0",
+      "size": 17064
+    },
+    {
+      "id": "devo-07-jai-mata-di",
+      "name": "Devotional 7 - Jai Mata Di",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माता दी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Sherawali Maa",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-07-jai-mata-di/template.js",
+      "hash": "ad762e82e2f6510cc76e48227995603c97715a8af1268f7b8717298be11da982",
+      "size": 17110
+    },
+    {
+      "id": "devo-08-om-shanti",
+      "name": "Devotional 8 - Om Shanti",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ शांति",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shanti",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/devo-08-om-shanti/template.js",
+      "hash": "55814d8e2c4d46ea5116b2f6774980ff4ba4ba1f92f806a84249f40d6fc5f377",
+      "size": 17087
+    },
+    {
+      "id": "att-01-lightning-border",
+      "name": "Attitude 1 - Lightning Border",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Born To Shine",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "King",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-01-lightning-border/template.js",
+      "hash": "7cf244255fe78ee6612ce929f5278addb0f06b863cbae4457054ead26a57aae9",
+      "size": 17051
+    },
+    {
+      "id": "att-02-rain-sparks",
+      "name": "Attitude 2 - Rain Sparks",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Attitude Hai",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-02-rain-sparks/template.js",
+      "hash": "0afed129fb2bbac5fadf01ec72d9f8ec53d173ce553193d1a8e1978d04a8aefe",
+      "size": 17092
+    },
+    {
+      "id": "att-03-bokeh-name",
+      "name": "Attitude 3 - Bokeh Name",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Respect",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Raja",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-03-bokeh-name/template.js",
+      "hash": "4e3faf37bd7eb40250276d255141fb7f283f69aff319da360733026eab46677e",
+      "size": 17110
+    },
+    {
+      "id": "att-04-orange-edge",
+      "name": "Attitude 4 - Orange Edge",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mood On",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Attitude",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-04-orange-edge/template.js",
+      "hash": "a5b5fff86e8cb7e632386f361d907e7e30479584586d000c205115fbba095add",
+      "size": 17076
+    },
+    {
+      "id": "att-05-glitch-bold",
+      "name": "Attitude 5 - Glitch Bold",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "No Fear",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Mr. Cool",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-05-glitch-bold/template.js",
+      "hash": "aafa2a1682e7523b668fc2cbebf30226d11078047b2f49954dfc307261dcb078",
+      "size": 17047
+    },
+    {
+      "id": "att-06-sweep-king",
+      "name": "Attitude 6 - Sweep King",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "King Ban Gaya",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-06-sweep-king/template.js",
+      "hash": "fca6c1ebe80a829ab2f847322076f5505ba77c55da60eb237084d8137dd64de4",
+      "size": 17079
+    },
+    {
+      "id": "att-07-orange-sparks",
+      "name": "Attitude 7 - Orange Sparks",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Dil Se Attitude",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-07-orange-sparks/template.js",
+      "hash": "7f3d812fce1d6f24bb583c719b49a282709270dc9a91cad3c7044ae9deff854c",
+      "size": 17094
+    },
+    {
+      "id": "att-08-fire-edge",
+      "name": "Attitude 8 - Fire Edge",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Fire Hai",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-08-fire-edge/template.js",
+      "hash": "c727c9d5547d1ec2e1701024fa9bdf256f8c2d85d02855122e6817b4e1814bbe",
+      "size": 17097
+    },
+    {
+      "id": "sad-01-dark-neon",
+      "name": "Sad 1 - Dark Neon",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Tanha Dil",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Alone",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-01-dark-neon/template.js",
+      "hash": "695035faf8d175c87735c5522e834ff56af6faa9648a8223fefa6310d5cfba32",
+      "size": 17095
+    },
+    {
+      "id": "sad-02-half-glitch",
+      "name": "Sad 2 - Half Glitch",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Dil Toot Gaya",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaad",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-02-half-glitch/template.js",
+      "hash": "c7db77075311a44ae73eeda3a5ec3142829f508f87255316c03c4a76e62eb880",
+      "size": 17046
+    },
+    {
+      "id": "sad-03-rain-window",
+      "name": "Sad 3 - Rain Window",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Barish Aur Tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaad",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-03-rain-window/template.js",
+      "hash": "3f45f8d4c8e9b579fd1a6550c66c427633729cfd7d49d6e8c15ab977da800dd6",
+      "size": 17056
+    },
+    {
+      "id": "sad-04-moody-text",
+      "name": "Sad 4 - Moody Text",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Kuch Kehna Tha\nPar Keh Na Paye",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaad",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-04-moody-text/template.js",
+      "hash": "b6820f7b2f9fc1bed290702e3f35eecbeb0881c544f23fd4eceefaad92c9db9d",
+      "size": 17022
+    },
+    {
+      "id": "sad-05-tears-bokeh",
+      "name": "Sad 5 - Tears Bokeh",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Aankhon Mein Pani",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaad",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-05-tears-bokeh/template.js",
+      "hash": "b43e83a3d10dccb04c6a6eca63a23b41c0d9e6c3f5d056a424a6fbfd49146d15",
+      "size": 17123
+    },
+    {
+      "id": "sad-06-night-streaks",
+      "name": "Sad 6 - Night Streaks",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Raat Bhi Udaas Hai",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Yaad",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-06-night-streaks/template.js",
+      "hash": "32348879e182e6149c295cc1b443f8dac96367f6ed21ea738c00a2e0f53f030b",
+      "size": 17126
+    },
+    {
+      "id": "love-lp-01-neon-streaks",
+      "name": "Love Lights 1 - Neon Streaks",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Tum Roshni Ho",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-lp-01-neon-streaks/template.js",
+      "hash": "7cd110a156c3aa3b12106a42b0295474997e83bf6fd6206f18b5ba25a72018fa",
+      "size": 17110
+    },
+    {
+      "id": "love-lp-02-golden-particles",
+      "name": "Love Lights 2 - Golden Particles",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mera Sab Kuch Tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-lp-02-golden-particles/template.js",
+      "hash": "1a82f97989c564b456259a592c760ebf7fb51a2ca050fe5ed723ded750de6610",
+      "size": 17110
+    },
+    {
+      "id": "love-lp-03-heart-lights",
+      "name": "Love Lights 3 - Heart Lights",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Dil Ki Roshni",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-lp-03-heart-lights/template.js",
+      "hash": "093059be1dc11d1b7d351af6734743eed34c4153113be1dbdcbf4a4b50e3420b",
+      "size": 17115
+    },
+    {
+      "id": "love-lp-04-purple-glow",
+      "name": "Love Lights 4 - Purple Glow",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Teri Yaad Mein",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-lp-04-purple-glow/template.js",
+      "hash": "8305e5fe9760d9b8f0cc56902a039014dc5b3b0060ab7775540d3a4030484bd2",
+      "size": 17100
+    },
+    {
+      "id": "att-lp-05-cyan-streaks",
+      "name": "Attitude Lights 1 - Cyan Streaks",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Level Alag Hai",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-lp-05-cyan-streaks/template.js",
+      "hash": "c04db574202b757601eae7d7d365bd0c6a8747fad7216646ffde0fb308c37071",
+      "size": 17100
+    },
+    {
+      "id": "att-lp-06-orange-sparks",
+      "name": "Attitude Lights 2 - Orange Sparks",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Full Power",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-lp-06-orange-sparks/template.js",
+      "hash": "ad00d42bfdf5fbfd851be5492d4dab8baf2df6251302b866ca10544e504f2735",
+      "size": 17095
+    },
+    {
+      "id": "att-lp-07-bolt-streaks",
+      "name": "Attitude Lights 3 - Bolt Streaks",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Sabse Alag",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-lp-07-bolt-streaks/template.js",
+      "hash": "1522515d9e31d26ccd031c5e6e7ecd155db71b4f9366d3471c44f91c98b584cb",
+      "size": 17092
+    },
+    {
+      "id": "att-lp-08-bokeh-lights",
+      "name": "Attitude Lights 4 - Bokeh Lights",
+      "cat": [
+        "Attitude"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Swag Wala",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Boss",
+          "type": "text"
+        }
+      ],
+      "file": "Attitude/att-lp-08-bokeh-lights/template.js",
+      "hash": "6ed825c06031d43589fd28ab903fbef3893a07bd6bcf96219dc325e2b6ef9b8f",
+      "size": 17138
+    },
     {
       "id": "love-f01-rose-glow-script",
       "name": "Love F1 - Rose Glow Script",

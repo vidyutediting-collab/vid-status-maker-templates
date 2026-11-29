@@ -1,0 +1,23 @@
+{
+  "id": "fr-05-neon-dosti",
+  "name": "Friendship 5 - Neon Dosti",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -486,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dosti Forever",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

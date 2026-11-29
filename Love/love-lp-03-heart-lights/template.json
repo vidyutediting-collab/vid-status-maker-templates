@@ -1,0 +1,23 @@
+{
+  "id": "love-lp-03-heart-lights",
+  "name": "Love Lights 3 - Heart Lights",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -448,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil Ki Roshni",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

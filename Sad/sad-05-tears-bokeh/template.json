@@ -1,0 +1,23 @@
+{
+  "id": "sad-05-tears-bokeh",
+  "name": "Sad 5 - Tears Bokeh",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -452,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Aankhon Mein Pani",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

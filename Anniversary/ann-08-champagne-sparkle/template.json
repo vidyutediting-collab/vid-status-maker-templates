@@ -1,0 +1,23 @@
+{
+  "id": "ann-08-champagne-sparkle",
+  "name": "Anniversary 8 - Champagne Sparkle",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -493,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Cheers To Us",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

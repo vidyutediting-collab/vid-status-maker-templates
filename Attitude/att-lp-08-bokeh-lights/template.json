@@ -1,0 +1,23 @@
+{
+  "id": "att-lp-08-bokeh-lights",
+  "name": "Attitude Lights 4 - Bokeh Lights",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -443,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Swag Wala",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

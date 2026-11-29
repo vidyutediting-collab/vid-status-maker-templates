@@ -1,0 +1,23 @@
+{
+  "id": "ann-09-mandala-heart",
+  "name": "Anniversary 9 - Mandala Heart",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -492,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Anniversary",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

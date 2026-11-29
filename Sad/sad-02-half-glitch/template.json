@@ -1,0 +1,23 @@
+{
+  "id": "sad-02-half-glitch",
+  "name": "Sad 2 - Half Glitch",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -455,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil Toot Gaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

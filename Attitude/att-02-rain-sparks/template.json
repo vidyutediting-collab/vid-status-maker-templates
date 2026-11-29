@@ -1,0 +1,23 @@
+{
+  "id": "att-02-rain-sparks",
+  "name": "Attitude 2 - Rain Sparks",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -463,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Attitude Hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

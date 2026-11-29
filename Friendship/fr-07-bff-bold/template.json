@@ -1,0 +1,23 @@
+{
+  "id": "fr-07-bff-bold",
+  "name": "Friendship 7 - BFF Bold",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -484,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "BFF",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

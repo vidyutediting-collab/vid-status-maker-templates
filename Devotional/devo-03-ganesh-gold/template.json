@@ -1,0 +1,23 @@
+{
+  "id": "devo-03-ganesh-gold",
+  "name": "Devotional 3 - Ganesh Gold",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -470,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्री गणेशाय नमः",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Ganesh",
+      "type": "text"
+    }
+  ]
+}

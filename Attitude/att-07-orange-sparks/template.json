@@ -1,0 +1,23 @@
+{
+  "id": "att-07-orange-sparks",
+  "name": "Attitude 7 - Orange Sparks",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -458,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Dil Se Attitude",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

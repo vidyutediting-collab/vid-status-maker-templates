@@ -1,0 +1,23 @@
+{
+  "id": "devo-01-lakshmi-gold-diya",
+  "name": "Devotional 1 - Lakshmi Gold Diya",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -472,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माँ लक्ष्मी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shubh Labh",
+      "type": "text"
+    }
+  ]
+}

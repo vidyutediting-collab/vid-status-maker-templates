@@ -1,0 +1,23 @@
+{
+  "id": "ann-10-pink-balloons",
+  "name": "Anniversary 10 - Pink Balloons",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -491,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Anniversary",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

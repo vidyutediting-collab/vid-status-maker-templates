@@ -1,0 +1,23 @@
+{
+  "id": "att-lp-05-cyan-streaks",
+  "name": "Attitude Lights 1 - Cyan Streaks",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -446,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Level Alag Hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

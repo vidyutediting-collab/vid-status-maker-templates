@@ -1,0 +1,23 @@
+{
+  "id": "fr-01-best-friends",
+  "name": "Friendship 1 - Best Friends",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -490,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Best Friends",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

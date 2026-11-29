@@ -1,0 +1,23 @@
+{
+  "id": "devo-07-jai-mata-di",
+  "name": "Devotional 7 - Jai Mata Di",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -466,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माता दी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sherawali Maa",
+      "type": "text"
+    }
+  ]
+}

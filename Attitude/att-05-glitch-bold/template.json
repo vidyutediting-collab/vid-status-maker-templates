@@ -1,0 +1,23 @@
+{
+  "id": "att-05-glitch-bold",
+  "name": "Attitude 5 - Glitch Bold",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -460,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "No Fear",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Mr. Cool",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fest-05-krishna-peacock",
+  "name": "Festival 5 - Krishna Peacock",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -478,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जन्माष्टमी की शुभकामनाएं",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Nand Lala",
+      "type": "text"
+    }
+  ]
+}

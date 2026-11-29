@@ -1,0 +1,23 @@
+{
+  "id": "att-lp-07-bolt-streaks",
+  "name": "Attitude Lights 3 - Bolt Streaks",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -444,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sabse Alag",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

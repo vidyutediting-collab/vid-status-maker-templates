@@ -1,0 +1,23 @@
+{
+  "id": "att-04-orange-edge",
+  "name": "Attitude 4 - Orange Edge",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -461,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Mood On",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Attitude",
+      "type": "text"
+    }
+  ]
+}

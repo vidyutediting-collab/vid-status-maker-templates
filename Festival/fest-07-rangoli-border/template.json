@@ -1,0 +1,23 @@
+{
+  "id": "fest-07-rangoli-border",
+  "name": "Festival 7 - Rangoli Border",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -476,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Diwali",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shubh Deepavali",
+      "type": "text"
+    }
+  ]
+}

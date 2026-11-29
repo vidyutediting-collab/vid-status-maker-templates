@@ -1,0 +1,23 @@
+{
+  "id": "ann-02-rose-golden-frame",
+  "name": "Anniversary 2 - Rose Golden Frame",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -499,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Saat Janam Ka Saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Mere Pyaar",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fr-03-yeh-dosti",
+  "name": "Friendship 3 - Yeh Dosti",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 2,
+  "order": -488,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yeh Dosti",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hum Nahi Todenge",
+      "type": "text"
+    }
+  ]
+}

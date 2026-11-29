@@ -1,0 +1,23 @@
+{
+  "id": "att-06-sweep-king",
+  "name": "Attitude 6 - Sweep King",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -459,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "King Ban Gaya",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

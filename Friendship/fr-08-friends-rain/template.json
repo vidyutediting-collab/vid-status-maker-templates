@@ -1,0 +1,23 @@
+{
+  "id": "fr-08-friends-rain",
+  "name": "Friendship 8 - Friends Rain",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -483,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yaad Rahegi Dosti",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

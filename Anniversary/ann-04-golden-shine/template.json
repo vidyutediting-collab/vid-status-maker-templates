@@ -1,0 +1,23 @@
+{
+  "id": "ann-04-golden-shine",
+  "name": "Anniversary 4 - Golden Shine",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -497,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Our Forever",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

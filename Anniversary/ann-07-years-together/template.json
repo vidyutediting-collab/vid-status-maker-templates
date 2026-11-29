@@ -1,0 +1,29 @@
+{
+  "id": "ann-07-years-together",
+  "name": "Anniversary 7 - Years Together",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 2,
+  "order": -494,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Anniversary",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hum Tum",
+      "type": "text"
+    },
+    {
+      "k": "years",
+      "label": "Saal",
+      "def": "5",
+      "type": "text"
+    }
+  ]
+}

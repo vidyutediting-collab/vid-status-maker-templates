@@ -15,5 +15,20 @@ CREDITS - VID STATUS MAKER TEMPLATES
   - The photos used to preview these designs are free Unsplash photos (see the
     sample photo credits in the project kit). They are used only for preview
     images and are not shipped in the app or in this folder.
+- 58 new full-photo templates were added in the folders Anniversary (ann-01 to
+  ann-10), Friendship (fr-01 to fr-08), Festival (fest-01 to fest-10),
+  Devotional (devo-01 to devo-08), Attitude (att-01 to att-08, and the
+  att-lp-05 to att-lp-08 light styles), Sad (sad-01 to sad-06) and Love
+  (love-lp-01 to love-lp-04). The new folders Anniversary, Friendship, Festival
+  and Attitude were created for them.
+  - All of the code, text styles, colour grades, light streaks, particles,
+    borders and motifs (diya, marigold garland, rangoli, mandala, lotus) were
+    written for this app from scratch. No artwork, text or designs were copied
+    from any other app.
+  - Everything is drawn in code. No images, fonts, songs or music files are
+    shipped with these templates. They use the fonts already on the phone.
+  - The preview photos used to check these designs are free Unsplash photos
+    (see the sample photo credits in the project kit). They are not shipped in
+    the app or in this folder.
 - The other templates in this folder were added earlier. See the notes in
   README.txt.

@@ -1,0 +1,23 @@
+{
+  "id": "fest-08-fireworks",
+  "name": "Festival 8 - Diwali Fireworks",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -475,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Diwali",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Khushiyon ki Diwali",
+      "type": "text"
+    }
+  ]
+}

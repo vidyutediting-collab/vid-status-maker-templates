@@ -1,0 +1,23 @@
+{
+  "id": "att-01-lightning-border",
+  "name": "Attitude 1 - Lightning Border",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -464,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Born To Shine",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "King",
+      "type": "text"
+    }
+  ]
+}

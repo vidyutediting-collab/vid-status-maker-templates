@@ -1,0 +1,23 @@
+{
+  "id": "fest-04-ganesh-marigold",
+  "name": "Festival 4 - Ganesh Marigold",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -479,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "गणपति बप्पा मोरया",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ganpati Bappa",
+      "type": "text"
+    }
+  ]
+}

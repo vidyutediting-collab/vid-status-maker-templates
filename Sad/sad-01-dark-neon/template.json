@@ -1,0 +1,23 @@
+{
+  "id": "sad-01-dark-neon",
+  "name": "Sad 1 - Dark Neon",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -456,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tanha Dil",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Alone",
+      "type": "text"
+    }
+  ]
+}

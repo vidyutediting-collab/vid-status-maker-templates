@@ -1,0 +1,23 @@
+{
+  "id": "love-lp-01-neon-streaks",
+  "name": "Love Lights 1 - Neon Streaks",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -450,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tum Roshni Ho",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

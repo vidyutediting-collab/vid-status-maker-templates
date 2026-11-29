@@ -1,0 +1,23 @@
+{
+  "id": "att-lp-06-orange-sparks",
+  "name": "Attitude Lights 2 - Orange Sparks",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -445,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Full Power",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}

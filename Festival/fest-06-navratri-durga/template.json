@@ -1,0 +1,23 @@
+{
+  "id": "fest-06-navratri-durga",
+  "name": "Festival 6 - Navratri Durga",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -477,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माता दी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Navratri ki Shubhkamnayein",
+      "type": "text"
+    }
+  ]
+}

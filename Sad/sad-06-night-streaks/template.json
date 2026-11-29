@@ -1,0 +1,23 @@
+{
+  "id": "sad-06-night-streaks",
+  "name": "Sad 6 - Night Streaks",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -451,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raat Bhi Udaas Hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

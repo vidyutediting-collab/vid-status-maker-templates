@@ -1,0 +1,23 @@
+{
+  "id": "devo-06-hanuman-bold",
+  "name": "Devotional 6 - Hanuman Bold",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -467,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय बजरंग बली",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Hanuman",
+      "type": "text"
+    }
+  ]
+}

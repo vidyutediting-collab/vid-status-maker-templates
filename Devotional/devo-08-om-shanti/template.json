@@ -1,0 +1,23 @@
+{
+  "id": "devo-08-om-shanti",
+  "name": "Devotional 8 - Om Shanti",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -465,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ शांति",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shanti",
+      "type": "text"
+    }
+  ]
+}

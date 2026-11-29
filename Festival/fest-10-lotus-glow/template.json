@@ -1,0 +1,23 @@
+{
+  "id": "fest-10-lotus-glow",
+  "name": "Festival 10 - Lotus Glow",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -473,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Shubh Deepawali",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Roshni ka Tyohar",
+      "type": "text"
+    }
+  ]
+}

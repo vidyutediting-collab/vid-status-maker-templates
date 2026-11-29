@@ -1,0 +1,23 @@
+{
+  "id": "att-03-bokeh-name",
+  "name": "Attitude 3 - Bokeh Name",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -462,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Respect",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Raja",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ann-05-heart-pulse",
+  "name": "Anniversary 5 - Heart Pulse",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -496,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Anniversary",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

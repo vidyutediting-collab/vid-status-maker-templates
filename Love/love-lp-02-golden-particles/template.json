@@ -1,0 +1,23 @@
+{
+  "id": "love-lp-02-golden-particles",
+  "name": "Love Lights 2 - Golden Particles",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -449,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Mera Sab Kuch Tum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

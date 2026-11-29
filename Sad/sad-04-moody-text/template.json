@@ -1,0 +1,23 @@
+{
+  "id": "sad-04-moody-text",
+  "name": "Sad 4 - Moody Text",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -453,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Kuch Kehna Tha\nPar Keh Na Paye",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

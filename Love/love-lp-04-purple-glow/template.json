@@ -1,0 +1,23 @@
+{
+  "id": "love-lp-04-purple-glow",
+  "name": "Love Lights 4 - Purple Glow",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -447,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Teri Yaad Mein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

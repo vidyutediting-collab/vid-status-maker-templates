@@ -1,0 +1,23 @@
+{
+  "id": "devo-05-krishna-gold",
+  "name": "Devotional 5 - Krishna Gold",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -468,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय श्री कृष्ण",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Radhe Radhe",
+      "type": "text"
+    }
+  ]
+}

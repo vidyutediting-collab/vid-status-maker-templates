@@ -1,0 +1,23 @@
+{
+  "id": "fr-02-dosti-sunset",
+  "name": "Friendship 2 - Dosti Sunset",
+  "cat": [
+    "Friendship"
+  ],
+  "slots": 1,
+  "order": -489,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "दोस्ती",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaar",
+      "type": "text"
+    }
+  ]
+}

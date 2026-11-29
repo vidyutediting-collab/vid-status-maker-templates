@@ -1,0 +1,23 @@
+{
+  "id": "fest-01-diwali-diya",
+  "name": "Festival 1 - Diwali Diya",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -482,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शुभ दीपावली",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Happy Diwali",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sad-03-rain-window",
+  "name": "Sad 3 - Rain Window",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -454,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Barish Aur Tum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Yaad",
+      "type": "text"
+    }
+  ]
+}

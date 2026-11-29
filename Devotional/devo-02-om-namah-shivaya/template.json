@@ -1,0 +1,23 @@
+{
+  "id": "devo-02-om-namah-shivaya",
+  "name": "Devotional 2 - Om Namah Shivaya",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -471,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ नमः शिवाय",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Har Har Mahadev",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "fest-03-rakhi-thread",
+  "name": "Festival 3 - Rakhi Thread",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -480,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "हैप्पी रक्षाबंधन",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bhai",
+      "type": "text"
+    }
+  ]
+}

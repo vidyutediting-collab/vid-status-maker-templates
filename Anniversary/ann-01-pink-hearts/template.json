@@ -1,0 +1,23 @@
+{
+  "id": "ann-01-pink-hearts",
+  "name": "Anniversary 1 - Pink Hearts",
+  "cat": [
+    "Anniversary"
+  ],
+  "slots": 1,
+  "order": -500,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Anniversary",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hum Tum",
+      "type": "text"
+    }
+  ]
+}

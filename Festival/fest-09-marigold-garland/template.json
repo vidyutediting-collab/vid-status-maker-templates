@@ -1,0 +1,23 @@
+{
+  "id": "fest-09-marigold-garland",
+  "name": "Festival 9 - Marigold Garland",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -474,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शुभ नवरात्रि",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Mata Di",
+      "type": "text"
+    }
+  ]
+}

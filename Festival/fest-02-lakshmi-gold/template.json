@@ -1,0 +1,23 @@
+{
+  "id": "fest-02-lakshmi-gold",
+  "name": "Festival 2 - Lakshmi Gold",
+  "cat": [
+    "Festival"
+  ],
+  "slots": 1,
+  "order": -481,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शुभ दीपावली",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Lakshmi Ji ki kripa",
+      "type": "text"
+    }
+  ]
+}

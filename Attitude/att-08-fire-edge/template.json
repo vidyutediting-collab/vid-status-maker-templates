@@ -1,0 +1,23 @@
+{
+  "id": "att-08-fire-edge",
+  "name": "Attitude 8 - Fire Edge",
+  "cat": [
+    "Attitude"
+  ],
+  "slots": 1,
+  "order": -457,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Fire Hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Boss",
+      "type": "text"
+    }
+  ]
+}
