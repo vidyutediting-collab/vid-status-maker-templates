@@ -67,6 +67,9 @@ const C={"m":"split","bg":["#4776e6","#ff9e6d","#ffe29a"],"pn":[{"r":[0,0,540,64
 const PA=C.pt.map(o=>({o,a:o.k==='ray'||o.k==='mandala'||o.k==='flash'||o.k==='grain'?[]:mkp(o)}));
 const NM={name:C.nm};
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
  const ph=S.photos,tx=S.text||{};
  ctx.save();
  if(C.bg){const a=t*.15,g=ctx.createLinearGradient(W*(.5-.5*Math.cos(a)),0,W*(.5+.5*Math.cos(a)),H);C.bg.forEach((c,i)=>g.addColorStop(i/(C.bg.length-1),c));ctx.fillStyle=g;ctx.fillRect(0,0,W,H);const g2=ctx.createLinearGradient(0,480,0,H);g2.addColorStop(0,'rgba(0,0,0,0)');g2.addColorStop(1,'rgba(0,0,0,.38)');ctx.fillStyle=g2;ctx.fillRect(0,480,W,480)}else{ctx.fillStyle='#000';ctx.fillRect(0,0,W,H)}

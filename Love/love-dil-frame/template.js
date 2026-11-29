@@ -12,6 +12,9 @@ const pulse=(t,f,p)=>Math.pow(Math.max(0,Math.sin(t*f)),p||6);
 const MH=mk(41,16,r=>({x:r()*W,sp:30+r()*50,ph:r()*(H+100),s:.25+r()*.5,sw:r()*TAU}));
 const SP=SPK(42,18);
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#ff6b9d');g.addColorStop(.55,'#c2185b');g.addColorStop(1,'#4a0a36');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   leak(ctx,t,['rgba(255,200,230,','rgba(255,110,170,'],.25);
   ctx.fillStyle='rgba(255,255,255,.35)';MH.forEach(h=>{const y=H+40-((t*h.sp+h.ph)%(H+120));ctx.globalAlpha=.5*clamp(y/100,0,1);heartPath(ctx,h.x+Math.sin(t+h.sw)*18,y,h.s*2);ctx.fill()});ctx.globalAlpha=1;

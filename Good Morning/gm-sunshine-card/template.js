@@ -11,6 +11,9 @@ const BKH=(seed,n)=>mk(seed,n,r=>({x:r()*W,sp:18+r()*40,ph:r()*(H+140),r:8+r()*2
 const pulse=(t,f,p)=>Math.pow(Math.max(0,Math.sin(t*f)),p||6);
 const SP=SPK(211,18);
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#ffe27a');g.addColorStop(.55,'#ffb36b');g.addColorStop(1,'#ff8a65');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   ctx.save();ctx.translate(W/2,250);ctx.rotate(t*.12);ctx.fillStyle='rgba(255,255,255,.14)';for(let i=0;i<16;i++){ctx.rotate(TAU/16);ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-40,-700);ctx.lineTo(40,-700);ctx.closePath();ctx.fill()}ctx.restore();
   const cx=W/2,sy=250,ax=95,aw=W-190,ay=130,ah=520;
