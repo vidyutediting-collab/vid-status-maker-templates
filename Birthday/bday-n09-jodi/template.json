@@ -1,0 +1,23 @@
+{
+  "id": "bday-n09-jodi",
+  "name": "Birthday 9 - Jodi Cards",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 2,
+  "order": -92,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Birthday",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    }
+  ]
+}

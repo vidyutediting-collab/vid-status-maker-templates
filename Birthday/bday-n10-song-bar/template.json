@@ -1,0 +1,29 @@
+{
+  "id": "bday-n10-song-bar",
+  "name": "Birthday 10 - Song Bar",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -91,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Birthday Mood",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    },
+    {
+      "k": "songname",
+      "label": "Gaane ka naam",
+      "def": "Tera Birthday Gaana",
+      "type": "text"
+    }
+  ]
+}

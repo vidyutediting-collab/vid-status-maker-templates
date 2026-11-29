@@ -1,0 +1,29 @@
+{
+  "id": "love-n10-envelope-letter",
+  "name": "Love 10 - Letter Envelope",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -81,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Ek Chitthi",
+      "type": "text"
+    },
+    {
+      "k": "letter",
+      "label": "Chitthi",
+      "def": "Tum mere dil ki dhadkan ho. Har subah tumhe dekhne ka intezar rehta hai.",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

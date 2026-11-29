@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "02a069917463",
+  "rev": "2ccd46382842",
   "categories": [
     {
       "name": "Love",
@@ -32,6 +32,518 @@
     }
   ],
   "templates": [
+    {
+      "id": "bday-n01-scrap-polaroid",
+      "name": "Birthday 1 - Scrapbook Polaroid",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 3,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n01-scrap-polaroid/template.js",
+      "hash": "03c002ca3d1864c34e9ece136ce10181c41353db08b29fdc30261d57d00957f7",
+      "size": 6079
+    },
+    {
+      "id": "bday-n02-hex-gold",
+      "name": "Birthday 2 - Gold Hexagon",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 5,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n02-hex-gold/template.js",
+      "hash": "7c83c727ba8e0d5e3ca4a3a2638c7a6ff141aad706aebf5e638f270c1f0e4e8b",
+      "size": 6173
+    },
+    {
+      "id": "bday-n03-glow-full",
+      "name": "Birthday 3 - Glow Full Photo",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n03-glow-full/template.js",
+      "hash": "4dde079628329c6b455a37c853506fbd2488aa0bd16f97c700b1e6de8b2ff6e8",
+      "size": 5996
+    },
+    {
+      "id": "bday-n04-filmstrip",
+      "name": "Birthday 4 - Film Strip",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 3,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n04-filmstrip/template.js",
+      "hash": "be4d56a5163100923bf1830a4ded79d8633a188485365518182e0541dfa337f3",
+      "size": 6388
+    },
+    {
+      "id": "bday-n05-balloons",
+      "name": "Birthday 5 - Balloon Letters",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n05-balloons/template.js",
+      "hash": "6b85141e5721bb24ebae15fb0c9a989dcefd3f0b6b7736c33a97def9dfdfe344",
+      "size": 6346
+    },
+    {
+      "id": "bday-n06-firework-circle",
+      "name": "Birthday 6 - Firework Circle",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n06-firework-circle/template.js",
+      "hash": "e2845695ce494af7988488c1337d733de6980a67111b476bc414086fbf9382d5",
+      "size": 6570
+    },
+    {
+      "id": "bday-n07-fairy-lights",
+      "name": "Birthday 7 - Fairy Lights",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n07-fairy-lights/template.js",
+      "hash": "4c4639b607d2b1f76cace02617bf69d8999232c25fae9d9dce44dacc62251145",
+      "size": 6391
+    },
+    {
+      "id": "bday-n08-neon-frame",
+      "name": "Birthday 8 - Neon Frame",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n08-neon-frame/template.js",
+      "hash": "abd6131596c19bedd6d38349e1af367112eaf58faca9469879b8c89f89dac8f8",
+      "size": 6281
+    },
+    {
+      "id": "bday-n09-jodi",
+      "name": "Birthday 9 - Jodi Cards",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n09-jodi/template.js",
+      "hash": "d42086ea8b6671c4add51ffc1ca6505b6259599156f372d2b889cb1827d3cc14",
+      "size": 6211
+    },
+    {
+      "id": "bday-n10-song-bar",
+      "name": "Birthday 10 - Song Bar",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Birthday Mood",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Meri Jaan",
+          "type": "text"
+        },
+        {
+          "k": "songname",
+          "label": "Gaane ka naam",
+          "def": "Tera Birthday Gaana",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-n10-song-bar/template.js",
+      "hash": "77f31722a6d12c5738f49b7a8df6560ae8375218715d1e79cc38ec43086bdd9f",
+      "size": 7089
+    },
+    {
+      "id": "love-n01-heart-photo",
+      "name": "Love 1 - Heart Photo",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "I Love You",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n01-heart-photo/template.js",
+      "hash": "85b0b0d02bb60496b3cb64211db8f4b3d646d53e08f0a3f96180b0f0dac6375d",
+      "size": 6166
+    },
+    {
+      "id": "love-n02-petal-shayari",
+      "name": "Love 2 - Petal Shayari",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Tum saath ho to har raat roshan hai.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n02-petal-shayari/template.js",
+      "hash": "75e65a32b7752d666630daacb7dd4356de0a208c108209be12f11546be85db99",
+      "size": 5877
+    },
+    {
+      "id": "love-n03-frame-typing",
+      "name": "Love 3 - Typing Shayari",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Kuch baatein dil me rehti hain, aaj tumse keh deta hoon.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n03-frame-typing/template.js",
+      "hash": "30b109f3b1b5d03804acad62a06dafc98ddd7a17113d6ffcac98170a16076f03",
+      "size": 5857
+    },
+    {
+      "id": "love-n04-two-circles",
+      "name": "Love 4 - Two Hearts Merge",
+      "cat": [
+        "Love"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Hum Tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n04-two-circles/template.js",
+      "hash": "e9a207b655a3f08852a4a3c186d65f37d1baeed4cc6bdd0ca38536d6b979ff74",
+      "size": 6408
+    },
+    {
+      "id": "love-n05-neon-heart",
+      "name": "Love 5 - Neon Heart",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mera Pyaar",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n05-neon-heart/template.js",
+      "hash": "7616948219546cde65843f8146bdf3304b69bf60d0b7f4f68f7a287497763f9d",
+      "size": 6378
+    },
+    {
+      "id": "love-n06-polaroid-pair",
+      "name": "Love 6 - Polaroid Pair",
+      "cat": [
+        "Love"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Forever",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n06-polaroid-pair/template.js",
+      "hash": "50c4fc6fb2c33680aef9ef249a2d8a11e96b0faaab1a20e54a371e8644053d3a",
+      "size": 6180
+    },
+    {
+      "id": "love-n07-glow-words",
+      "name": "Love 7 - Word Glow",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Tumhare bina adhoora hoon main",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n07-glow-words/template.js",
+      "hash": "e27d9292d42adc9b80be2cbde03e9a86d021f85426ee54c0c1ed518ca8d6e0a4",
+      "size": 6022
+    },
+    {
+      "id": "love-n08-heart-collage",
+      "name": "Love 8 - Heart Collage",
+      "cat": [
+        "Love"
+      ],
+      "slots": 3,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Only You",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n08-heart-collage/template.js",
+      "hash": "2c222e7b3f6f886007f39561e84605e6ad341d419645327e16d7e847ab033aba",
+      "size": 6174
+    },
+    {
+      "id": "love-n09-sunset-orbit",
+      "name": "Love 9 - Sunset Orbit",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mera Sunset Tu",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n09-sunset-orbit/template.js",
+      "hash": "0ff9a5237e05d3523832883dcdf54d26822a7522d4b7d14c7c8f6a2c097edd21",
+      "size": 6576
+    },
+    {
+      "id": "love-n10-envelope-letter",
+      "name": "Love 10 - Letter Envelope",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Ek Chitthi",
+          "type": "text"
+        },
+        {
+          "k": "letter",
+          "label": "Chitthi",
+          "def": "Tum mere dil ki dhadkan ho. Har subah tumhe dekhne ka intezar rehta hai.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-n10-envelope-letter/template.js",
+      "hash": "41c09ac0518c6405f1ad1da0b9206b7188a2eefbfe9dae0d149f2ac121da87de",
+      "size": 6318
+    },
     {
       "id": "neon-heart",
       "name": "Neon Dil",

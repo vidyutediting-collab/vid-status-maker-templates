@@ -1,0 +1,23 @@
+{
+  "id": "love-n01-heart-photo",
+  "name": "Love 1 - Heart Photo",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -90,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "I Love You",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

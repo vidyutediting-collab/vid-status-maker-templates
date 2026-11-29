@@ -1,0 +1,15 @@
+CREDITS - VID STATUS MAKER TEMPLATES
+====================================
+
+Birthday and Love templates added on 2026-11-29 (bday-n01 to bday-n10, love-n01 to love-n10):
+
+- Design: original. Every picture, shape, heart, balloon, frame and animation
+  is drawn in code (canvas drawing). No images, icons, logos, artwork or
+  other files were copied from any other app or website.
+- Fonts: none shipped. Text uses the phone's built-in fonts (Georgia / serif
+  and system sans-serif).
+- Music: no music files are shipped with these templates. Exports use the
+  app's own built-in tune (generated inside the app) or the song the member
+  chooses on his phone. Song-name boxes show only typed text.
+- The song-name box in bday-n10 holds typed text only. It is not a song
+  recording.

@@ -1,0 +1,23 @@
+{
+  "id": "love-n06-polaroid-pair",
+  "name": "Love 6 - Polaroid Pair",
+  "cat": [
+    "Love"
+  ],
+  "slots": 2,
+  "order": -85,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Forever",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

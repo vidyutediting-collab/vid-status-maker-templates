@@ -1,0 +1,23 @@
+{
+  "id": "bday-n06-firework-circle",
+  "name": "Birthday 6 - Firework Circle",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -95,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Birthday",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    }
+  ]
+}

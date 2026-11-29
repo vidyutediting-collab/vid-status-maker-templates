@@ -1,0 +1,23 @@
+{
+  "id": "love-n08-heart-collage",
+  "name": "Love 8 - Heart Collage",
+  "cat": [
+    "Love"
+  ],
+  "slots": 3,
+  "order": -83,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Only You",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

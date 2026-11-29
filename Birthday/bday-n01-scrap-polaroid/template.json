@@ -1,0 +1,23 @@
+{
+  "id": "bday-n01-scrap-polaroid",
+  "name": "Birthday 1 - Scrapbook Polaroid",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 3,
+  "order": -100,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Birthday",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Meri Jaan",
+      "type": "text"
+    }
+  ]
+}
