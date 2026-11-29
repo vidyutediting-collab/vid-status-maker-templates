@@ -1,0 +1,23 @@
+{
+  "id": "dvn-34-om-shanti-split",
+  "name": "Devotional 34 - Om Shanti Split",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 2,
+  "order": -267,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ शांति",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ram Siya",
+      "type": "text"
+    }
+  ]
+}

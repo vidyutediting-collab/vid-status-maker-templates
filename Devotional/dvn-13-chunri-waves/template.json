@@ -1,0 +1,23 @@
+{
+  "id": "dvn-13-chunri-waves",
+  "name": "Devotional 13 - Chunri Waves",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -288,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माता दी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Mata Di",
+      "type": "text"
+    }
+  ]
+}

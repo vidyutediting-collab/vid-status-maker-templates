@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "87357231cf49",
+  "rev": "fee5ac48d319",
   "categories": [
     {
       "name": "Love",
@@ -1505,6 +1505,31 @@
       "size": 17138
     },
     {
+      "id": "dvn-01-om-namah-shivaya-night",
+      "name": "Devotional 1 - Om Night Mountain",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ नमः शिवाय",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Har Har Mahadev",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-01-om-namah-shivaya-night/template.js",
+      "hash": "dd844bb41e1b0318e02c66dfb88978a9736458df61b8dc832c168b38a91c1fb5",
+      "size": 26771
+    },
+    {
       "id": "love-f01-rose-glow-script",
       "name": "Love F1 - Rose Glow Script",
       "cat": [
@@ -1528,6 +1553,31 @@
       "file": "Love/love-f01-rose-glow-script/template.js",
       "hash": "1100f6cf49212a2ce04b6a0a0026fa975fbf784a0d55f6cc6de7ed29199afee4",
       "size": 10182
+    },
+    {
+      "id": "dvn-02-trishul-frame",
+      "name": "Devotional 2 - Trishul Frame",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "हर हर महादेव",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Bhole Nath",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-02-trishul-frame/template.js",
+      "hash": "aeb32eaa95c8e052ba4302a944e8a0f54b04ed6930a944d3103189ed2ec3085a",
+      "size": 26726
     },
     {
       "id": "love-f02-neon-border",
@@ -1555,6 +1605,31 @@
       "size": 10131
     },
     {
+      "id": "dvn-03-damru-beat",
+      "name": "Devotional 3 - Damru Beat",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "डमरू की गूंज",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shiv Shambhu",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-03-damru-beat/template.js",
+      "hash": "083b18284a631c5ce0bf05dbe49ceee4f1090e4e71b4655b96e722fe2cfe3b8b",
+      "size": 26676
+    },
+    {
       "id": "love-f03-petal-shayari",
       "name": "Love F3 - Petal Shayari",
       "cat": [
@@ -1578,6 +1653,31 @@
       "file": "Love/love-f03-petal-shayari/template.js",
       "hash": "6dcecfc9675f20eb0fd39b92c804654fbe6e86472238a70ef21a28837db937df",
       "size": 10156
+    },
+    {
+      "id": "dvn-04-kalash-lakshmi-shower",
+      "name": "Devotional 4 - Kalash Lakshmi Shower",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "माँ लक्ष्मी का आशीर्वाद",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shubh Labh",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-04-kalash-lakshmi-shower/template.js",
+      "hash": "6d67378554aebf429834412939db752676aff4c7c5ca08de3be874bba118840b",
+      "size": 26664
     },
     {
       "id": "love-f04-gold-leak",
@@ -1605,6 +1705,31 @@
       "size": 10165
     },
     {
+      "id": "dvn-05-ganesh-arch-garland",
+      "name": "Devotional 5 - Ganesh Arch Garland",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय श्री गणेश",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Vighna Harta",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-05-ganesh-arch-garland/template.js",
+      "hash": "01d6c0d56c382742a6cc89ebc3c992307190e1aa6ce0de785540bfb661294e9f",
+      "size": 26755
+    },
+    {
       "id": "love-f05-heart-sparkle",
       "name": "Love F5 - Heart Sparkle",
       "cat": [
@@ -1628,6 +1753,31 @@
       "file": "Love/love-f05-heart-sparkle/template.js",
       "hash": "e86f8fef92a378344ac18eb340c8d848959b0e34eee987aa1f8cc937bf838343",
       "size": 10107
+    },
+    {
+      "id": "dvn-06-jagannath-chariot",
+      "name": "Devotional 6 - Jagannath Chariot",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय जगन्नाथ",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Rath Yatra",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-06-jagannath-chariot/template.js",
+      "hash": "696e632996f65323957a98d882a28ab8938487112fa97479dc192cd995242f94",
+      "size": 27184
     },
     {
       "id": "love-f06-film-frame",
@@ -1655,6 +1805,31 @@
       "size": 10053
     },
     {
+      "id": "dvn-07-radha-krishna-flute",
+      "name": "Devotional 7 - Radha Krishna Flute",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "राधे राधे",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shyam Sundar",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-07-radha-krishna-flute/template.js",
+      "hash": "87eba765435f3d6a9b415017aeeca471d46a17aa3d944a47701d7d76b91cb044",
+      "size": 26725
+    },
+    {
       "id": "love-f07-word-reveal",
       "name": "Love F7 - Word Reveal",
       "cat": [
@@ -1678,6 +1853,31 @@
       "file": "Love/love-f07-word-reveal/template.js",
       "hash": "f28223511b414341c291c626f78090a484e89be4a9f49bd85f076c6986b19e6f",
       "size": 10143
+    },
+    {
+      "id": "dvn-08-jhoola-swing",
+      "name": "Devotional 8 - Jhoola Swing",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "झूलन यात्रा",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shyam Sundar",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-08-jhoola-swing/template.js",
+      "hash": "e1436d548092fa76dabfa62b03c9586f69dc357a978844c1e8e8d0d0583c06f2",
+      "size": 26780
     },
     {
       "id": "love-f08-rising-hearts",
@@ -1705,6 +1905,31 @@
       "size": 10129
     },
     {
+      "id": "dvn-09-ram-bow-sun",
+      "name": "Devotional 9 - Ram Bow and Sun",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय श्री राम",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Siya Ram",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-09-ram-bow-sun/template.js",
+      "hash": "438ddefa75c140ab08767c4a1220f2635e937b91f5241d0fad2ca6b0578535d8",
+      "size": 26678
+    },
+    {
       "id": "love-f09-night-blue",
       "name": "Love F9 - Night Blue",
       "cat": [
@@ -1728,6 +1953,31 @@
       "file": "Love/love-f09-night-blue/template.js",
       "hash": "eb78b91fb90e169b3c9d1ee9796694f709e3751416042a6b0251e5cfcd4b759d",
       "size": 10156
+    },
+    {
+      "id": "dvn-10-vishnu-chakra",
+      "name": "Devotional 10 - Vishnu Chakra",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ नमो नारायणाय",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Narayan Narayan",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-10-vishnu-chakra/template.js",
+      "hash": "2226557990b8b6f12d3031e4a40e6f3e79b79c29cff7e875a597557d4ed3f01d",
+      "size": 26690
     },
     {
       "id": "love-f10-letter-pop",
@@ -1755,6 +2005,31 @@
       "size": 10039
     },
     {
+      "id": "dvn-11-guru-purnima-moon",
+      "name": "Devotional 11 - Guru Purnima Moon",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "गुरु पूर्णिमा",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Guru Charan",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-11-guru-purnima-moon/template.js",
+      "hash": "469ee779a1d9cf8f85bb932397fde2e674559fb7606652711f596454a6711d01",
+      "size": 26888
+    },
+    {
       "id": "love-f11-rose-gold",
       "name": "Love F11 - Rose Gold Sweep",
       "cat": [
@@ -1778,6 +2053,31 @@
       "file": "Love/love-f11-rose-gold/template.js",
       "hash": "431d017351b50d870df2009d4a78a42d22d7cd45c154182aa671da889c96a856",
       "size": 10125
+    },
+    {
+      "id": "dvn-12-mata-peacock-oval",
+      "name": "Devotional 12 - Mata Peacock Oval",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माता दी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Sherawali Maa",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-12-mata-peacock-oval/template.js",
+      "hash": "4ce2a88f20c677c2ca619a59566864fe2e9f4b5f31e523f7449a627f44dd736b",
+      "size": 26703
     },
     {
       "id": "love-f12-two-slide",
@@ -1805,6 +2105,31 @@
       "size": 10204
     },
     {
+      "id": "dvn-13-chunri-waves",
+      "name": "Devotional 13 - Chunri Waves",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माता दी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Mata Di",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-13-chunri-waves/template.js",
+      "hash": "5a08b2320fba2ca56acab7960f574540deac6dd651692b8e1948046e54af2388",
+      "size": 26709
+    },
+    {
       "id": "love-f13-double-exposure",
       "name": "Love F13 - Double Exposure",
       "cat": [
@@ -1830,6 +2155,31 @@
       "size": 10258
     },
     {
+      "id": "dvn-14-sunrise-rays",
+      "name": "Devotional 14 - Sunrise Rays",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "सुप्रभात",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Har Din Shubh",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-14-sunrise-rays/template.js",
+      "hash": "99d7ed56330dfb0e4b9915845b16292cbd1bc5740fe15d0672d2b57288dcefd4",
+      "size": 26874
+    },
+    {
       "id": "love-f14-vintage-grain",
       "name": "Love F14 - Vintage Grain",
       "cat": [
@@ -1853,6 +2203,31 @@
       "file": "Love/love-f14-vintage-grain/template.js",
       "hash": "d6b37643e1346152e6854e309734e9c9b84fcdfeb9f0697d77bb21243e2db1fc",
       "size": 10117
+    },
+    {
+      "id": "dvn-15-lotus-pond",
+      "name": "Devotional 15 - Lotus Pond",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्री राम जय राम",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ram Naam",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-15-lotus-pond/template.js",
+      "hash": "e0832d2780ae0853cc46fa0ce3b6f8d322bfb21cdf74fc583c3eb610c4ca2dec",
+      "size": 26793
     },
     {
       "id": "love-f15-sparkle-ring",
@@ -1905,6 +2280,31 @@
       "size": 10124
     },
     {
+      "id": "dvn-16-diya-row-glow",
+      "name": "Devotional 16 - Diya Row Glow",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "दीप जले मन में",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ujala",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-16-diya-row-glow/template.js",
+      "hash": "db0bbd09ca1198983a318f20337371ddd613cb7288773b5e0c35eefda18dcfe0",
+      "size": 26697
+    },
+    {
       "id": "bday-f02-candle-bokeh",
       "name": "Birthday F2 - Candle Bokeh",
       "cat": [
@@ -1928,6 +2328,31 @@
       "file": "Birthday/bday-f02-candle-bokeh/template.js",
       "hash": "fee8d513875cb97ddaaa34117181ca90b44bbb189fe104be335ab041000848b4",
       "size": 10151
+    },
+    {
+      "id": "dvn-17-coin-shower-lakshmi",
+      "name": "Devotional 17 - Coin Shower Lakshmi",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "माँ लक्ष्मी कृपा",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Dhan Varsha",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-17-coin-shower-lakshmi/template.js",
+      "hash": "431d960158154c31860c53798f983774ecb8495ee6bfda5ee1d2084fbaed8f86",
+      "size": 26654
     },
     {
       "id": "bday-f03-neon-girl",
@@ -1955,6 +2380,31 @@
       "size": 10128
     },
     {
+      "id": "dvn-18-rangoli-circle",
+      "name": "Devotional 18 - Rangoli Circle",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शुभ मंगलवार",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Bajrang Bali",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-18-rangoli-circle/template.js",
+      "hash": "7d8c25dd0b7c3f47753be5e2094817aa1dea95ed3943b413c73aec954bafe484",
+      "size": 26678
+    },
+    {
       "id": "bday-f04-gold-letters",
       "name": "Birthday F4 - Gold Letters",
       "cat": [
@@ -1978,6 +2428,31 @@
       "file": "Birthday/bday-f04-gold-letters/template.js",
       "hash": "65d82b5b7e66612e4c5d4362c214a26b74aabaac40115db9cf2883cd4342fae3",
       "size": 10078
+    },
+    {
+      "id": "dvn-19-om-mandala-pulse",
+      "name": "Devotional 19 - Om Mandala Pulse",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ शांति",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Mann Shant",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-19-om-mandala-pulse/template.js",
+      "hash": "17361781a92c1d272a40b3e663e5b8e993cab3d6624f95089a80f06bf65b26d4",
+      "size": 26924
     },
     {
       "id": "bday-f05-balloons",
@@ -2005,6 +2480,31 @@
       "size": 10267
     },
     {
+      "id": "dvn-20-ganga-ghat-waves",
+      "name": "Devotional 20 - Ganga Ghat Waves",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "हर हर गंगे",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ganga Maiya",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-20-ganga-ghat-waves/template.js",
+      "hash": "d8f813dd6f9cc5d51ab2236a560bf0d34bfb0515e7019b353a265e8b7e1bb633",
+      "size": 26767
+    },
+    {
       "id": "bday-f06-wish-typing",
       "name": "Birthday F6 - Wish Typing",
       "cat": [
@@ -2028,6 +2528,31 @@
       "file": "Birthday/bday-f06-wish-typing/template.js",
       "hash": "a65cc53e31e53485e1264fe0e8d040a4b73685127f29596bdbf361fe96e0eda7",
       "size": 10143
+    },
+    {
+      "id": "dvn-21-tilak-forehead",
+      "name": "Devotional 21 - Tilak Forehead",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय श्री कृष्ण",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Kanha",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-21-tilak-forehead/template.js",
+      "hash": "cc55c58821eed15ab5afc9a1b1debceb07be260920bfd3d78738a173e2486565",
+      "size": 26859
     },
     {
       "id": "bday-f07-cake-ring",
@@ -2055,6 +2580,31 @@
       "size": 10364
     },
     {
+      "id": "dvn-22-bhajan-bunting",
+      "name": "Devotional 22 - Bhajan Bunting",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय जय श्री राम",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Bhajan Sandhya",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-22-bhajan-bunting/template.js",
+      "hash": "aff8a5abd3df05ae4f673c946eb9db0121538ca2730ae2bfbe8340e3cfc44757",
+      "size": 26749
+    },
+    {
       "id": "bday-f08-sunrise-party",
       "name": "Birthday F8 - Sunrise Party",
       "cat": [
@@ -2078,6 +2628,31 @@
       "file": "Birthday/bday-f08-sunrise-party/template.js",
       "hash": "61b73ebc17922f5ff72e243e0f99cc41b9a36250349244bb787766d16b6a39b9",
       "size": 10273
+    },
+    {
+      "id": "dvn-23-shanti-golden-frame",
+      "name": "Devotional 23 - Shanti Golden Frame",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्री हरि शरणम्",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Hari Om",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-23-shanti-golden-frame/template.js",
+      "hash": "8304ddc70d9a06088ad6d142a9be5bbdb66e38b82e38baf5f03c7f256826b5ef",
+      "size": 26676
     },
     {
       "id": "bday-f09-candle-two",
@@ -2105,6 +2680,31 @@
       "size": 10240
     },
     {
+      "id": "dvn-24-ganga-dusk-silhouette",
+      "name": "Devotional 24 - Ganga Dusk Silhouette",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय गंगा मैया",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ghat Ki Aarti",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-24-ganga-dusk-silhouette/template.js",
+      "hash": "70a6fde6d2d3f0fbc71e95ca65f5273059932246ce98e76043382bfc228852d8",
+      "size": 26833
+    },
+    {
       "id": "bday-f10-gold-stars",
       "name": "Birthday F10 - Gold Stars",
       "cat": [
@@ -2128,6 +2728,56 @@
       "file": "Birthday/bday-f10-gold-stars/template.js",
       "hash": "3a9fadc3a09b615251a9b96c59735d1565e3ac89c105af5ac512004176638bdd",
       "size": 10197
+    },
+    {
+      "id": "dvn-25-hanuman-ribbon",
+      "name": "Devotional 25 - Hanuman Ribbon",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय बजरंगबली",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Sankat Mochan",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-25-hanuman-ribbon/template.js",
+      "hash": "d142244f4d6a331b666a1a9a2c1894c98ca334c5087a36a1f26685b70ccdee70",
+      "size": 26750
+    },
+    {
+      "id": "dvn-26-big-om-glow",
+      "name": "Devotional 26 - Big Om Glow",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Mann Shant",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-26-big-om-glow/template.js",
+      "hash": "b4824c3cddd95ee2333500dbefe037d537c6a4595754c77e0defe9bb1f480928",
+      "size": 26882
     },
     {
       "id": "sad-f01-rain-blue",
@@ -2155,6 +2805,31 @@
       "size": 10197
     },
     {
+      "id": "dvn-27-ekadashi-moon",
+      "name": "Devotional 27 - Ekadashi Moon",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "एकादशी व्रत",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Vrat Ki Shakti",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-27-ekadashi-moon/template.js",
+      "hash": "c34a0eedb11a07b1ec9d534d6753341d4135831ba69fc5764812c319bd519b08",
+      "size": 26716
+    },
+    {
       "id": "sad-f02-dust-fade",
       "name": "Sad F2 - Dust Fade",
       "cat": [
@@ -2178,6 +2853,31 @@
       "file": "Sad/sad-f02-dust-fade/template.js",
       "hash": "fc3f8f8c62c483c8d875c12fcdce3c33d773eb9e3348ea3d401518805d204c34",
       "size": 10080
+    },
+    {
+      "id": "dvn-28-mahakal-trishul-damru",
+      "name": "Devotional 28 - Mahakal Trishul Damru",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय महाकाल",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ujjain Wale",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-28-mahakal-trishul-damru/template.js",
+      "hash": "e18f28324de6b4eb43054ecc092542ad9afef202d2be2072ff8d16771fd44892",
+      "size": 26776
     },
     {
       "id": "gm-f01-sun-rays",
@@ -2205,6 +2905,31 @@
       "size": 10163
     },
     {
+      "id": "dvn-29-shravan-rain",
+      "name": "Devotional 29 - Shravan Rain",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्रावण मास",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Bol Bam",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-29-shravan-rain/template.js",
+      "hash": "744b65fd2578dc449fb0b955fa6011ae4a10d7e169c2d3309c686f1a724671b0",
+      "size": 26837
+    },
+    {
       "id": "gm-f02-dew-sparkle",
       "name": "Good Morning F2 - Dew Sparkle",
       "cat": [
@@ -2230,6 +2955,31 @@
       "size": 10138
     },
     {
+      "id": "dvn-30-navratri-dots",
+      "name": "Devotional 30 - Navratri Dots",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "नवरात्रि की शुभकामनाएं",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Garba Raas",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-30-navratri-dots/template.js",
+      "hash": "c3de1279cda91d61737b91d2e4510335cd443d53c49629553e606a3554831d6f",
+      "size": 26763
+    },
+    {
       "id": "dev-f01-diya-glow",
       "name": "Devotional F1 - Diya Glow",
       "cat": [
@@ -2253,6 +3003,306 @@
       "file": "Devotional/dev-f01-diya-glow/template.js",
       "hash": "aa40e0ff9b61c1e9c71cb271a7f188154d9aa8b44f48c057ef37970874f05905",
       "size": 10165
+    },
+    {
+      "id": "dvn-31-janmashtami-flute",
+      "name": "Devotional 31 - Janmashtami Flute",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय कन्हैया लाल की",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Makhan Chor",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-31-janmashtami-flute/template.js",
+      "hash": "8c1ab48779ed1369dcbe80137e67666fb7ef1fa63ed6d1bac48c4caec8ffc379",
+      "size": 26754
+    },
+    {
+      "id": "dvn-32-ram-navami-ribbon",
+      "name": "Devotional 32 - Ram Navami Ribbon",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्री राम नवमी",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Shri Ram",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-32-ram-navami-ribbon/template.js",
+      "hash": "4fda652e7e0df2dd4c624477f05fbb830313d34b775e1059c05a23fb5f9c188d",
+      "size": 26732
+    },
+    {
+      "id": "dvn-33-parivar-three-arches",
+      "name": "Devotional 33 - Parivar Three Arches",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 3,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "परिवार का आशीर्वाद",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Sab Par Kripa",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-33-parivar-three-arches/template.js",
+      "hash": "50e28f50fd926dd42bb6414663c90c16e9c1d0e6a9071208d29b890b4df0c25c",
+      "size": 26919
+    },
+    {
+      "id": "dvn-34-om-shanti-split",
+      "name": "Devotional 34 - Om Shanti Split",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "ॐ शांति",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Ram Siya",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-34-om-shanti-split/template.js",
+      "hash": "44c80d24d7318eddd23c1190e174f116bdf4054d38d262680066ad28459ffc2e",
+      "size": 26978
+    },
+    {
+      "id": "dvn-35-ganesh-dot-frame",
+      "name": "Devotional 35 - Ganesh Dot Frame",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "श्री गणेश सदा सहाय",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Shubh Arambh",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-35-ganesh-dot-frame/template.js",
+      "hash": "a20a83e65f67ea56106d3abc61f7f3181129c049945fbba5c56ea061458dd46f",
+      "size": 26741
+    },
+    {
+      "id": "dvn-36-aarti-streaks",
+      "name": "Devotional 36 - Aarti Streaks",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "आरती की बेला",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jai Ambe",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-36-aarti-streaks/template.js",
+      "hash": "cf98f7ea3ae6b402bc3ecf9abab77a7bfc74a539a0f8adad4c7b9f389ab1e2c9",
+      "size": 26725
+    },
+    {
+      "id": "dvn-37-pooja-thali-lotus",
+      "name": "Devotional 37 - Pooja Thali Lotus",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शुभ पूजा",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Aastha",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-37-pooja-thali-lotus/template.js",
+      "hash": "f76c0ca41aa6715695eeac4a0275a6fca9b4915a36e6303cb6307b236606e951",
+      "size": 26762
+    },
+    {
+      "id": "dvn-38-hari-om-cyan",
+      "name": "Devotional 38 - Hari Om Cyan",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "हरि ॐ",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Sukh Shanti",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-38-hari-om-cyan/template.js",
+      "hash": "02c61b15cd0c348c4abe6dd8054cf66eaefd93e7be71762951c92677a2b9ef62",
+      "size": 26706
+    },
+    {
+      "id": "dvn-39-saraswati-veena-glow",
+      "name": "Devotional 39 - Saraswati Glow",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय माँ सरस्वती",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Gyan Ka Prakash",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-39-saraswati-veena-glow/template.js",
+      "hash": "c0ad4ef3bfcef68f7036e6280e7530d9e5ab07125f55d1456103765929a38a51",
+      "size": 26765
+    },
+    {
+      "id": "dvn-40-tulsi-plant",
+      "name": "Devotional 40 - Tulsi Plant",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "जय तुलसी माता",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Tulsi Mata",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-40-tulsi-plant/template.js",
+      "hash": "b3d3222011f0d0ef41a39c236c8ccdcfb9164cccf454460c1d46a2466029513d",
+      "size": 27074
+    },
+    {
+      "id": "dvn-41-shiv-shakti-oval",
+      "name": "Devotional 41 - Shiv Shakti Oval",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "शिव शक्ति",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Om Namah",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-41-shiv-shakti-oval/template.js",
+      "hash": "764602bc44a2cbd943f0727e4341279682c4dc709e6fe04b26c67a4301bd0196",
+      "size": 26741
+    },
+    {
+      "id": "dvn-42-hare-krishna-glow",
+      "name": "Devotional 42 - Hare Krishna Glow",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "हरे कृष्ण हरे राम",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Naam Japo",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dvn-42-hare-krishna-glow/template.js",
+      "hash": "93e7810dac6cf6f06ccee3a1c52c9c5fe7c322927e7d3095c7df6b39c3de4af7",
+      "size": 26744
     },
     {
       "id": "neon-heart",

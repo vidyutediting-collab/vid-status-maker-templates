@@ -1,0 +1,23 @@
+{
+  "id": "dvn-14-sunrise-rays",
+  "name": "Devotional 14 - Sunrise Rays",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -287,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "सुप्रभात",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Har Din Shubh",
+      "type": "text"
+    }
+  ]
+}

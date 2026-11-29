@@ -1,0 +1,23 @@
+{
+  "id": "dvn-22-bhajan-bunting",
+  "name": "Devotional 22 - Bhajan Bunting",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -279,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय जय श्री राम",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bhajan Sandhya",
+      "type": "text"
+    }
+  ]
+}

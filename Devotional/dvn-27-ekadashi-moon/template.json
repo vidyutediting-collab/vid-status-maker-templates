@@ -1,0 +1,23 @@
+{
+  "id": "dvn-27-ekadashi-moon",
+  "name": "Devotional 27 - Ekadashi Moon",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -274,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "एकादशी व्रत",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Vrat Ki Shakti",
+      "type": "text"
+    }
+  ]
+}

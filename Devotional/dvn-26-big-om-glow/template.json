@@ -1,0 +1,23 @@
+{
+  "id": "dvn-26-big-om-glow",
+  "name": "Devotional 26 - Big Om Glow",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -275,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Mann Shant",
+      "type": "text"
+    }
+  ]
+}

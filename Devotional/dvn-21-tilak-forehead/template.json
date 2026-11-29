@@ -1,0 +1,23 @@
+{
+  "id": "dvn-21-tilak-forehead",
+  "name": "Devotional 21 - Tilak Forehead",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -280,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय श्री कृष्ण",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Kanha",
+      "type": "text"
+    }
+  ]
+}

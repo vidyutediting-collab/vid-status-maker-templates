@@ -1,0 +1,23 @@
+{
+  "id": "dvn-42-hare-krishna-glow",
+  "name": "Devotional 42 - Hare Krishna Glow",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -259,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "हरे कृष्ण हरे राम",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Naam Japo",
+      "type": "text"
+    }
+  ]
+}

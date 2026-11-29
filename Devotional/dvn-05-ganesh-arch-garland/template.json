@@ -1,0 +1,23 @@
+{
+  "id": "dvn-05-ganesh-arch-garland",
+  "name": "Devotional 5 - Ganesh Arch Garland",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -296,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय श्री गणेश",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Vighna Harta",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-41-shiv-shakti-oval",
+  "name": "Devotional 41 - Shiv Shakti Oval",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -260,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शिव शक्ति",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Om Namah",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-16-diya-row-glow",
+  "name": "Devotional 16 - Diya Row Glow",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -285,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "दीप जले मन में",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ujala",
+      "type": "text"
+    }
+  ]
+}

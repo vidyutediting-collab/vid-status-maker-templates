@@ -1,0 +1,23 @@
+{
+  "id": "dvn-40-tulsi-plant",
+  "name": "Devotional 40 - Tulsi Plant",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -261,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय तुलसी माता",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Tulsi Mata",
+      "type": "text"
+    }
+  ]
+}

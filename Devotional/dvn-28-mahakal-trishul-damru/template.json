@@ -1,0 +1,23 @@
+{
+  "id": "dvn-28-mahakal-trishul-damru",
+  "name": "Devotional 28 - Mahakal Trishul Damru",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -273,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय महाकाल",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ujjain Wale",
+      "type": "text"
+    }
+  ]
+}

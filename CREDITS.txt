@@ -30,5 +30,16 @@ CREDITS - VID STATUS MAKER TEMPLATES
   - The preview photos used to check these designs are free Unsplash photos
     (see the sample photo credits in the project kit). They are not shipped in
     the app or in this folder.
+- 42 new Devotional templates were added in the folder Devotional (dvn-01 to
+  dvn-42). They use a user photo slot, Devanagari devotional text, frames,
+  bunting, arches, diyas, lotus, trishul, chakra and glow animations.
+  - All of the code, text styles, colour grades, particles, borders and motifs
+    were written for this app from scratch. No artwork, text or designs were
+    copied from any other app.
+  - Everything is drawn in code. No images, fonts, songs or music files are
+    shipped with these templates. They use the fonts already on the phone.
+  - The preview photos used to check these designs are free Unsplash photos
+    (see the sample photo credits in the project kit). They are not shipped in
+    the app or in this folder.
 - The other templates in this folder were added earlier. See the notes in
   README.txt.

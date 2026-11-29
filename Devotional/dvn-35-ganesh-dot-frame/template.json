@@ -1,0 +1,23 @@
+{
+  "id": "dvn-35-ganesh-dot-frame",
+  "name": "Devotional 35 - Ganesh Dot Frame",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -266,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्री गणेश सदा सहाय",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shubh Arambh",
+      "type": "text"
+    }
+  ]
+}

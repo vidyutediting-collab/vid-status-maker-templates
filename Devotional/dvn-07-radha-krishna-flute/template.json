@@ -1,0 +1,23 @@
+{
+  "id": "dvn-07-radha-krishna-flute",
+  "name": "Devotional 7 - Radha Krishna Flute",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -294,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "राधे राधे",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shyam Sundar",
+      "type": "text"
+    }
+  ]
+}

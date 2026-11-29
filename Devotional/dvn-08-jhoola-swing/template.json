@@ -1,0 +1,23 @@
+{
+  "id": "dvn-08-jhoola-swing",
+  "name": "Devotional 8 - Jhoola Swing",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -293,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "झूलन यात्रा",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shyam Sundar",
+      "type": "text"
+    }
+  ]
+}

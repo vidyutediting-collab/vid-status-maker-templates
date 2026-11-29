@@ -1,0 +1,23 @@
+{
+  "id": "dvn-36-aarti-streaks",
+  "name": "Devotional 36 - Aarti Streaks",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -265,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "आरती की बेला",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Ambe",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-38-hari-om-cyan",
+  "name": "Devotional 38 - Hari Om Cyan",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -263,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "हरि ॐ",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sukh Shanti",
+      "type": "text"
+    }
+  ]
+}

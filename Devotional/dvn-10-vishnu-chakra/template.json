@@ -1,0 +1,23 @@
+{
+  "id": "dvn-10-vishnu-chakra",
+  "name": "Devotional 10 - Vishnu Chakra",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -291,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ नमो नारायणाय",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Narayan Narayan",
+      "type": "text"
+    }
+  ]
+}

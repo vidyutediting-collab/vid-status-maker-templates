@@ -1,0 +1,23 @@
+{
+  "id": "dvn-33-parivar-three-arches",
+  "name": "Devotional 33 - Parivar Three Arches",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 3,
+  "order": -268,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "परिवार का आशीर्वाद",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sab Par Kripa",
+      "type": "text"
+    }
+  ]
+}

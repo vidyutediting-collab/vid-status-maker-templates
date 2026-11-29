@@ -1,0 +1,23 @@
+{
+  "id": "dvn-18-rangoli-circle",
+  "name": "Devotional 18 - Rangoli Circle",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -283,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शुभ मंगलवार",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bajrang Bali",
+      "type": "text"
+    }
+  ]
+}

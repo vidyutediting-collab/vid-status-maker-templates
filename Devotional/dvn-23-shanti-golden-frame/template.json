@@ -1,0 +1,23 @@
+{
+  "id": "dvn-23-shanti-golden-frame",
+  "name": "Devotional 23 - Shanti Golden Frame",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -278,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्री हरि शरणम्",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Hari Om",
+      "type": "text"
+    }
+  ]
+}

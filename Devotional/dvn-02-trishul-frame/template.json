@@ -1,0 +1,23 @@
+{
+  "id": "dvn-02-trishul-frame",
+  "name": "Devotional 2 - Trishul Frame",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -299,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "हर हर महादेव",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bhole Nath",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-11-guru-purnima-moon",
+  "name": "Devotional 11 - Guru Purnima Moon",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -290,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "गुरु पूर्णिमा",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Guru Charan",
+      "type": "text"
+    }
+  ]
+}

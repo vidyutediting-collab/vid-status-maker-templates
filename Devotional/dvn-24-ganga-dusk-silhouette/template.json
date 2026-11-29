@@ -1,0 +1,23 @@
+{
+  "id": "dvn-24-ganga-dusk-silhouette",
+  "name": "Devotional 24 - Ganga Dusk Silhouette",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -277,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय गंगा मैया",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ghat Ki Aarti",
+      "type": "text"
+    }
+  ]
+}

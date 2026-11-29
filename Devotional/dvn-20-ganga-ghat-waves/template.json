@@ -1,0 +1,23 @@
+{
+  "id": "dvn-20-ganga-ghat-waves",
+  "name": "Devotional 20 - Ganga Ghat Waves",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -281,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "हर हर गंगे",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ganga Maiya",
+      "type": "text"
+    }
+  ]
+}

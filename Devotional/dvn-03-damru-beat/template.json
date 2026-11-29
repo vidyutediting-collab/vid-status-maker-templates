@@ -1,0 +1,23 @@
+{
+  "id": "dvn-03-damru-beat",
+  "name": "Devotional 3 - Damru Beat",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -298,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "डमरू की गूंज",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shiv Shambhu",
+      "type": "text"
+    }
+  ]
+}

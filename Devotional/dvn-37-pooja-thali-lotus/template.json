@@ -1,0 +1,23 @@
+{
+  "id": "dvn-37-pooja-thali-lotus",
+  "name": "Devotional 37 - Pooja Thali Lotus",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -264,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "शुभ पूजा",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Aastha",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-01-om-namah-shivaya-night",
+  "name": "Devotional 1 - Om Night Mountain",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -300,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ नमः शिवाय",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Har Har Mahadev",
+      "type": "text"
+    }
+  ]
+}

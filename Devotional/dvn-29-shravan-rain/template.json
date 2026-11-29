@@ -1,0 +1,23 @@
+{
+  "id": "dvn-29-shravan-rain",
+  "name": "Devotional 29 - Shravan Rain",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -272,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्रावण मास",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Bol Bam",
+      "type": "text"
+    }
+  ]
+}

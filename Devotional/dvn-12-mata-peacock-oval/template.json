@@ -1,0 +1,23 @@
+{
+  "id": "dvn-12-mata-peacock-oval",
+  "name": "Devotional 12 - Mata Peacock Oval",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -289,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माता दी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sherawali Maa",
+      "type": "text"
+    }
+  ]
+}

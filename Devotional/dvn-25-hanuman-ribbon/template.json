@@ -1,0 +1,23 @@
+{
+  "id": "dvn-25-hanuman-ribbon",
+  "name": "Devotional 25 - Hanuman Ribbon",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -276,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय बजरंगबली",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Sankat Mochan",
+      "type": "text"
+    }
+  ]
+}

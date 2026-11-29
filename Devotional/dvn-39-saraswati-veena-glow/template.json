@@ -1,0 +1,23 @@
+{
+  "id": "dvn-39-saraswati-veena-glow",
+  "name": "Devotional 39 - Saraswati Glow",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -262,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय माँ सरस्वती",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Gyan Ka Prakash",
+      "type": "text"
+    }
+  ]
+}

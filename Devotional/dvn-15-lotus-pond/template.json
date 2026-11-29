@@ -1,0 +1,23 @@
+{
+  "id": "dvn-15-lotus-pond",
+  "name": "Devotional 15 - Lotus Pond",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -286,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्री राम जय राम",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Ram Naam",
+      "type": "text"
+    }
+  ]
+}

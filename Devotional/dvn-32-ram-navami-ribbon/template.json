@@ -1,0 +1,23 @@
+{
+  "id": "dvn-32-ram-navami-ribbon",
+  "name": "Devotional 32 - Ram Navami Ribbon",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -269,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "श्री राम नवमी",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jai Shri Ram",
+      "type": "text"
+    }
+  ]
+}

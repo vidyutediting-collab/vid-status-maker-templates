@@ -1,0 +1,23 @@
+{
+  "id": "dvn-06-jagannath-chariot",
+  "name": "Devotional 6 - Jagannath Chariot",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -295,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय जगन्नाथ",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Rath Yatra",
+      "type": "text"
+    }
+  ]
+}

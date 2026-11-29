@@ -1,0 +1,23 @@
+{
+  "id": "dvn-09-ram-bow-sun",
+  "name": "Devotional 9 - Ram Bow and Sun",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -292,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय श्री राम",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Siya Ram",
+      "type": "text"
+    }
+  ]
+}

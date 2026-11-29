@@ -1,0 +1,23 @@
+{
+  "id": "dvn-19-om-mandala-pulse",
+  "name": "Devotional 19 - Om Mandala Pulse",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -282,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "ॐ शांति",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Mann Shant",
+      "type": "text"
+    }
+  ]
+}

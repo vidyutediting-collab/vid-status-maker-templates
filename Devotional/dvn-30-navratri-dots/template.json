@@ -1,0 +1,23 @@
+{
+  "id": "dvn-30-navratri-dots",
+  "name": "Devotional 30 - Navratri Dots",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -271,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "नवरात्रि की शुभकामनाएं",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Garba Raas",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dvn-04-kalash-lakshmi-shower",
+  "name": "Devotional 4 - Kalash Lakshmi Shower",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -297,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "माँ लक्ष्मी का आशीर्वाद",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shubh Labh",
+      "type": "text"
+    }
+  ]
+}

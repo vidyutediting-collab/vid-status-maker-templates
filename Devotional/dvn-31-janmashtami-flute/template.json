@@ -1,0 +1,23 @@
+{
+  "id": "dvn-31-janmashtami-flute",
+  "name": "Devotional 31 - Janmashtami Flute",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -270,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "जय कन्हैया लाल की",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Makhan Chor",
+      "type": "text"
+    }
+  ]
+}

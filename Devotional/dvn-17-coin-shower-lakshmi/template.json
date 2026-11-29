@@ -1,0 +1,23 @@
+{
+  "id": "dvn-17-coin-shower-lakshmi",
+  "name": "Devotional 17 - Coin Shower Lakshmi",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -284,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "माँ लक्ष्मी कृपा",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dhan Varsha",
+      "type": "text"
+    }
+  ]
+}
