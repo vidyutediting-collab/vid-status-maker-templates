@@ -1,0 +1,23 @@
+{
+  "id": "love-f08-rising-hearts",
+  "name": "Love F8 - Rising Hearts",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -293,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Forever",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

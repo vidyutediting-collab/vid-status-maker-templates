@@ -1,0 +1,23 @@
+{
+  "id": "gm-f01-sun-rays",
+  "name": "Good Morning F1 - Sun Rays",
+  "cat": [
+    "Good Morning"
+  ],
+  "slots": 1,
+  "order": -273,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Good Morning",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "",
+      "type": "text"
+    }
+  ]
+}

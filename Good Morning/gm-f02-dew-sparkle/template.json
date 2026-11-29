@@ -1,0 +1,23 @@
+{
+  "id": "gm-f02-dew-sparkle",
+  "name": "Good Morning F2 - Dew Sparkle",
+  "cat": [
+    "Good Morning"
+  ],
+  "slots": 1,
+  "order": -272,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Subah ki khushi",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "",
+      "type": "text"
+    }
+  ]
+}

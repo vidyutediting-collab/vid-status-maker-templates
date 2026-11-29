@@ -1,0 +1,23 @@
+{
+  "id": "bday-f10-gold-stars",
+  "name": "Birthday F10 - Gold Stars",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -276,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Mubarak Ho",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

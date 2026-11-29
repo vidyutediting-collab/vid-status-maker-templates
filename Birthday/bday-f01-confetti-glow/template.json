@@ -1,0 +1,23 @@
+{
+  "id": "bday-f01-confetti-glow",
+  "name": "Birthday F1 - Confetti Glow",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -285,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Happy Birthday",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

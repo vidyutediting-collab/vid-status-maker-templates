@@ -1,0 +1,23 @@
+{
+  "id": "bday-f04-gold-letters",
+  "name": "Birthday F4 - Gold Letters",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -282,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "HAPPY BDAY",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

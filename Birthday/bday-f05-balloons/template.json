@@ -1,0 +1,23 @@
+{
+  "id": "bday-f05-balloons",
+  "name": "Birthday F5 - Balloons",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -281,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Many Happy Returns",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

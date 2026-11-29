@@ -1,0 +1,23 @@
+{
+  "id": "bday-f06-wish-typing",
+  "name": "Birthday F6 - Wish Typing",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -280,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Ek aur saal mubarak ho",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

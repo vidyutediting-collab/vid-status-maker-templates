@@ -1,0 +1,23 @@
+{
+  "id": "sad-f02-dust-fade",
+  "name": "Sad F2 - Dust Fade",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -274,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Kuch kehna tha...",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "",
+      "type": "text"
+    }
+  ]
+}

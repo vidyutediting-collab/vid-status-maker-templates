@@ -1,0 +1,23 @@
+{
+  "id": "love-f15-sparkle-ring",
+  "name": "Love F15 - Sparkle Ring",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -286,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Tera Mera Saath",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

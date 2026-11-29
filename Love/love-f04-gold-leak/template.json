@@ -1,0 +1,23 @@
+{
+  "id": "love-f04-gold-leak",
+  "name": "Love F4 - Gold Light Leak",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -297,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Hum Tum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

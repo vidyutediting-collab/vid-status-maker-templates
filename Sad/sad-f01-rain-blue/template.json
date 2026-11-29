@@ -1,0 +1,23 @@
+{
+  "id": "sad-f01-rain-blue",
+  "name": "Sad F1 - Rain Blue",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -275,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Yaadon ki barish mein bhi tum yaad aate ho.",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

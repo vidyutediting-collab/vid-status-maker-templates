@@ -1,0 +1,23 @@
+{
+  "id": "love-f06-film-frame",
+  "name": "Love F6 - Film Frame",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -295,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Har frame mein tum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

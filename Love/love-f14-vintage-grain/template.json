@@ -1,0 +1,23 @@
+{
+  "id": "love-f14-vintage-grain",
+  "name": "Love F14 - Vintage Grain",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -287,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Yaadein",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

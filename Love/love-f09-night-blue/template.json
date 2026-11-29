@@ -1,0 +1,23 @@
+{
+  "id": "love-f09-night-blue",
+  "name": "Love F9 - Night Blue",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -292,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Raat bhi roshan",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

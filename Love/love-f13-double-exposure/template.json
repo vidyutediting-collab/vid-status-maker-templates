@@ -1,0 +1,23 @@
+{
+  "id": "love-f13-double-exposure",
+  "name": "Love F13 - Double Exposure",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -288,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Dil ki baat aankhon se keh di, lafzon ki zaroorat kahan thi.",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

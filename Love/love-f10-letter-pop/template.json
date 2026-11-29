@@ -1,0 +1,23 @@
+{
+  "id": "love-f10-letter-pop",
+  "name": "Love F10 - Letter Pop",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -291,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "MY LOVE",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "love-f03-petal-shayari",
+  "name": "Love F3 - Petal Shayari",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -298,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Tum saath ho to har shaam roshan lagti hai.",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

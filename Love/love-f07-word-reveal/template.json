@@ -1,0 +1,23 @@
+{
+  "id": "love-f07-word-reveal",
+  "name": "Love F7 - Word Reveal",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -294,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Shayari",
+      "def": "Tumhari muskaan meri duniya hai",
+      "type": "area"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

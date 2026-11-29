@@ -1,0 +1,23 @@
+{
+  "id": "bday-f08-sunrise-party",
+  "name": "Birthday F8 - Sunrise Party",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -278,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Aaj Ka Din Tumhara",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

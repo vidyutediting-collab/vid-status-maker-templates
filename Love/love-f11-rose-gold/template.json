@@ -1,0 +1,23 @@
+{
+  "id": "love-f11-rose-gold",
+  "name": "Love F11 - Rose Gold Sweep",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -290,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Sirf Tum",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "love-f02-neon-border",
+  "name": "Love F2 - Neon Border",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -299,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Mera Pyaar",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

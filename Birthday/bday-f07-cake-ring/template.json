@@ -1,0 +1,23 @@
+{
+  "id": "bday-f07-cake-ring",
+  "name": "Birthday F7 - Cake Ring",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -279,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Cake Time",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

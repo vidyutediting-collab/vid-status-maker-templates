@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "02a069917463",
+  "rev": "c50d69ea2ae4",
   "categories": [
     {
       "name": "Love",
@@ -32,6 +32,756 @@
     }
   ],
   "templates": [
+    {
+      "id": "love-f01-rose-glow-script",
+      "name": "Love F1 - Rose Glow Script",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "I Love You",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f01-rose-glow-script/template.js",
+      "hash": "1100f6cf49212a2ce04b6a0a0026fa975fbf784a0d55f6cc6de7ed29199afee4",
+      "size": 10182
+    },
+    {
+      "id": "love-f02-neon-border",
+      "name": "Love F2 - Neon Border",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mera Pyaar",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f02-neon-border/template.js",
+      "hash": "9aa1165bb506c176ab78f9c59e110d77d37abdbfbcb980d597553b5097e2a508",
+      "size": 10131
+    },
+    {
+      "id": "love-f03-petal-shayari",
+      "name": "Love F3 - Petal Shayari",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Tum saath ho to har shaam roshan lagti hai.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f03-petal-shayari/template.js",
+      "hash": "6dcecfc9675f20eb0fd39b92c804654fbe6e86472238a70ef21a28837db937df",
+      "size": 10156
+    },
+    {
+      "id": "love-f04-gold-leak",
+      "name": "Love F4 - Gold Light Leak",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Hum Tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f04-gold-leak/template.js",
+      "hash": "82f719f5c465ff2b6c938ac0e752bfbc3f05fcd05a87fec7455804a4a21683f5",
+      "size": 10165
+    },
+    {
+      "id": "love-f05-heart-sparkle",
+      "name": "Love F5 - Heart Sparkle",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Only You",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f05-heart-sparkle/template.js",
+      "hash": "e86f8fef92a378344ac18eb340c8d848959b0e34eee987aa1f8cc937bf838343",
+      "size": 10107
+    },
+    {
+      "id": "love-f06-film-frame",
+      "name": "Love F6 - Film Frame",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Har frame mein tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f06-film-frame/template.js",
+      "hash": "5e3c7b133a3c2fdf5fde82e2376b9df327b107414926b03571f11f28eeddb397",
+      "size": 10053
+    },
+    {
+      "id": "love-f07-word-reveal",
+      "name": "Love F7 - Word Reveal",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Tumhari muskaan meri duniya hai",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f07-word-reveal/template.js",
+      "hash": "f28223511b414341c291c626f78090a484e89be4a9f49bd85f076c6986b19e6f",
+      "size": 10143
+    },
+    {
+      "id": "love-f08-rising-hearts",
+      "name": "Love F8 - Rising Hearts",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Forever",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f08-rising-hearts/template.js",
+      "hash": "f6c42bf3958a5126f9226ba383250a14a52b6e935e459fbf9c193ec8e1e7a3ac",
+      "size": 10129
+    },
+    {
+      "id": "love-f09-night-blue",
+      "name": "Love F9 - Night Blue",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Raat bhi roshan",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f09-night-blue/template.js",
+      "hash": "eb78b91fb90e169b3c9d1ee9796694f709e3751416042a6b0251e5cfcd4b759d",
+      "size": 10156
+    },
+    {
+      "id": "love-f10-letter-pop",
+      "name": "Love F10 - Letter Pop",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "MY LOVE",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f10-letter-pop/template.js",
+      "hash": "ce17a0b82ffc496a42dc97dd20b8b6eb0f665e43b55879636097b0cfb18b296b",
+      "size": 10039
+    },
+    {
+      "id": "love-f11-rose-gold",
+      "name": "Love F11 - Rose Gold Sweep",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Sirf Tum",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f11-rose-gold/template.js",
+      "hash": "431d017351b50d870df2009d4a78a42d22d7cd45c154182aa671da889c96a856",
+      "size": 10125
+    },
+    {
+      "id": "love-f12-two-slide",
+      "name": "Love F12 - Two Photo Slide",
+      "cat": [
+        "Love"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Hamesha",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f12-two-slide/template.js",
+      "hash": "0ac4d13a3c6f0886632ef481cf2e8217a2101109da7523c2169137c02845653b",
+      "size": 10204
+    },
+    {
+      "id": "love-f13-double-exposure",
+      "name": "Love F13 - Double Exposure",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Dil ki baat aankhon se keh di, lafzon ki zaroorat kahan thi.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f13-double-exposure/template.js",
+      "hash": "5361b6ccc7afdf478a66c8e89769e1ac336ab13a009796b00470cbee7ff6a50c",
+      "size": 10258
+    },
+    {
+      "id": "love-f14-vintage-grain",
+      "name": "Love F14 - Vintage Grain",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Yaadein",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f14-vintage-grain/template.js",
+      "hash": "d6b37643e1346152e6854e309734e9c9b84fcdfeb9f0697d77bb21243e2db1fc",
+      "size": 10117
+    },
+    {
+      "id": "love-f15-sparkle-ring",
+      "name": "Love F15 - Sparkle Ring",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Tera Mera Saath",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Love/love-f15-sparkle-ring/template.js",
+      "hash": "07202abd66a7a6000ee0c7c9475f33c856f1e1ee3b9dceac3bb105e18762a23c",
+      "size": 10120
+    },
+    {
+      "id": "bday-f01-confetti-glow",
+      "name": "Birthday F1 - Confetti Glow",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f01-confetti-glow/template.js",
+      "hash": "8cace3716ad99900c225f839168727ced5a47088a9081656c67b1ce9fa492d00",
+      "size": 10124
+    },
+    {
+      "id": "bday-f02-candle-bokeh",
+      "name": "Birthday F2 - Candle Bokeh",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Make A Wish",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f02-candle-bokeh/template.js",
+      "hash": "fee8d513875cb97ddaaa34117181ca90b44bbb189fe104be335ab041000848b4",
+      "size": 10151
+    },
+    {
+      "id": "bday-f03-neon-girl",
+      "name": "Birthday F3 - Neon Edge",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Birthday Girl",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f03-neon-girl/template.js",
+      "hash": "895e157303621dd3c9827e7d0066a80f2e0816f2c3b7e2f3c2cc550fc5101a97",
+      "size": 10128
+    },
+    {
+      "id": "bday-f04-gold-letters",
+      "name": "Birthday F4 - Gold Letters",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "HAPPY BDAY",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f04-gold-letters/template.js",
+      "hash": "65d82b5b7e66612e4c5d4362c214a26b74aabaac40115db9cf2883cd4342fae3",
+      "size": 10078
+    },
+    {
+      "id": "bday-f05-balloons",
+      "name": "Birthday F5 - Balloons",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Many Happy Returns",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f05-balloons/template.js",
+      "hash": "4febf13fb3c093f88adbcb575275d491c448d418e8ac431eace54fb8400c4c95",
+      "size": 10267
+    },
+    {
+      "id": "bday-f06-wish-typing",
+      "name": "Birthday F6 - Wish Typing",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Ek aur saal mubarak ho",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f06-wish-typing/template.js",
+      "hash": "a65cc53e31e53485e1264fe0e8d040a4b73685127f29596bdbf361fe96e0eda7",
+      "size": 10143
+    },
+    {
+      "id": "bday-f07-cake-ring",
+      "name": "Birthday F7 - Cake Ring",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Cake Time",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f07-cake-ring/template.js",
+      "hash": "57bded849194ef5ba600bc250d72d51835e99aa014eb021b42bc06f17d473060",
+      "size": 10364
+    },
+    {
+      "id": "bday-f08-sunrise-party",
+      "name": "Birthday F8 - Sunrise Party",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Aaj Ka Din Tumhara",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f08-sunrise-party/template.js",
+      "hash": "61b73ebc17922f5ff72e243e0f99cc41b9a36250349244bb787766d16b6a39b9",
+      "size": 10273
+    },
+    {
+      "id": "bday-f09-candle-two",
+      "name": "Birthday F9 - Two Photo Party",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 2,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Happy Birthday",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f09-candle-two/template.js",
+      "hash": "8e6e5ad3960d59d834acacc2bd7a902661105028ca25ed0f01c8231f2458d3a6",
+      "size": 10240
+    },
+    {
+      "id": "bday-f10-gold-stars",
+      "name": "Birthday F10 - Gold Stars",
+      "cat": [
+        "Birthday"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Mubarak Ho",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Birthday/bday-f10-gold-stars/template.js",
+      "hash": "3a9fadc3a09b615251a9b96c59735d1565e3ac89c105af5ac512004176638bdd",
+      "size": 10197
+    },
+    {
+      "id": "sad-f01-rain-blue",
+      "name": "Sad F1 - Rain Blue",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Shayari",
+          "def": "Yaadon ki barish mein bhi tum yaad aate ho.",
+          "type": "area"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "Jaan",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-f01-rain-blue/template.js",
+      "hash": "f2aeef13d5acd1b56db63bfe506c02509db427c28519016c5504fcc06753ab79",
+      "size": 10197
+    },
+    {
+      "id": "sad-f02-dust-fade",
+      "name": "Sad F2 - Dust Fade",
+      "cat": [
+        "Sad"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Kuch kehna tha...",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "",
+          "type": "text"
+        }
+      ],
+      "file": "Sad/sad-f02-dust-fade/template.js",
+      "hash": "fc3f8f8c62c483c8d875c12fcdce3c33d773eb9e3348ea3d401518805d204c34",
+      "size": 10080
+    },
+    {
+      "id": "gm-f01-sun-rays",
+      "name": "Good Morning F1 - Sun Rays",
+      "cat": [
+        "Good Morning"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Good Morning",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "",
+          "type": "text"
+        }
+      ],
+      "file": "Good Morning/gm-f01-sun-rays/template.js",
+      "hash": "244854f8a52350b6e8ed442a410e7979642d416ea774e9b6fe6800d0b6106934",
+      "size": 10163
+    },
+    {
+      "id": "gm-f02-dew-sparkle",
+      "name": "Good Morning F2 - Dew Sparkle",
+      "cat": [
+        "Good Morning"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Subah ki khushi",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "",
+          "type": "text"
+        }
+      ],
+      "file": "Good Morning/gm-f02-dew-sparkle/template.js",
+      "hash": "74994ef4391204d50a681c123075d3c8aadf4b33da7b084ab39b3d850fa8a91a",
+      "size": 10138
+    },
+    {
+      "id": "dev-f01-diya-glow",
+      "name": "Devotional F1 - Diya Glow",
+      "cat": [
+        "Devotional"
+      ],
+      "slots": 1,
+      "fields": [
+        {
+          "k": "caption",
+          "label": "Caption",
+          "def": "Jai Mahakaal",
+          "type": "text"
+        },
+        {
+          "k": "name",
+          "label": "Naam",
+          "def": "",
+          "type": "text"
+        }
+      ],
+      "file": "Devotional/dev-f01-diya-glow/template.js",
+      "hash": "aa40e0ff9b61c1e9c71cb271a7f188154d9aa8b44f48c057ef37970874f05905",
+      "size": 10165
+    },
     {
       "id": "neon-heart",
       "name": "Neon Dil",

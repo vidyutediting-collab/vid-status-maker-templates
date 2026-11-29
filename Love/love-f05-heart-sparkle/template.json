@@ -1,0 +1,23 @@
+{
+  "id": "love-f05-heart-sparkle",
+  "name": "Love F5 - Heart Sparkle",
+  "cat": [
+    "Love"
+  ],
+  "slots": 1,
+  "order": -296,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Only You",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dev-f01-diya-glow",
+  "name": "Devotional F1 - Diya Glow",
+  "cat": [
+    "Devotional"
+  ],
+  "slots": 1,
+  "order": -271,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Jai Mahakaal",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "",
+      "type": "text"
+    }
+  ]
+}

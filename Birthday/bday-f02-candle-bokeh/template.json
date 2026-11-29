@@ -1,0 +1,23 @@
+{
+  "id": "bday-f02-candle-bokeh",
+  "name": "Birthday F2 - Candle Bokeh",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -284,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Make A Wish",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}

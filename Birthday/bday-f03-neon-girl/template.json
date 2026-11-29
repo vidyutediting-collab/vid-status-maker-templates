@@ -1,0 +1,23 @@
+{
+  "id": "bday-f03-neon-girl",
+  "name": "Birthday F3 - Neon Edge",
+  "cat": [
+    "Birthday"
+  ],
+  "slots": 1,
+  "order": -283,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Birthday Girl",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Jaan",
+      "type": "text"
+    }
+  ]
+}
