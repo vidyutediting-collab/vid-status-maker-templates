@@ -1,5 +1,8 @@
 const dots=(()=>{const r=rng(31);return Array.from({length:20},()=>({x:r()*W,y:r()*H,s:2+r()*4,ph:r()*TAU}))})();
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   let g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,'#2e1065');g.addColorStop(1,'#0a0a1a');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   ctx.fillStyle='#c4b5fd';dots.forEach(d=>{ctx.globalAlpha=.15+.4*Math.abs(Math.sin(t+d.ph));ctx.beginPath();ctx.arc(d.x,d.y,d.s,0,TAU);ctx.fill()});ctx.globalAlpha=1;
   const cx=W/2,cy=380,R=230;ctx.save();ctx.shadowColor='#7c3aed';ctx.shadowBlur=40;ctx.fillStyle='#111';ctx.beginPath();ctx.arc(cx,cy,R,0,TAU);ctx.fill();ctx.restore();

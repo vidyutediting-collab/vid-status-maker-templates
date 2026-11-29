@@ -1,5 +1,8 @@
 const sts=(()=>{const r=rng(2);return Array.from({length:80},()=>({x:r()*W,y:r()*H,s:1+r()*3,ph:r()*TAU,sp:1+r()*3}))})();
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   const bg=ctx.createRadialGradient(W/2,380,20,W/2,380,800);bg.addColorStop(0,'#2a1b6e');bg.addColorStop(1,'#050514');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
   ctx.fillStyle='#fff';sts.forEach(s=>{ctx.save();ctx.globalAlpha=.2+.8*Math.abs(Math.sin(t*s.sp+s.ph));star(ctx,s.x,s.y,s.s*2.2,1);ctx.restore()});
   const cx=W/2,cy=380;ctx.save();ctx.translate(cx,cy);ctx.rotate(t*.25);ctx.shadowColor='#ffd23f';ctx.shadowBlur=30;ctx.fillStyle='#ffd23f';ctx.beginPath();for(let i=0;i<20;i++){const rad=i%2?200:265;const a=i/20*TAU;ctx.lineTo(Math.cos(a)*rad,Math.sin(a)*rad)}ctx.closePath();ctx.fill();ctx.restore();

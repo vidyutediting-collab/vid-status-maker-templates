@@ -1,4 +1,7 @@
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#fff1d6');g.addColorStop(1,'#e0a96d');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   ctx.save();ctx.shadowColor='rgba(90,40,10,.4)';ctx.shadowBlur=24;ctx.fillStyle='#fff';rr(ctx,70,70,400,330,24);ctx.fill();ctx.shadowBlur=0;rr(ctx,84,84,372,302,16);ctx.clip();cover(ctx,S.photos[0],84,84,372,302,1.06+.06*Math.min(1,t/6),Math.sin(t*.5)*.3,0);ctx.restore();
   const cx=W/2,cy=560;for(let i=0;i<3;i++){ctx.save();ctx.strokeStyle='rgba(120,70,30,.45)';ctx.lineWidth=7;ctx.lineCap='round';ctx.globalAlpha=.5+.4*Math.sin(t*1.5+i*2);ctx.beginPath();for(let y=0;y<=110;y+=6){const x=cx-40+i*40+Math.sin(y*.08+t*3+i)*14;y?ctx.lineTo(x,cy-60-y-((t*24+i*30)%30)):ctx.moveTo(x,cy-60)}ctx.stroke();ctx.restore()}

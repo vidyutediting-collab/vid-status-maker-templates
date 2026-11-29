@@ -1,4 +1,7 @@
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   ctx.fillStyle='#7a4b21';ctx.fillRect(0,0,W,H);ctx.fillStyle='#1f3b2d';ctx.fillRect(28,28,W-56,H-56);const gr=ctx.createRadialGradient(W/2,H/2,100,W/2,H/2,700);gr.addColorStop(0,'rgba(255,255,255,.08)');gr.addColorStop(1,'rgba(0,0,0,.35)');ctx.fillStyle=gr;ctx.fillRect(28,28,W-56,H-56);
   ctx.save();ctx.strokeStyle='rgba(255,255,255,.7)';ctx.lineWidth=3;ctx.setLineDash([14,10]);ctx.lineDashOffset=-t*18;rr(ctx,52,52,W-104,H-104,18);ctx.stroke();ctx.restore();
   ctx.save();ctx.translate(W/2,190);ctx.rotate(-.05+Math.sin(t*.8)*.01);ctx.fillStyle='#fffdf5';ctx.fillRect(-90,-90,180,180);ctx.beginPath();ctx.rect(-80,-80,160,160);ctx.clip();cover(ctx,S.photos[0],-80,-80,160,160,1.1,0,-.1);ctx.restore();

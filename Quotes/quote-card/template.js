@@ -1,4 +1,7 @@
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   const h=(t*8)%360;const g=ctx.createLinearGradient(0,0,W,H);g.addColorStop(0,`hsl(${265+Math.sin(t*.4)*20},75%,28%)`);g.addColorStop(1,`hsl(${315+Math.sin(t*.5)*25},80%,38%)`);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   ctx.fillStyle='rgba(255,255,255,.08)';for(let i=0;i<6;i++){const a=i*1.1+t*.2;ctx.beginPath();ctx.arc(W/2+Math.cos(a)*220,H/2+Math.sin(a*1.3)*320,90+i*18,0,TAU);ctx.fill()}
   ctx.font=`900 300px ${SERIF}`;ctx.fillStyle='rgba(255,255,255,.12)';ctx.textAlign='left';ctx.textBaseline='alphabetic';ctx.fillText('\u201C',20,330);

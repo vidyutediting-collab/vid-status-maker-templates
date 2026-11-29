@@ -1,4 +1,7 @@
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#ffe0ec');g.addColorStop(1,'#ffc2a8');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   const cols=['#ff4d6d','#ffd23f','#3bceac','#4cc9f0','#b967ff'];ctx.strokeStyle='#8a5a44';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(0,30);ctx.quadraticCurveTo(W/2,110,W,30);ctx.stroke();
   for(let i=0;i<9;i++){const x=30+i*60,y=30+Math.sin(i/8*Math.PI)*40*1.1+10;const sw=Math.sin(t*2+i)*.12;ctx.save();ctx.translate(x,y);ctx.rotate(sw);ctx.fillStyle=cols[i%5];ctx.beginPath();ctx.moveTo(-24,0);ctx.lineTo(24,0);ctx.lineTo(0,52);ctx.closePath();ctx.fill();ctx.restore()}

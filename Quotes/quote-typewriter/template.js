@@ -1,4 +1,7 @@
 return function(ctx,t,S){
+const __vsmBase=ctx.getTransform();const __vsmClip0=Object.getPrototypeOf(ctx).clip;
+ctx.clip=function(){ctx.setTransform(__vsmBase);ctx.beginPath();ctx.rect(0,0,W,H);__vsmClip0.call(ctx);ctx.setTransform(__vsmBase)};
+function cover(ctx,src,x,y,w,h,zoom=1,px=0,py=0){const [sw,sh]=srcSize(src);const sc=Math.max(W/sw,H/sh)*(zoom||1);const dw=sw*sc,dh=sh*sc;const dx=(W-dw)/2+(px||0)*(dw-W)/2,dy=(H-dh)/2+(py||0)*(dh-H)/2;ctx.setTransform(__vsmBase);ctx.drawImage(src,dx,dy,dw,dh);ctx.setTransform(__vsmBase)}
   ctx.fillStyle='#f5ecd9';ctx.fillRect(0,0,W,H);ctx.strokeStyle='rgba(120,90,50,.12)';ctx.lineWidth=1;for(let y=60;y<H;y+=44){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
   ctx.strokeStyle='rgba(200,60,60,.35)';ctx.beginPath();ctx.moveTo(60,0);ctx.lineTo(60,H);ctx.stroke();
   const px=W/2,py=150;ctx.save();ctx.translate(px,py);ctx.rotate(-.04);ctx.shadowColor='rgba(0,0,0,.3)';ctx.shadowBlur=14;ctx.fillStyle='#fff';ctx.fillRect(-85,-85,170,190);ctx.shadowBlur=0;ctx.beginPath();ctx.rect(-73,-73,146,146);ctx.clip();cover(ctx,S.photos[0],-73,-73,146,146,1.1,0,-.1);ctx.restore();
