@@ -1,0 +1,23 @@
+{
+  "id": "sad-136-glitch-sad",
+  "name": "Sad 136 - Toota Shisha",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -180,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Shishe mein bhi tu hi dikhta hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Shisha",
+      "type": "text"
+    }
+  ]
+}

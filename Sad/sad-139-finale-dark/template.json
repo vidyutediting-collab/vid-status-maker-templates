@@ -1,0 +1,23 @@
+{
+  "id": "sad-139-finale-dark",
+  "name": "Sad 139 - Akhri Alvida",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -177,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Alvida, phir kabhi milenge",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Alvida",
+      "type": "text"
+    }
+  ]
+}

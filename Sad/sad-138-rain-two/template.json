@@ -1,0 +1,23 @@
+{
+  "id": "sad-138-rain-two",
+  "name": "Sad 138 - Baarish Ke Do Pal",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 2,
+  "order": -178,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Baarish mein bhi hum alag",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Dono",
+      "type": "text"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "sad-137-empty-chair",
+  "name": "Sad 137 - Khaali Kursi",
+  "cat": [
+    "Sad"
+  ],
+  "slots": 1,
+  "order": -179,
+  "fields": [
+    {
+      "k": "caption",
+      "label": "Caption",
+      "def": "Kursi aaj bhi khaali hai",
+      "type": "text"
+    },
+    {
+      "k": "name",
+      "label": "Naam",
+      "def": "Intezaar",
+      "type": "text"
+    }
+  ]
+}
