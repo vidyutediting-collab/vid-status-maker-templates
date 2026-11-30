@@ -1,57 +1,95 @@
-Sample photos for the template cards and editor preview.
-All 50 photos are from Pexels (https://www.pexels.com), labelled Free under the Pexels License:
-free to use, including commercial use, no attribution required. Credit kept as a courtesy.
-Each photo was cropped to 540x960 and compressed to a jpg.
-Pexels page links are as given; photographer names were read from each page.
+Sample photos for the template cards and editor preview. Adults only (18+), plus Hindu deity images and adults with hands folded.
+Adult photos: Pexels (https://www.pexels.com), Pexels License (free to use, commercial use allowed, no attribution required).
+Deity images: Wikimedia Commons, Public domain or CC0 (free to use).
+Each photo was cropped to 540x960 JPG. Photographer names were read from each source page.
 
-file | Pexels page | photographer | licence
-p01.jpg | https://www.pexels.com/photo/37653534/ | Sound Designer S.K Pramanik | Pexels License (Free)
-p02.jpg | https://www.pexels.com/photo/37798732/ | Anil Sharma | Pexels License (Free)
-p03.jpg | https://www.pexels.com/photo/37951144/ | Kacey Inkwell | Pexels License (Free)
-p04.jpg | https://www.pexels.com/photo/37951150/ | Kacey Inkwell | Pexels License (Free)
-p05.jpg | https://www.pexels.com/photo/37951152/ | Kacey Inkwell | Pexels License (Free)
-p06.jpg | https://www.pexels.com/photo/37951159/ | Kacey Inkwell | Pexels License (Free)
-p07.jpg | https://www.pexels.com/photo/37951161/ | Kacey Inkwell | Pexels License (Free)
-p08.jpg | https://www.pexels.com/photo/38563365/ | Ravinder Ravi | Pexels License (Free)
-p09.jpg | https://www.pexels.com/photo/38577482/ | Sharath G. | Pexels License (Free)
-p10.jpg | https://www.pexels.com/photo/5969181/ | Swapnil Shiwalay | Pexels License (Free)
-p11.jpg | https://www.pexels.com/photo/6594747/ | VARAN NM | Pexels License (Free)
-p12.jpg | https://www.pexels.com/photo/8720868/ | Ravi Roshan | Pexels License (Free)
-p13.jpg | https://www.pexels.com/photo/9345708/ | Anna Pou | Pexels License (Free)
-p14.jpg | https://www.pexels.com/photo/19576823/ | Anoop Kumar Ratna | Pexels License (Free)
-p15.jpg | https://www.pexels.com/photo/29665809/ | P G | Pexels License (Free)
-p16.jpg | https://www.pexels.com/photo/37213196/ | Nowrin Sanjana | Pexels License (Free)
-p17.jpg | https://www.pexels.com/photo/37972601/ | Bikram Bezbaruah | Pexels License (Free)
-p18.jpg | https://www.pexels.com/photo/38779413/ | Arel Yigiter | Pexels License (Free)
-p19.jpg | https://www.pexels.com/photo/38915548/ | Karthick s | Pexels License (Free)
-p20.jpg | https://www.pexels.com/photo/39550366/ | Sound Designer S.K Pramanik | Pexels License (Free)
-p21.jpg | https://www.pexels.com/photo/40540693/ | Sobraj Sarkar | Pexels License (Free)
-p22.jpg | https://www.pexels.com/photo/4258599/ | Nafi's Eye | Pexels License (Free)
-p23.jpg | https://www.pexels.com/photo/6102858/ | Henlynn | Pexels License (Free)
-p24.jpg | https://www.pexels.com/photo/7275812/ | Deepak Maurya | Pexels License (Free)
-p25.jpg | https://www.pexels.com/photo/9208777/ | Bikram Bezbaruah | Pexels License (Free)
-p26.jpg | https://www.pexels.com/photo/17952005/ | Ajith G Maniyan | Pexels License (Free)
-p27.jpg | https://www.pexels.com/photo/33815026/ | Manoranjan Behera | Pexels License (Free)
-p28.jpg | https://www.pexels.com/photo/15321852/ | Shovan Datta | Pexels License (Free)
-p29.jpg | https://www.pexels.com/photo/5446007/ | tejinder ladi photography | Pexels License (Free)
-p30.jpg | https://www.pexels.com/photo/4016831/ | Bonaventure Fernandez | Pexels License (Free)
-p31.jpg | https://www.pexels.com/photo/4312847/ | Ketut Subiyanto | Pexels License (Free)
-p32.jpg | https://www.pexels.com/photo/38780985/ | Darshan Dave | Pexels License (Free)
-p33.jpg | https://www.pexels.com/photo/14014088/ | RS Rohit | Pexels License (Free)
-p34.jpg | https://www.pexels.com/photo/40085177/ | Kowsar Ahmed | Pexels License (Free)
-p35.jpg | https://www.pexels.com/photo/40357656/ | Suresh Photography | Pexels License (Free)
-p36.jpg | https://www.pexels.com/photo/40377997/ | Suresh Photography | Pexels License (Free)
-p37.jpg | https://www.pexels.com/photo/39122619/ | Shubham Thakur | Pexels License (Free)
-p38.jpg | https://www.pexels.com/photo/8499596/ | RDNE Stock project | Pexels License (Free)
-p39.jpg | https://www.pexels.com/photo/19490253/ | Catalina Herrera | Pexels License (Free)
-p40.jpg | https://www.pexels.com/photo/4024022/ | Adril Kudri | Pexels License (Free)
-p41.jpg | https://www.pexels.com/photo/4584049/ | Ketut Subiyanto | Pexels License (Free)
-p42.jpg | https://www.pexels.com/photo/14105480/ | Erlan Shatmanov | Pexels License (Free)
-p43.jpg | https://www.pexels.com/photo/796526/ | Arvind shakya | Pexels License (Free)
-p44.jpg | https://www.pexels.com/photo/8391026/ | Ahu Çiçek | Pexels License (Free)
-p45.jpg | https://www.pexels.com/photo/6779999/ | Abd Elrahman Elokby | Pexels License (Free)
-p46.jpg | https://www.pexels.com/photo/6595899/ | Prudvi Raj | Pexels License (Free)
-p47.jpg | https://www.pexels.com/photo/7251805/ | Digvijaysinh Rajput | Pexels License (Free)
-p48.jpg | https://www.pexels.com/photo/7275947/ | Deepak Maurya | Pexels License (Free)
-p49.jpg | https://www.pexels.com/photo/7276073/ | Deepak Maurya | Pexels License (Free)
-p50.jpg | https://www.pexels.com/photo/7276151/ | Deepak Maurya | Pexels License (Free)
+s01.jpg | https://www.pexels.com/photo/14014088/ | RS Rohit | Pexels License (Free)
+s02.jpg | https://www.pexels.com/photo/4016831/ | Bonaventure Fernandez | Pexels License (Free)
+s03.jpg | https://www.pexels.com/photo/4307644/ | Ketut Subiyanto | Pexels License (Free)
+s04.jpg | https://www.pexels.com/photo/12247880/ | Ekam Juneja | Pexels License (Free)
+s05.jpg | https://www.pexels.com/photo/13237060/ | Yt Dinsa | Pexels License (Free)
+s06.jpg | https://www.pexels.com/photo/4312847/ | Ketut Subiyanto | Pexels License (Free)
+s07.jpg | https://www.pexels.com/photo/8716426/ | Harshil Patel | Pexels License (Free)
+s08.jpg | https://www.pexels.com/photo/4307646/ | Ketut Subiyanto | Pexels License (Free)
+s09.jpg | https://www.pexels.com/photo/4308050/ | Ketut Subiyanto | Pexels License (Free)
+s10.jpg | https://www.pexels.com/photo/29758653/ | Lucky Digital | Pexels License (Free)
+s11.jpg | https://www.pexels.com/photo/38780985/ | Darshan Dave | Pexels License (Free)
+s12.jpg | https://www.pexels.com/photo/25945980/ | Albin Biju | Pexels License (Free)
+s13.jpg | https://www.pexels.com/photo/5708922/ | Mehmet Ali Turan | Pexels License (Free)
+s14.jpg | https://www.pexels.com/photo/5834118/ | Lucas Pezeta | Pexels License (Free)
+s15.jpg | https://www.pexels.com/photo/4584049/ | Ketut Subiyanto | Pexels License (Free)
+s16.jpg | https://www.pexels.com/photo/6779999/ | Abd Elrahman Elokby | Pexels License (Free)
+s17.jpg | https://www.pexels.com/photo/7251805/ | Digvijaysinh Rajput | Pexels License (Free)
+s18.jpg | https://www.pexels.com/photo/7276079/ | Deepak Maurya | Pexels License (Free)
+s19.jpg | https://www.pexels.com/photo/7276151/ | Deepak Maurya | Pexels License (Free)
+s20.jpg | https://www.pexels.com/photo/4024022/ | Adril Kudri | Pexels License (Free)
+s21.jpg | https://www.pexels.com/photo/6594747/ | VARAN NM | Pexels License (Free)
+s22.jpg | https://www.pexels.com/photo/6595899/ | Prudvi Raj | Pexels License (Free)
+s23.jpg | https://www.pexels.com/photo/34719524/ | Sayantan Dhar | Pexels License (Free)
+s24.jpg | https://www.pexels.com/photo/26926952/ | Anoop Kumar Ratna | Pexels License (Free)
+s25.jpg | https://www.pexels.com/photo/14182734/ | Deepak Maurya | Pexels License (Free)
+s26.jpg | https://www.pexels.com/photo/14183098/ | Deepak Maurya | Pexels License (Free)
+s27.jpg | https://www.pexels.com/photo/30066779/ | Stuti | Pexels License (Free)
+s28.jpg | https://www.pexels.com/photo/6102858/ | Henlynn | Pexels License (Free)
+s29.jpg | https://www.pexels.com/photo/7276073/ | Deepak Maurya | Pexels License (Free)
+s30.jpg | https://www.pexels.com/photo/7276146/ | Deepak Maurya | Pexels License (Free)
+s31.jpg | https://www.pexels.com/photo/33078836/ | Sourov Sarker | Pexels License (Free)
+s32.jpg | https://www.pexels.com/photo/19576823/ | Anoop Kumar Ratna | Pexels License (Free)
+s33.jpg | https://www.pexels.com/photo/19186825/ | Shovan Datta | Pexels License (Free)
+s34.jpg | https://www.pexels.com/photo/4307869/ | Ketut Subiyanto | Pexels License (Free)
+s35.jpg | https://www.pexels.com/photo/12547364/ | Akshat Pandit | Pexels License (Free)
+s36.jpg | https://www.pexels.com/photo/19490253/ | Catalina Herrera | Pexels License (Free)
+s37.jpg | https://www.pexels.com/photo/20813093/ | Iqbal farooz | Pexels License (Free)
+s38.jpg | https://www.pexels.com/photo/8720868/ | Ravi Roshan | Pexels License (Free)
+s39.jpg | https://www.pexels.com/photo/29665809/ | P G | Pexels License (Free)
+s40.jpg | https://www.pexels.com/photo/18557359/ | Ramdas Aswale | Pexels License (Free)
+s41.jpg | https://www.pexels.com/photo/29125196/ | G T | Pexels License (Free)
+s42.jpg | https://www.pexels.com/photo/29153201/ | Dream_ maKkerzz | Pexels License (Free)
+s43.jpg | https://www.pexels.com/photo/9345708/ | Anna Pou | Pexels License (Free)
+s44.jpg | https://www.pexels.com/photo/35704995/ | Anil Sharma | Pexels License (Free)
+s45.jpg | https://www.pexels.com/photo/37627047/ | VENTARA FILMS | Pexels License (Free)
+s46.jpg | https://www.pexels.com/photo/29201031/ | P G | Pexels License (Free)
+s47.jpg | https://www.pexels.com/photo/40540693/ | Sobraj Sarkar | Pexels License (Free)
+s48.jpg | https://www.pexels.com/photo/33566401/ | ab_h_i s_h_ek_09 | Pexels License (Free)
+s49.jpg | https://www.pexels.com/photo/37798732/ | Anil Sharma | Pexels License (Free)
+s50.jpg | https://commons.wikimedia.org/wiki/File:Radha_in_the_Moonlight.jpg | RAJA RAVI VARMA (1848 - 1906) (Radha in the Moonlight.jpg) | Public domain
+s51.jpg | https://www.pexels.com/photo/18626462/ | Ganta Srinivas | Pexels License (Free)
+s52.jpg | https://www.pexels.com/photo/37951150/ | Kacey Inkwell | Pexels License (Free)
+s53.jpg | https://www.pexels.com/photo/38537392/ | Kacey Inkwell | Pexels License (Free)
+s54.jpg | https://commons.wikimedia.org/wiki/File:Ganesha_pachayatana.jpg | Unknown authorUnknown author (Ganesha pachayatana.jpg) | Public domain
+s55.jpg | https://commons.wikimedia.org/wiki/File:Ganesha_miniature_painting.jpg | unknown (Ganesha miniature painting.jpg) | Public domain
+s56.jpg | https://commons.wikimedia.org/wiki/File:Paramjeet-ganesha-194625.jpg | paramjeet (Paramjeet-ganesha-194625.jpg) | CC0
+s57.jpg | https://commons.wikimedia.org/wiki/File:Six-headed_ganesha_riding_a_tiger.jpg | Unknown authorUnknown author (Six-headed ganesha riding a tiger.jpg) | Public domain
+s58.jpg | https://commons.wikimedia.org/wiki/File:Ganesha_deva.JPG | E. A. Rodrigues (Ganesha deva.JPG) | Public domain
+s59.jpg | https://commons.wikimedia.org/wiki/File:Ganesha_in_SasidharReddy%27s_Village(Gajulamandyam).JPG | sasidhar / P.sasidharreddy at en.wikipedia (Ganesha in SasidharReddy's Village(Gajulamandyam).JPG) | Public domain
+s60.jpg | https://commons.wikimedia.org/wiki/File:Unknown_(Indian)_-_Ganesha_and_His_Wives,_Siddhi_and_Buddhi_-_F70.145_-_Detroit_Institute_of_Arts.jpg | unknown (Unknown (Indian) - Ganesha and His Wives, Siddhi and Buddhi - F70.145 - Detroit Institute of Arts.jpg) | Public domain
+s61.jpg | https://commons.wikimedia.org/wiki/File:Ganesha_Basohli_miniature_circa_1730_Dubost_p73.jpg | unknown (Ganesha Basohli miniature circa 1730 Dubost p73.jpg) | Public domain
+s62.jpg | https://commons.wikimedia.org/wiki/File:Lakshmi,_by_Raja_Ravi_Varma,_1930s,_edit.jpg | Raja Ravi Varma (Lakshmi, by Raja Ravi Varma, 1930s, edit.jpg) | Public domain
+s63.jpg | https://commons.wikimedia.org/wiki/File:Lakshmi_Embellished,_by_Ravi_Varma_Press,_edit.jpg | Raja Ravi Varma (Lakshmi Embellished, by Ravi Varma Press, edit.jpg) | Public domain
+s64.jpg | https://commons.wikimedia.org/wiki/File:Goddess_Lakshmi_by_Raja_Ravi_Varma.jpg | Raja Ravi Varma (Goddess Lakshmi by Raja Ravi Varma.jpg) | Public domain
+s65.jpg | https://commons.wikimedia.org/wiki/File:Goddess_Saraswati_by_Raja_Ravi_Varma,_1896.jpg | Raja Ravi Varma (Goddess Saraswati by Raja Ravi Varma, 1896.jpg) | Public domain
+s66.jpg | https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Saraswati.jpg | Raja Ravi Varma (Raja Ravi Varma, Goddess Saraswati.jpg) | Public domain
+s67.jpg | https://commons.wikimedia.org/wiki/File:Saraswati.jpg | Raja Ravi Varma (Saraswati.jpg) | Public domain
+s68.jpg | https://commons.wikimedia.org/wiki/File:Raja_Ravi_Varma,_Goddess_Lakshmi,_1896.jpg | Raja Ravi Varma (Raja Ravi Varma, Goddess Lakshmi, 1896.jpg) | Public domain
+s69.jpg | https://commons.wikimedia.org/wiki/File:Goddess_Saraswati_-_Raja_Ravi_Varma.jpg | Raja Ravi Varma (Goddess Saraswati - Raja Ravi Varma.jpg) | Public domain
+s70.jpg | https://commons.wikimedia.org/wiki/File:Lakshmi_on_her_lotus_in_the_water_with_Elephant_(Chromolithograph),_by_Ravi_Varma.jpg | Raja Ravi Varma (Lakshmi on her lotus in the water with Elephant (Chromolithograph), by Ravi Varma.jpg) | Public domain
+s71.jpg | https://commons.wikimedia.org/wiki/File:Indian_-_Shiva_and_His_Family_-_Walters_W907.jpg | unknown (Indian - Shiva and His Family - Walters W907.jpg) | Public domain
+s72.jpg | https://commons.wikimedia.org/wiki/File:The_Goddess_Bhairavi_Devi_with_Shiva_MET_DP257990.jpg | Payag (The Goddess Bhairavi Devi with Shiva MET DP257990.jpg) | CC0
+s73.jpg | https://commons.wikimedia.org/wiki/File:Shiva_Lingodbhava.jpg | Unknown authorUnknown author (Shiva Lingodbhava.jpg) | Public domain
+s74.jpg | https://commons.wikimedia.org/wiki/File:Shiva_Vishvarupa.jpg | Unknown authorUnknown author (Shiva Vishvarupa.jpg) | Public domain
+s75.jpg | https://commons.wikimedia.org/wiki/File:Shiva_-_Hindu_Pantheon.jpg | E. A. Rodrigues (Shiva - Hindu Pantheon.jpg) | Public domain
+s76.jpg | https://commons.wikimedia.org/wiki/File:Lord_Shiva_And_Goddess_Parvati_Semi_Abstract_Figurative_Painting_by_kartick_dutta.jpg | kartick dutta (Lord Shiva And Goddess Parvati Semi Abstract Figurative Painting by kartick dutta.jpg) | CC0
+s77.jpg | https://commons.wikimedia.org/wiki/File:Hanuman_painted_by_Pahari_Painter.jpg | Probably Nurpur, Punjab Hills, Northern India (Hanuman painted by Pahari Painter.jpg) | Public domain
+s78.jpg | https://commons.wikimedia.org/wiki/File:HANUMAN_LIFTS_HILL.jpg | Raja Ravi Varma (HANUMAN LIFTS HILL.jpg) | Public domain
+s79.jpg | https://commons.wikimedia.org/wiki/File:Durga_Mahisasuramardini.JPG | Unknown authorUnknown author (Durga Mahisasuramardini.JPG) | Public domain
+s80.jpg | https://commons.wikimedia.org/wiki/File:The_Hindu_Goddess_Durga_LACMA_M.85.283.11.jpg | unknown (The Hindu Goddess Durga LACMA M.85.283.11.jpg) | Public domain
+s81.jpg | https://commons.wikimedia.org/wiki/File:Chore_Began_Art_Studio_-_Sri_Sri_Kali_-_late_19th-century.jpg | Chore Began Art Studio (Chore Began Art Studio - Sri Sri Kali - late 19th-century.jpg) | Public domain
+s82.jpg | https://commons.wikimedia.org/wiki/File:Kalighat_School_-_Kali_-_late_19th-century.jpg | Kalighat School (Kalighat School - Kali - late 19th-century.jpg) | Public domain
+s83.jpg | https://commons.wikimedia.org/wiki/File:Kalighat,_Kolkata_(Calcutta),_West_Bengal,_India_-_Kali_-_Google_Art_Project.jpg | unknown (Kalighat, Kolkata (Calcutta), West Bengal, India - Kali - Google Art Project.jpg) | Public domain
+s84.jpg | https://commons.wikimedia.org/wiki/File:India,_Calcutta,_Kalighat_painting,_19th_century_-_Kali_-_2003.116_-_Cleveland_Museum_of_Art.jpg | unknown (India, Calcutta, Kalighat painting, 19th century - Kali - 2003.116 - Cleveland Museum of Art.jpg) | CC0
+s85.jpg | https://commons.wikimedia.org/wiki/File:The_Goddess_Worshiped_by_Rishi_Chyavana.jpeg | Kripal of Nurpur (The Goddess Worshiped by Rishi Chyavana.jpeg) | Public domain
+s86.jpg | https://commons.wikimedia.org/wiki/File:Hindu_deity_Vishnu_sitting_on_Shesha_-_Unknown_-_128_1998_6.png | unknown (Hindu deity Vishnu sitting on Shesha - Unknown - 128 1998 6.png) | Public domain
+s87.jpg | https://commons.wikimedia.org/wiki/File:The_Hindu_God_Vishnu_Riding_on_His_Mount_Garuda_LACMA_M.77.154.12.jpg | unknown (The Hindu God Vishnu Riding on His Mount Garuda LACMA M.77.154.12.jpg) | Public domain
+s88.jpg | https://commons.wikimedia.org/wiki/File:Mandala_of_Vishnu_LACMA_M.73.2.2.jpg | unknown (Mandala of Vishnu LACMA M.73.2.2.jpg) | Public domain
+s89.jpg | https://commons.wikimedia.org/wiki/File:Krishna_meets_parents.jpg | Raja Ravi Varma (Krishna meets parents.jpg) | Public domain
+s90.jpg | https://commons.wikimedia.org/wiki/File:Rama_sending_his_signet_ring_to_Sita.jpg | K. Venkatappa (Rama sending his signet ring to Sita.jpg) | Public domain
