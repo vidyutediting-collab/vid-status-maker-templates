@@ -1,6 +1,6 @@
 {
   "ads": {
-    "enabled": false,
+    "enabled": true,
     "banner_enabled": true,
     "interstitial_enabled": true,
     "banner_unit_id": "ca-app-pub-6061559109843103/4768242292",
