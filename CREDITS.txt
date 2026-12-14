@@ -43,3 +43,14 @@ CREDITS - VID STATUS MAKER TEMPLATES
     the app or in this folder.
 - The other templates in this folder were added earlier. See the notes in
   README.txt.
+- Batch of 5356 (new templates, same rules): moon-cut-03 to moon-cut-11 (Love),
+  rose-bloom-photo-cuts-01 to -05 (Anniversary), rose-dark-cuts-02 to -05
+  (Anniversary), own-cut-03 to -05 (Anniversary). Rewritten in place: moon-02
+  (Love) and own-02 (Anniversary, zoom set to full size). flower-02 is the deep
+  red rose version (dark rose 01). Photos come from the app's own sample
+  photos (adults and couples), never from any reference video. The moon and
+  rose pictures are embedded in the template code; their origin and licence
+  still need to be confirmed. Cuts are 0.4 to
+  0.6 s, the photo is full size with no zoom, and the sound is the app's
+  built-in default tune.
+- Love moon-01 (Moon Cut 01): a moon cut design. Its moon picture is embedded in the template code.

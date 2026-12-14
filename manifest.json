@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "rev": "bee06ad54838",
+  "rev": "7293719623f6",
   "categories": [
     {
       "name": "Love",
@@ -20927,6 +20927,306 @@
       "file": "Quotes/quote-091-shaam-quote-card/template.js",
       "hash": "76ea03cb730ec02ad6441a9a5b80fa83acae6b6b6f3ce1a9af500b3b89e8e014",
       "size": 14037
+    },
+    {
+      "id": "rose-dark-cuts-02",
+      "name": "Dark Rose Cuts 02",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-dark-cuts-02/template.js",
+      "hash": "f243a857ca2714e930403835fdc18606cc064307963f75d5d390b6c28f9fe9db",
+      "size": 210891
+    },
+    {
+      "id": "rose-dark-cuts-03",
+      "name": "Dark Rose Cuts 03",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-dark-cuts-03/template.js",
+      "hash": "6a4abd056d51edec67f7fd874a3edf2e980c4e9b54a91a64abcf9512165b61e0",
+      "size": 210897
+    },
+    {
+      "id": "rose-dark-cuts-04",
+      "name": "Dark Rose Cuts 04",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-dark-cuts-04/template.js",
+      "hash": "eef9e7b0216e7ba4cd2131146dfeb10e7309fea35e3ff999f13b7de6fac15162",
+      "size": 210893
+    },
+    {
+      "id": "rose-dark-cuts-05",
+      "name": "Dark Rose Cuts 05",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-dark-cuts-05/template.js",
+      "hash": "8e5609e3a23571ade6e2bc4d2e29b60e909f5e1fe7014d1ca4a079a0df4c614c",
+      "size": 210897
+    },
+    {
+      "id": "moon-01",
+      "name": "Moon Cut 01",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-01/template.js",
+      "hash": "7376e1bd4246716e88948782a11fddef1900080f2746f96aacb6b304539a4c8a",
+      "size": 320292
+    },
+    {
+      "id": "moon-02",
+      "name": "Moon Cut 02",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-02/template.js",
+      "hash": "dda8350f3f6347232450fb3025107bbce2b1c624286abeb364fec1e2b8371f3b",
+      "size": 320218
+    },
+    {
+      "id": "moon-cut-03",
+      "name": "Moon Cut 03",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-03/template.js",
+      "hash": "990ed2f5e98ab9f8d15139012cfe12fef8a2d604c62021b6e88ada7a78f2f147",
+      "size": 320218
+    },
+    {
+      "id": "moon-cut-04",
+      "name": "Moon Cut 04",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-04/template.js",
+      "hash": "49ccc53583c2ea7be85cd8fa8d0a54e5dc7a45a1da08836d80d2b2eb96553923",
+      "size": 320294
+    },
+    {
+      "id": "moon-cut-05",
+      "name": "Moon Cut 05",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-05/template.js",
+      "hash": "1fe86433d3569c41ee6d8f708e98ec78346509a20f1182373bdfa66a607f3df9",
+      "size": 320279
+    },
+    {
+      "id": "moon-cut-06",
+      "name": "Moon Cut 06",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-06/template.js",
+      "hash": "35d3ffdec4d7fa137d1238650dc7b97fa2cac6ecca193e97f7ca45a4dbc0332d",
+      "size": 320230
+    },
+    {
+      "id": "moon-cut-07",
+      "name": "Moon Cut 07",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-07/template.js",
+      "hash": "e6ef5de686fb3637727cfe15d4f2c0a5d8e857c41b7b365d532603b5f299ae74",
+      "size": 320270
+    },
+    {
+      "id": "moon-cut-08",
+      "name": "Moon Cut 08",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-08/template.js",
+      "hash": "aeee68edb371f9f126e038848cd3744b0b9d73d40bd78236d8dac95d0ac142f1",
+      "size": 320281
+    },
+    {
+      "id": "moon-cut-09",
+      "name": "Moon Cut 09",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-09/template.js",
+      "hash": "60f418a0fdf4bea8765ffcfd5a108cbe52585b807723ab734a94f4019cba0bb3",
+      "size": 320235
+    },
+    {
+      "id": "moon-cut-10",
+      "name": "Moon Cut 10",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-10/template.js",
+      "hash": "6cc05bd4605c8b18dc0a5d0aa5ce4b5b4d9d2affd839c0f63e88e992d061fd94",
+      "size": 320275
+    },
+    {
+      "id": "moon-cut-11",
+      "name": "Moon Cut 11",
+      "cat": [
+        "Love"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Love/moon-cut-11/template.js",
+      "hash": "da0fbd1b32f0813da7eb5310387800ba75ef1155fd7a7d7a06950b9012a57f79",
+      "size": 320288
+    },
+    {
+      "id": "own-02",
+      "name": "Own Glitter 02",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/own-02/template.js",
+      "hash": "6ff2b7d7af6cbfebcbb8331460c2efe1d7b60f3328756c6afa581051ad123e9c",
+      "size": 481
+    },
+    {
+      "id": "own-cut-03",
+      "name": "Own Sparkle Cuts 03",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/own-cut-03/template.js",
+      "hash": "e52628ea0c9144884980ed697b0cc8087a0279a625199406aa84c3da6e59a1f0",
+      "size": 210610
+    },
+    {
+      "id": "own-cut-04",
+      "name": "Own Sparkle Cuts 04",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/own-cut-04/template.js",
+      "hash": "3797dd575d07eb361f250ca86b4276c43dc945d9c71a23e87a9b4445d7702f13",
+      "size": 210614
+    },
+    {
+      "id": "own-cut-05",
+      "name": "Own Sparkle Cuts 05",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/own-cut-05/template.js",
+      "hash": "30051a6958632d279838977c920159bf2cc2770da8ef733fad831e3e4c996598",
+      "size": 210610
+    },
+    {
+      "id": "flower-02",
+      "name": "Rose Bloom 02",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/flower-02/template.js",
+      "hash": "9353b44c772b5c54be3c91473dd6b19f7108be99666b2b07d6a7e4c24e2b09bf",
+      "size": 210997
+    },
+    {
+      "id": "rose-bloom-photo-cuts-01",
+      "name": "Rose Bloom Photo Cuts 01",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-bloom-photo-cuts-01/template.js",
+      "hash": "61ffd1f68ca2ada91b0e49534753f368912f11853dcf064d023593e77403b2bc",
+      "size": 211014
+    },
+    {
+      "id": "rose-bloom-photo-cuts-02",
+      "name": "Rose Bloom Photo Cuts 02",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-bloom-photo-cuts-02/template.js",
+      "hash": "00f807f78849b7f710648e18a2c5d94a8f5a4ca576ecb87309d21cf7765874d4",
+      "size": 211020
+    },
+    {
+      "id": "rose-bloom-photo-cuts-03",
+      "name": "Rose Bloom Photo Cuts 03",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-bloom-photo-cuts-03/template.js",
+      "hash": "2ab5e9aadc8777cedffba6bcf0bd84e20413f28c2945382cfb7b597040354dfd",
+      "size": 211012
+    },
+    {
+      "id": "rose-bloom-photo-cuts-04",
+      "name": "Rose Bloom Photo Cuts 04",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-bloom-photo-cuts-04/template.js",
+      "hash": "f653777f0171b58e6bc637be268b83fc17e3ddb50a90b8d36c39774121f247f3",
+      "size": 211021
+    },
+    {
+      "id": "rose-bloom-photo-cuts-05",
+      "name": "Rose Bloom Photo Cuts 05",
+      "cat": [
+        "Anniversary"
+      ],
+      "slots": 1,
+      "fields": [],
+      "file": "Anniversary/rose-bloom-photo-cuts-05/template.js",
+      "hash": "49401e5735097921913808b4df3cf990e35b6c1206a4dc3a3ce4eb698b485e56",
+      "size": 211016
     }
   ]
 }
